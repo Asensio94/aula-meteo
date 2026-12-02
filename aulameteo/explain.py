@@ -57,6 +57,23 @@ def _claude_exe() -> str:
     return str(local) if local.exists() else "claude"
 
 
+def _claude_env() -> dict:
+    """The environment for claude -p, with the long-lived token if there is one.
+
+    The interactive login (claude auth login) expired twice in a month for this unattended run
+    (12/11 and 30/11/2026). claude setup-token makes a token that lasts about a year; it is kept in a
+    gitignored file and given only to this subprocess, so the user's own Claude sessions don't change.
+    """
+    env = os.environ.copy()
+    if config.CLAUDE_TOKEN_FILE.exists():
+        # Notepad may add a BOM, and copying the token from a wrapped terminal line can leave a space or
+        # line break inside it; a token never contains whitespace, so drop all of it.
+        token = "".join(config.CLAUDE_TOKEN_FILE.read_text(encoding="utf-8-sig").split())
+        if token:
+            env["CLAUDE_CODE_OAUTH_TOKEN"] = token
+    return env
+
+
 def work_dir(day: dt.date) -> Path:
     base = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "aula-meteo" / "work" / day.isoformat()
     shutil.rmtree(base, ignore_errors=True)
@@ -116,12 +133,19 @@ def explain(day, run, detections, chart_paths, dwd, sat, recent_lessons) -> dict
               "explicación del día siguiendo tus instrucciones.")
     log.info("Calling claude -p in %s", wd)
     proc = subprocess.run(cmd, input=prompt, cwd=wd, capture_output=True, text=True,
-                          encoding="utf-8", timeout=900)
-    if proc.returncode != 0:
+                          encoding="utf-8", timeout=900, env=_claude_env())
+    try:  # a failed call (exit 1) still prints its JSON envelope, which says why
+        envelope = json.loads(proc.stdout)
+    except json.JSONDecodeError:
         raise RuntimeError(f"claude -p failed ({proc.returncode}): {proc.stderr[-2000:] or proc.stdout[-2000:]}")
-    envelope = json.loads(proc.stdout)
-    if envelope.get("is_error"):
-        raise RuntimeError(f"claude -p error: {envelope.get('result')}")
+    if envelope.get("is_error") or proc.returncode != 0:
+        result = str(envelope.get("result"))
+        if "Failed to authenticate" in result or "Not logged in" in result:
+            state = "has expired or is wrong" if config.CLAUDE_TOKEN_FILE.exists() else "is missing"
+            raise RuntimeError(f"claude -p could not log in ({result}): the token in data\\claude-token.txt "
+                               f"{state}. Create one with: claude setup-token, save it in that file and run "
+                               ".\\run_daily.ps1")
+        raise RuntimeError(f"claude -p error: {result}")
     out = envelope.get("structured_output")
     if out is None:
         text = envelope["result"].strip().removeprefix("```json").removesuffix("```")

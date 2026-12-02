@@ -52,7 +52,9 @@ para que no se pierda la lluvia que cae entre los pasos principales.
   (proyección estereográfica).
 - La detección es deliberadamente simple: puede marcar vaguadas débiles o perder sistemas pequeños.
 - El texto lo redacta un modelo de lenguaje: es didáctico, no una predicción oficial ni un aviso.
-- Depende de que el ordenador esté encendido a la hora de la tarea y con sesión iniciada en Claude Code.
+- Depende de que el ordenador esté encendido a la hora de la tarea y de un token de Claude Code
+  (`data\claude-token.txt`, de `claude setup-token`, dura alrededor de un año). El login normal
+  (`claude auth login`) caducaba cada pocas semanas y paraba la clase sin avisar.
 
 ## Pendiente
 
@@ -67,6 +69,7 @@ python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 .venv\Scripts\python -m aulameteo.basemap          # una vez: costas y fronteras (Natural Earth)
 .\register_task.ps1                                # una vez: tarea diaria a las 11:00
+claude setup-token                                 # una vez al año: pega el token en data\claude-token.txt (Bloc de notas)
 .\run_daily.ps1                                    # el día de hoy (y lo publica)
 .\run_daily.ps1 --reuse-text                       # rehacer la página sin volver a llamar a Claude (misma carta del DWD)
 .\run_daily.ps1 --rebuild-site                     # solo fichas y archivo (tras editar concepts/)
