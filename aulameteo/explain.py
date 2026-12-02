@@ -66,7 +66,9 @@ def _claude_env() -> dict:
     """
     env = os.environ.copy()
     if config.CLAUDE_TOKEN_FILE.exists():
-        token = config.CLAUDE_TOKEN_FILE.read_text(encoding="utf-8-sig").strip()  # Notepad may add a BOM
+        # Notepad may add a BOM, and copying the token from a wrapped terminal line can leave a space or
+        # line break inside it; a token never contains whitespace, so drop all of it.
+        token = "".join(config.CLAUDE_TOKEN_FILE.read_text(encoding="utf-8-sig").split())
         if token:
             env["CLAUDE_CODE_OAUTH_TOKEN"] = token
     return env
@@ -132,10 +134,11 @@ def explain(day, run, detections, chart_paths, dwd, sat, recent_lessons) -> dict
     log.info("Calling claude -p in %s", wd)
     proc = subprocess.run(cmd, input=prompt, cwd=wd, capture_output=True, text=True,
                           encoding="utf-8", timeout=900, env=_claude_env())
-    if proc.returncode != 0:
+    try:  # a failed call (exit 1) still prints its JSON envelope, which says why
+        envelope = json.loads(proc.stdout)
+    except json.JSONDecodeError:
         raise RuntimeError(f"claude -p failed ({proc.returncode}): {proc.stderr[-2000:] or proc.stdout[-2000:]}")
-    envelope = json.loads(proc.stdout)
-    if envelope.get("is_error"):
+    if envelope.get("is_error") or proc.returncode != 0:
         result = str(envelope.get("result"))
         if "Failed to authenticate" in result or "Not logged in" in result:
             state = "has expired or is wrong" if config.CLAUDE_TOKEN_FILE.exists() else "is missing"
