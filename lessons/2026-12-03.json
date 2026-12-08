@@ -1,0 +1,71 @@
+{
+ "titular": "Europa bajo el anticiclón, con una pequeña DANA que cruza Francia sin hacer ruido",
+ "entradilla": "Varios anticiclones mantienen a Europa occidental seca, con noches frías y pocas nubes. En altura, una pequeña bolsa de aire frío baja de norte a sur por Francia y, para el domingo, el Atlántico empieza a moverse.",
+ "europa": "Europa amanece hoy, jueves, bajo un gran tejado de altas presiones. En el mapa de superficie ([mira aquí](#ver:48.0,5.0,3,msl,0)) se ven varios [[anticiclon|anticiclones]] seguidos: uno sobre Castilla y León (1034 hPa), otro entre Irlanda y Escocia (1034 hPa) y el más fuerte sobre Hungría (1039 hPa). En un anticiclón el aire baja despacio, se calienta y se seca, y por eso el cielo tiende a despejarse. La [[carta-de-analisis|carta de análisis]] del DWD de las 06 UTC lo confirma: varias H de 1035 a 1040 hPa en el centro del continente.\n\nLas borrascas están lejos. Al sur de Groenlandia gira una [[borrasca|borrasca]] profunda, de 965,5 hPa, con las [[presion-atmosferica|isobaras]] muy apretadas. En los próximos días sube hacia Groenlandia y se va rellenando: 978 hPa mañana a 00 UTC y 993 hPa el sábado. En el [[satelite|satélite]] se ve su gran banda de nubes al oeste de Irlanda, que se curva sobre el Atlántico pero no consigue entrar en el continente. El anticiclón le cierra el paso.\n\nEl protagonista discreto del día está en altura. En el [[geopotencial-500|mapa de 500 hPa]] de mañana a 00 UTC aparece un pequeño círculo cerrado de 572 dam sobre el norte de Francia ([mira aquí](#ver:49.0,3.0,5,z500+t850,24)). Es una [[dana|DANA]] débil: una bolsa de aire algo más frío que se ha quedado descolgada de la circulación general. El sábado a 00 UTC está sobre París (568 dam) y el domingo a 00 UTC ya baja al sur de Burdeos (565 dam). En superficie apenas se nota: solo una baja muy floja, de 1029 a 1031 hPa, pegada a los Alpes.\n\nEn el otro extremo del mapa, el Mediterráneo oriental sigue revuelto. Una [[corriente-en-chorro|corriente en chorro]] de hasta 274 km/h al sur de Chipre alimenta una borrasca que, hasta mañana a 00 UTC, puede dejar hasta 56 mm en 12 horas al este de la isla.\n\nEl cambio podría llegar por el oeste. Para el domingo a 00 UTC, el modelo dibuja una [[vaguada-y-dorsal|vaguada]] profunda en el Atlántico, con dos borrascas (997 y 1004 hPa) y un chorro de 191 km/h al noroeste de la Península ([mira aquí](#ver:45.0,-25.0,4,msl+precip+jet250,72)). Faltan 72 horas y el modelo aún puede cambiar, pero indica que el anticiclón empezará a perder fuerza después del fin de semana.",
+ "foco": "El [[anticiclon|anticiclón]] de Castilla y León no se mueve en los tres días y se mantiene entre 1034 y 1036 hPa: manda en toda la Península. Con aire que baja, noches largas de diciembre y poco viento, el suelo pierde mucho calor por la noche. Por eso, en los puntos más fríos del interior, el modelo marca a medianoche −2,8 °C hoy, −1,9 °C el viernes, −5,5 °C el sábado y −4,1 °C el domingo. A mediodía, en las zonas más templadas, se llega a 19 o 20 °C. Es el contraste típico de una [[inversion-termica|inversión térmica]]: el aire frío se queda abajo, en valles y mesetas, y allí pueden formarse [[niebla|nieblas]] que duran horas.\n\nSobre la meseta las isobaras están muy separadas y por eso el aire apenas se mueve ([[viento-y-presion|por qué sopla el viento]]). En el punto más ventoso el viento no pasa de 40 a 44 km/h ([mira aquí](#ver:40.5,-4.0,5,msl+wind10,48)).\n\nLa lluvia será escasa. Hoy, entre las 00 y las 12 UTC, el modelo da como mucho 11,2 mm en algún punto. Probablemente tiene que ver con la pequeña baja de 1025 hPa que había esta madrugada al oeste del golfo de Vizcaya. Después solo quedan restos: hasta 4,7 mm en las doce horas siguientes y apenas 2 a 4 mm el viernes y el sábado.\n\nLo único que cambia algo es la llegada de la DANA al sur de Burdeos. Entre el sábado a las 12 UTC y el domingo a las 00 UTC el modelo da hasta 11 mm, lo más probable en el norte, cerca del Pirineo, y el aire a 1500 m se enfría un poco (la media pasa de unos 6,5 °C a 5,1 °C). Baleares y el Mediterráneo quedan tranquilos bajo el anticiclón.",
+ "francia": "Francia queda entre dos anticiclones, uno sobre las islas británicas y otro sobre el centro de Europa, y justo debajo pasa la [[dana|DANA]]. Es un caso muy didáctico: arriba hay una bolsa de aire frío, pero en superficie la presión sigue alta, unos 1036 hPa en París. El aire que desciende desde el anticiclón seca la atmósfera y frena el crecimiento de las nubes. A partir de mañana el [[inestabilidad-y-cape|CAPE]] no pasa de 64 J/kg, muy poca energía para formar tormentas. Por eso esta DANA trae más nubes que lluvia.\n\nLo más húmedo es hoy por la mañana, con hasta 8,7 mm en 12 h en algún punto, y el final del sábado. Entonces la DANA baja hacia Aquitania y la lluvia sube a 7,8 mm el sábado por la mañana y a 11 mm el sábado por la tarde y noche, probablemente en el suroeste y en el Pirineo ([mira aquí](#ver:44.0,0.5,5,precip+z500,72)). En las montañas, sobre todo en los Alpes, hace mucho frío: −13 °C a medianoche hoy y hasta −17,1 °C el domingo a 00 UTC. El viento es flojo en todo el país: el máximo baja de 36 km/h hoy a unos 25 a 34 km/h los días siguientes.\n\n**París y alrededores.** Hoy, jueves, 6 a 7 °C a medianoche y 8 a 10 °C a mediodía; seco y con viento flojo (12 km/h de madrugada y 7 km/h a mediodía). El viernes, 3,6 a 5,3 °C a medianoche y 6 a 8 °C a mediodía; solo 0,1 mm, prácticamente nada, y viento de 6 a 8 km/h. El sábado es el día más frío: 0 a 2,5 °C a medianoche y apenas 2 a 3 °C a mediodía, seco y casi sin viento (5 a 7 km/h), probablemente con cielo gris. El domingo a 00 UTC, 0,4 a 3,4 °C junto al suelo. Sin embargo, a 1500 m el aire sube hasta casi 7 °C: es una [[inversion-termica|inversión térmica]] de libro ([mira aquí](#ver:48.8,2.3,6,t850,72)).",
+ "leccion": {
+  "concepto": "dana",
+  "texto": "Hoy aprendemos a encontrar una [[dana|DANA]] en el [[geopotencial-500|mapa de 500 hPa]], aunque en superficie apenas se note.\n\n1. Abre el mapa de altura de mañana a 00 UTC ([mira aquí](#ver:49.0,3.0,5,z500,24)). Busca una línea que se cierre sobre sí misma: es el pequeño círculo de 572 dam sobre el norte de Francia.\n2. Lee los valores de alrededor: 576 y 580 dam por todos lados. Si el centro tiene menos que su entorno, es un hoyo en la atmósfera, una bolsa de aire más frío.\n3. Cambia a la presión en superficie en el mismo paso ([mira aquí](#ver:49.0,3.0,5,msl,24)). Sobre París hay unos 1036 hPa, así que abajo manda un anticiclón y la DANA no tiene una borrasca debajo.\n4. Avanza a +48 h y +72 h y sigue el círculo: va a París y luego al sur de Burdeos. Las DANA se mueven despacio y a veces van hacia el sur, contra la circulación general del oeste.\n5. Por último, activa la precipitación a +72 h. Verás que la lluvia es poca: sin aire que suba desde abajo, una DANA débil no basta para formar nubes de lluvia."
+ },
+ "conceptos": [
+  "anticiclon",
+  "carta-de-analisis",
+  "borrasca",
+  "presion-atmosferica",
+  "satelite",
+  "geopotencial-500",
+  "dana",
+  "corriente-en-chorro",
+  "vaguada-y-dorsal",
+  "inversion-termica",
+  "niebla",
+  "viento-y-presion",
+  "inestabilidad-y-cape"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "El viernes hay una bolsa de aire frío en altura sobre el norte de Francia. ¿Por qué apenas va a llover allí?",
+   "opciones": [
+    "Porque el chorro pasa justo encima y la deshace",
+    "Porque el mar del Norte está demasiado frío",
+    "Porque en superficie manda un anticiclón y el aire que desciende seca la atmósfera",
+    "Porque está demasiado alta para que se formen nubes"
+   ],
+   "correcta": 2,
+   "explicacion": "Bajo la DANA, la presión en superficie ronda los 1036 hPa. El aire que baja desde el [[anticiclon|anticiclón]] impide que el aire húmedo suba y forme nubes de lluvia ([mira aquí](#ver:49.0,3.0,5,msl+precip,24))."
+  },
+  {
+   "pregunta": "Si sigues el círculo cerrado del mapa de 500 hPa desde el viernes hasta el domingo, ¿hacia dónde se mueve?",
+   "opciones": [
+    "Hacia el sur, hasta el sur de Burdeos",
+    "Hacia el noreste, hasta Escandinavia",
+    "Hacia el este, hasta Italia",
+    "No se mueve de Alemania"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasa del norte de Francia (572 dam) a París (568 dam) y después al sur de Burdeos (565 dam). Es un recorrido lento y hacia el sur, típico de una [[dana|DANA]] ([mira aquí](#ver:45.0,1.0,5,z500,72))."
+  },
+  {
+   "pregunta": "El domingo a 00 UTC, en París, ¿por qué hace más calor a unos 1500 m de altura que junto al suelo?",
+   "opciones": [
+    "Porque una borrasca empuja aire cálido solo a ras de suelo",
+    "Porque, bajo el anticiclón y en una noche en calma, el suelo se enfría y el aire frío queda atrapado abajo",
+    "Porque la DANA calienta el aire cuando sube",
+    "Porque el chorro sopla con fuerza sobre la ciudad"
+   ],
+   "correcta": 1,
+   "explicacion": "Junto al suelo hay entre 0,4 y 3,4 °C y a 850 hPa casi 7 °C: es una [[inversion-termica|inversión térmica]] de noche en calma bajo el anticiclón ([mira aquí](#ver:48.8,2.3,6,t850+msl,72))."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 103,
+  "turns": 7,
+  "reference_cost_usd": 0.512108,
+  "generated": "2026-12-03T09:00",
+  "dwd_valid": "2026-12-03T06:00"
+ }
+}

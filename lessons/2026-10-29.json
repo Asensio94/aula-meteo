@@ -1,0 +1,70 @@
+{
+ "titular": "Un bloqueo se arma en el Atlántico y deja la Península con tiempo tranquilo",
+ "entradilla": "Una borrasca muy profunda junto a Groenlandia se va debilitando mientras se levanta una gran dorsal frente a Europa. El fin de semana esa dorsal puede convertirse en un bloqueo que aparta las borrascas de la península ibérica.",
+ "europa": "Hoy, jueves 29 a las 00 UTC, la gran protagonista está lejos: una [[borrasca|borrasca]] de **945 hPa** sobre el mar de Irminger, entre Groenlandia e Islandia. Es muy profunda: tiene 35 hPa menos que el aire que la rodea. En la [[carta-de-analisis|carta del DWD]] de las 06 UTC se ve su [[frentes|frente frío]], que baja hacia el suroeste y cruza medio Atlántico. En el [[satelite|satélite]] infrarrojo ese frente es una larga banda blanca con forma de gancho. [Mira aquí](#ver:59.5,-37.0,4,msl+sat,0).\n\nAl otro lado tenemos aire tranquilo. Un [[anticiclon|anticiclón]] de 1030 hPa se sitúa sobre Alemania y otro más débil al noroeste de Lisboa. Por eso casi toda Europa occidental tiene isobaras muy separadas y poco viento.\n\n**Qué cambia en tres días:**\n\n- **Mañana, viernes 30.** La borrasca de Irminger se va rellenando: sube a 969 hPa. Pero arriba la [[corriente-en-chorro|corriente en chorro]] se acelera al oeste de Irlanda, con un núcleo de **292 km/h**. Ese río de viento empuja aire templado hacia el norte y levanta una [[vaguada-y-dorsal|dorsal]], una cresta en el [[geopotencial-500|mapa de 500 hPa]], desde la Península hasta las islas británicas. [Fíjate en el mapa de altura](#ver:52.0,-15.0,4,z500+jet250,24).\n- **Pasado mañana, sábado 31.** La dorsal crece. A su derecha, una vaguada baja desde Polonia hacia Europa central. A su izquierda, el extremo sur de la vaguada atlántica se queda atrás, al norte de Canarias. Allí deja una borrasca débil, de unos 1011 hPa, con mucha lluvia en alta mar: hasta 157 mm en 12 h mañana al sur de Azores.\n- **Domingo 1 (00 UTC).** La dorsal se cierra en una gran cúpula de aire templado al noroeste de Galicia. En superficie hay un anticiclón de **1038 hPa** al oeste de Irlanda. Justo al sur queda una bolsa fría aislada, una [[dana|DANA]], al norte de Canarias. Una alta encima de una baja es la forma típica de un [[bloqueo|bloqueo]]. Mientras tanto, en el este, otra bolsa fría se descuelga sobre Hungría. [Mira aquí el bloqueo](#ver:44.0,-15.0,4,z500+msl,72).\n\nCon un bloqueo, las borrascas del Atlántico ya no pueden seguir hacia el este. Tienen que rodearlo por el norte, cerca de Groenlandia e Islandia. Ojo: a +72 h los bloqueos son difíciles de predecir y el modelo puede moverlo o deshacerlo antes.",
+ "foco": "La península ibérica y Baleares quedan casi todo el periodo bajo presiones altas, entre 1017 y 1027 hPa. En la [[carta-de-analisis|carta del DWD]] de las 06 UTC se ve una **H** de 1025 hPa en el centro peninsular y una **T** pequeña cerca de Valencia. El modelo, en cambio, pone el anticiclón algo más al oeste, frente a Lisboa. Son diferencias pequeñas, típicas de una situación con poca presión de diferencia entre zonas.\n\n**Temperaturas.** Con el [[anticiclon|anticiclón]], el aire baja despacio y el cielo queda bastante despejado. Por eso las noches son frías en el interior: hoy hay mínimas de −1 °C en algún punto. De día se llega a unos 26 °C en las zonas más cálidas. A 850 hPa (unos 1500 m) la [[masas-de-aire|masa de aire]] baja de unos 12 °C de media a unos 10 °C el domingo. El fin de semana irá refrescando poco a poco, porque el bloqueo deja entrar algo de aire del norte por su lado este.\n\n**Lluvia y tormentas.** Las bajas débiles del Mediterráneo dejan algo de nubosidad y chubascos sueltos. Lo más que acumula el modelo en 12 h son 4–6 mm entre hoy y mañana. Hay [[inestabilidad-y-cape|CAPE]] de hasta 1352 J/kg al sureste de Murcia y en el mar de Alborán. Por eso puede haber algún chubasco [[tormentas|tormentoso]] cerca de la costa del sureste, sobre todo en el mar. [Mira aquí](#ver:37.0,-2.0,5,cape+precip,24). Lo más lluvioso llega en la mañana del sábado 31: hasta 12,5 mm en algún punto entre 00 y 12 UTC. [Compruébalo aquí](#ver:39.5,-2.0,5,precip+msl,60). La lluvia fuerte del Atlántico se queda lejos, hacia Azores y Canarias.\n\n**Viento.** Será flojo o moderado, como mucho de unos 47 km/h en las zonas más expuestas.",
+ "leccion": {
+  "concepto": "bloqueo",
+  "texto": "Hoy vas a aprender a reconocer un [[bloqueo|bloqueo]] en el [[geopotencial-500|mapa de 500 hPa]].\n\n1. Abre el mapa de altura de mañana, a las 00 UTC del viernes. Las isohipsas (las líneas de altura) van más o menos de oeste a este, con alguna ondulación. Es la circulación normal del oeste.\n2. Pasa al domingo 1 a las 00 UTC: [mira aquí](#ver:42.0,-15.0,4,z500+msl,72). Busca dos cosas. Al noroeste de Galicia, las líneas forman una gran cúpula de 584 dam: es aire templado y alto. Al norte de Canarias, justo debajo, hay un círculo cerrado de 569 dam: es una [[dana|DANA]].\n3. Fíjate en la presión en superficie. Encima hay un anticiclón de 1038 hPa al oeste de Irlanda y debajo una borrasca débil. *Una alta al norte de una baja* es la señal clásica de bloqueo.\n4. Ahora sigue el camino de las borrascas. Ya no pueden ir recto hacia Europa: tienen que rodear la cúpula por el norte, cerca de Groenlandia.\n\nCuando veas una alta encima de una baja, piensa en un atasco: el tiempo puede quedarse igual varios días."
+ },
+ "conceptos": [
+  "borrasca",
+  "carta-de-analisis",
+  "frentes",
+  "satelite",
+  "anticiclon",
+  "corriente-en-chorro",
+  "vaguada-y-dorsal",
+  "geopotencial-500",
+  "dana",
+  "bloqueo",
+  "masas-de-aire",
+  "inestabilidad-y-cape",
+  "tormentas"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "El domingo 1 a las 00 UTC, ¿por qué las borrascas del Atlántico no llegarán a la Península?",
+   "opciones": [
+    "Porque el chorro se ha ido hacia el sur de África",
+    "Porque todas las borrascas se han rellenado y ya no queda ninguna",
+    "Porque una alta al oeste de Irlanda, con una baja aislada al sur, bloquea el paso del oeste",
+    "Porque el anticiclón de Marruecos se ha movido hasta Francia"
+   ],
+   "correcta": 2,
+   "explicacion": "Se forma un [[bloqueo|bloqueo]]: hay una cúpula de 584 dam y un anticiclón de 1038 hPa encima de una DANA al norte de Canarias. Las borrascas tienen que rodearlo por el norte. [Mira aquí](#ver:44.0,-15.0,4,z500+msl,72)."
+  },
+  {
+   "pregunta": "¿Qué le pasa a la gran borrasca del mar de Irminger entre hoy y el sábado?",
+   "opciones": [
+    "Se ahonda y baja de 945 a 920 hPa",
+    "Se rellena: su presión sube de 945 a unos 994 hPa",
+    "Se mueve hasta el golfo de Vizcaya",
+    "Se queda igual, sin cambiar de presión"
+   ],
+   "correcta": 1,
+   "explicacion": "Su presión central sube cada día: 945, 969 y 994 hPa. Una [[borrasca|borrasca]] que sube de presión pierde fuerza; por eso sus isobaras están cada vez más separadas. [Mira aquí](#ver:62.0,-38.0,4,msl,48)."
+  },
+  {
+   "pregunta": "Mañana, ¿dónde es más probable algún chubasco tormentoso en la región foco?",
+   "opciones": [
+    "En Galicia, por la llegada de un frente atlántico",
+    "En los Pirineos, por el viento del norte",
+    "En el centro peninsular, bajo el anticiclón",
+    "Cerca de la costa del sureste y en el mar de Alborán, donde hay más CAPE"
+   ],
+   "correcta": 3,
+   "explicacion": "El [[inestabilidad-y-cape|CAPE]] más alto de la región, hasta 1352 J/kg, está al sureste de Murcia. Hay más el sábado en Alborán. En el centro, el anticiclón frena el aire que sube. [Mira aquí](#ver:37.0,-2.0,5,cape+precip,24)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 70,
+  "turns": 7,
+  "reference_cost_usd": 0.3767378,
+  "generated": "2026-10-29T09:00",
+  "dwd_valid": "2026-10-29T06:00"
+ }
+}

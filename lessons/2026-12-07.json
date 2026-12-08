@@ -1,0 +1,71 @@
+{
+ "titular": "Un gran anticiclón frena al Atlántico mientras una DANA se aleja hacia África",
+ "entradilla": "Un anticiclón de más de 1040 hPa sobre el centro de Europa trae calma, heladas y nieblas, y obliga a las borrascas atlánticas a desviarse hacia el norte. A partir del miércoles se retira hacia el Cantábrico y deja pasar aire más frío y viento por el noreste.",
+ "europa": "El protagonista de hoy es un [[anticiclon|anticiclón]] enorme. Su centro, sobre Alemania, marca 1042 hPa a las 00 UTC. La carta del DWD de las 06 UTC lo dibuja igual: una gran **H** de 1040 entre Bélgica y Alemania. Dentro de un anticiclón el aire baja despacio, se seca y despeja el cielo. Por eso hay noches muy frías, nieblas y casi nada de viento. [Mira aquí cómo se separan las isobaras](#ver:49.0,5.0,4,msl,0).\n\nEn el Atlántico la escena es muy distinta. Una [[borrasca|borrasca]] de 992 hPa gira a medio camino entre Terranova e Irlanda. En el [[satelite|satélite]] se ve su gran remolino de nubes en forma de coma y una larga banda nubosa (sus [[frentes|frentes]]) que llega hasta Escocia, pero que no consigue entrar en el continente. [Fíjate en el satélite](#ver:52.0,-15.0,3,sat,0). El anticiclón hace de muro: las borrascas se desvían hacia el norte.\n\nAl sur hay un tercer personaje, pequeño pero activo: una [[dana|DANA]]. Es una bolsa de aire frío en altura que se ha separado de la circulación general. Hoy está sobre Andalucía occidental (564 dam en el [[geopotencial-500|mapa de 500 hPa]]). En lugar de quedarse, se irá hacia el sur: mañana estará al sur del mar de Alborán y el jueves sobre el Sáhara argelino.\n\nCómo evoluciona:\n\n- **Mañana, martes**: una nueva borrasca se ahonda al este de Terranova hasta 976 hPa. La empuja una [[corriente-en-chorro|corriente en chorro]] de 255 km/h. El anticiclón se desliza hacia Bretaña (1040 hPa).\n- **Miércoles**: el chorro pasa por encima del anticiclón y baja por Escocia (242 km/h) hacia el mar del Norte. Sobre Escandinavia y el este de Europa se marca una [[vaguada-y-dorsal|vaguada]], y por su lado oeste baja aire frío del norte. Sobre Provenza aparece una baja débil.\n- **Jueves, 00 UTC**: una borrasca de 976 hPa se sitúa en el mar de Noruega. Su frente frío deja una banda de lluvia que baja hasta los Alpes, y la baja del golfo de Génova se profundiza hasta 1014 hPa. El anticiclón se retira al País Vasco (1034 hPa). [Mira la banda de lluvia](#ver:52.0,8.0,4,msl+precip,72).\n\nA 72 horas los detalles todavía pueden cambiar, sobre todo la posición y la fuerza de esa baja mediterránea.",
+ "foco": "La península queda entre dos influencias: el anticiclón, que se extiende desde el norte, y la [[dana|DANA]], que hoy pasa por el sur camino de África.\n\n**Hoy, lunes.** El aire frío en altura de la DANA hace la atmósfera más [[inestabilidad-y-cape|inestable]] (hasta 672 J/kg de CAPE). Entre las 00 y las 12 UTC el modelo deja chubascos en algunos puntos, con un máximo de unos 40 mm en 12 h. Lo lógico es que caigan en el sur y el entorno de Alborán, cerca de la DANA, y con alguna [[tormentas|tormenta]]. [Mira la lluvia de esta mañana](#ver:37.0,-3.5,5,precip+cape,12).\n\n**Martes y miércoles.** La DANA se aleja y las lluvias se quedan en algo débil y disperso, con 3 a 7 mm como mucho en 12 h. Manda el anticiclón: noches despejadas y heladas en el interior, con hasta −7 °C a medianoche en los puntos más fríos. A mediodía se llega a 18–19 °C en la costa sur.\n\n**Del miércoles al jueves.** Cambia el viento. El anticiclón se centra en el Cantábrico y se forma una baja en el golfo de Génova. Entre los dos se aprietan las isobaras en el noreste, y el viento máximo pasa de unos 45 km/h a 61–62 km/h. Es el esquema típico del cierzo en el valle del Ebro y de la tramontana en el Ampurdán y Menorca, dos [[vientos-regionales|vientos regionales]]. Ese aire viene del norte, así que en el noreste refresca: a 850 hPa la temperatura baja de cero en algunos puntos.",
+ "francia": "Francia está hoy debajo del anticiclón, y eso se nota en dos cosas: calma y frío junto al suelo.\n\n**Lunes y martes.** Con cielo despejado y sin viento, el suelo pierde mucho calor por la noche. A medianoche se llega a −12 °C hoy y a −14,6 °C el martes en los puntos más fríos, seguramente valles de montaña. Fíjate en una pista: a unos 1500 m hay +4 o +5 °C, pero junto al suelo se está bajo cero. Hay más calor arriba que abajo. Es una [[inversion-termica|inversión térmica]], que encierra la humedad y favorece la [[niebla|niebla]] en las llanuras. No llueve.\n\n**Miércoles.** El anticiclón se retira hacia el suroeste y el chorro, que ahora baja por el mar del Norte, empuja aire más frío por el noreste (hasta −3 °C a 850 hPa). Vuelven las nubes y algunas lluvias débiles, y el viento sube hasta 63 km/h a mediodía.\n\n**Jueves, 00 UTC.** Con la baja del golfo de Génova ahondándose, el sureste se lleva la peor parte: hasta 28,6 mm en las 12 h anteriores, probablemente entre Provenza, los Alpes y Córcega. Entre esa baja y el anticiclón del Cantábrico, lo esperable es mistral en el valle del Ródano. [Mira el sureste el jueves](#ver:44.0,5.0,5,msl+precip+wind10,72).\n\n**París y alrededores.** *Lunes*: −1,7 a 1,3 °C a medianoche y apenas 0,7–1,7 °C a mediodía, un día gris y helador. Seco, con viento de 7 km/h como mucho. *Martes*: −2,6 a −1,1 °C a medianoche y 0,9–3,4 °C a mediodía. Seco y en calma (4–6 km/h). *Miércoles*: sube la temperatura, con 3,9–5,4 °C a medianoche y 9,9–11,7 °C a mediodía. Puede caer alguna gota (0,2–0,4 mm) y el viento sube hasta 22 km/h. *Jueves, 00 UTC*: 9–10 °C, 1 mm en las 12 h anteriores y viento de 13 km/h. Son valores en ese momento, no mínimas ni máximas exactas.",
+ "leccion": {
+  "concepto": "anticiclon",
+  "texto": "Hoy vamos a seguir un [[anticiclon|anticiclón]] durante tres días y a ver qué hace con el viento.\n\n1. Abre la capa de presión en +0 h y busca la **A** sobre Alemania: 1042 hPa. [Mira aquí](#ver:49.0,6.0,4,msl,0). Las isobaras están muy separadas en Francia y Alemania. Eso significa poco viento.\n2. Pasa a +24 h. El centro se ha ido a Bretaña (1040 hPa). Busca París: casi no hay isobaras alrededor, y el viento no pasa de 4 km/h.\n3. Pasa a +72 h y añade las flechas de viento. [Mira aquí](#ver:43.5,4.0,5,msl+wind10,72). El centro está ahora en el País Vasco (1034 hPa) y hay una **B** en el golfo de Génova. Entre las dos, las isobaras se juntan sobre el golfo de León y el Ebro.\n4. Conclusión: el viento no sopla en el centro del anticiclón, sino en sus bordes, donde choca con una baja. Cuanto más juntas estén las isobaras, más fuerte sopla."
+ },
+ "conceptos": [
+  "anticiclon",
+  "borrasca",
+  "satelite",
+  "frentes",
+  "dana",
+  "geopotencial-500",
+  "corriente-en-chorro",
+  "vaguada-y-dorsal",
+  "inestabilidad-y-cape",
+  "tormentas",
+  "vientos-regionales",
+  "inversion-termica",
+  "niebla"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué apenas sopla el viento en París hoy y mañana?",
+   "opciones": [
+    "Porque la corriente en chorro pasa justo por encima",
+    "Porque está cerca del centro de un anticiclón, con las isobaras muy separadas",
+    "Porque una DANA frena el aire",
+    "Porque un frente frío se ha quedado parado sobre la ciudad"
+   ],
+   "correcta": 1,
+   "explicacion": "Cerca del centro de un [[anticiclon|anticiclón]] la presión es casi igual en todas partes, así que no hay nada que empuje el aire. [Mira aquí](#ver:48.5,2.0,5,msl+wind10,24): alrededor de París casi no hay isobaras."
+  },
+  {
+   "pregunta": "¿Qué hará la DANA que hoy está sobre Andalucía occidental en los próximos tres días?",
+   "opciones": [
+    "Subirá hacia Francia y traerá nieve a París",
+    "Se quedará fija sobre Andalucía hasta el jueves",
+    "Se alejará hacia el sur, hacia el norte de África",
+    "Se unirá a la borrasca de Terranova"
+   ],
+   "correcta": 2,
+   "explicacion": "En el mapa de 500 hPa, el pequeño círculo cerrado baja de Andalucía al sur de Alborán, luego al este de Marruecos y el jueves al Sáhara argelino. [Mira aquí](#ver:33.0,-2.0,4,z500,48) cómo sigue la [[dana|DANA]]."
+  },
+  {
+   "pregunta": "El jueves, ¿dónde es más probable el viento más fuerte en el entorno de Francia y el noreste peninsular?",
+   "opciones": [
+    "En el golfo de León y el valle del Ebro, entre el anticiclón y la baja de Génova",
+    "Justo en el centro del anticiclón, sobre el País Vasco",
+    "En París, por la llegada de la borrasca de Noruega",
+    "En el centro de la meseta castellana"
+   ],
+   "correcta": 0,
+   "explicacion": "Allí se juntan las isobaras, porque se encuentran la alta presión del Cantábrico y la baja de Génova. Es la zona típica de la tramontana, el mistral y el cierzo. [Mira aquí](#ver:43.0,3.0,5,msl+wind10,72) y repasa los [[vientos-regionales|vientos regionales]]."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 85,
+  "turns": 7,
+  "reference_cost_usd": 0.4793166,
+  "generated": "2026-12-07T09:00",
+  "dwd_valid": "2026-12-07T06:00"
+ }
+}

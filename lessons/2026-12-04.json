@@ -1,0 +1,74 @@
+{
+ "titular": "Una DANA baja de París a Andalucía mientras un anticiclón bloquea Europa",
+ "entradilla": "Un gran anticiclón domina Europa y frena las borrascas atlánticas. Bajo él, una pequeña bolsa de aire frío en altura sale de Francia hacia el sur y traerá chubascos a la península el domingo, mientras París se queda en calma y cada vez más fría.",
+ "europa": "Europa empieza el fin de semana bajo un enorme [[anticiclon|anticiclón]]. Hoy a las 00 UTC el modelo marca más de 1040 hPa entre el sur de Alemania, Chequia y los Balcanes, y otro núcleo de 1036 hPa sobre Castilla y León. En un anticiclón el aire baja despacio y seca la atmósfera. Por eso el [[satelite|satélite]] de esta mañana muestra casi todo el continente sin nubes altas. [Mira aquí](#ver:47.0,6.0,4,msl+sat,0).\n\nEn altura hay un detalle curioso. En el [[geopotencial-500|mapa de 500 hPa]] aparece un pequeño círculo cerrado justo sobre París. Es una [[dana|DANA]] débil (572 dam), una bolsa de aire algo más frío que se ha quedado aislada en medio del buen tiempo. Es la protagonista del día: en vez de irse con la circulación general, se desliza hacia el sur. Mañana estará sobre el valle del Loira y el domingo de madrugada sobre Aragón (565 dam). En la noche del domingo al lunes llegará a Andalucía occidental, con una pequeña [[borrasca|borrasca]] en superficie al sureste del golfo de Cádiz. [Fíjate en su viaje](#ver:44.0,0.0,5,z500+t850,48).\n\n¿Por qué se va hacia el sur? Porque desde el Atlántico crece una [[vaguada-y-dorsal|dorsal]], una cresta de aire cálido en altura. El anticiclón que mañana está al oeste de Irlanda (1032 hPa) se coloca el domingo sobre Escocia, con 1043 hPa, y el lunes en el sur del mar del Norte. Con un anticiclón al norte y una DANA al sur se forma un [[bloqueo|bloqueo]]: la circulación del oeste se atasca. La [[corriente-en-chorro|corriente en chorro]], con núcleos de más de 200 km/h, se ve obligada a pasar muy al norte, entre Islandia y Escocia.\n\nPor eso las borrascas atlánticas se quedan lejos. La [[carta-de-analisis|carta del DWD]] de las 06 UTC dibuja un largo [[frentes|frente frío]] desde Noruega hasta el suroeste de Irlanda, que acaba en una baja junto a Azores. En el satélite es la gran banda blanca y curva sobre el océano. Esa baja deja mañana hasta 63 mm en 12 h cerca de Azores. El domingo y el lunes, nuevas borrascas al este de Terranova (991 hPa a +72 h) se frenan contra el muro del anticiclón. [Mira aquí](#ver:50.0,-22.0,3,msl+precip,72).\n\nEn el otro extremo del Mediterráneo, una baja fría junto a Chipre trae lluvias fuertes: el lunes a primera hora, hasta 73 mm en 12 h al este de la isla.\n\nUn aviso honesto: las DANA son de lo más difícil de prever. A tres días, el modelo puede mover su posición unos cientos de kilómetros.",
+ "foco": "Hoy y mañana manda el anticiclón de Castilla y León. Habrá cielos bastante despejados, viento flojo en el interior y mucha diferencia entre la noche y el día. A medianoche, el modelo da hasta −3 °C hoy y −5,9 °C mañana en los puntos más fríos de la Meseta. A mediodía se alcanzan 19–20 °C en las zonas más templadas. Es el sello de la [[inversion-termica|inversión térmica]]: en las noches largas y en calma el suelo se enfría y el aire frío se queda estancado abajo, con posibles [[niebla|nieblas]] en los valles. Hoy y mañana apenas llueve (como mucho 4–5 mm en 12 h en algún punto).\n\nEl cambio llega con la [[dana|DANA]] que baja desde Francia. A su alrededor, sobre todo por delante de ella, el aire se ve obligado a subir. Además, el aire de arriba se enfría: la temperatura mínima a 850 hPa en la región baja de 2 °C a −0,7 °C el domingo a mediodía. Aire más frío en altura sobre un suelo todavía templado hace la atmósfera más inestable. El [[inestabilidad-y-cape|CAPE]] sube a 256–336 J/kg: es poco, pero basta para algún chubasco con [[tormentas|tormenta]].\n\nEl domingo (pasado mañana) es el día de lluvia. Entre las 00 y las 12 UTC, el modelo da hasta 43 mm en 12 h en algún punto, y entre las 12 y las 24 UTC, hasta 25 mm. Serán [[precipitacion|chubascos]] irregulares: mucho en unos sitios y casi nada en otros, algo típico de una DANA. [Mira dónde caen](#ver:38.5,-3.0,5,precip+z500,60).\n\nEl viento no será protagonista: a 10 m no pasa de 45 km/h en los puntos más expuestos, donde las isobaras se aprietan entre el anticiclón y la baja de Cádiz.",
+ "francia": "Francia vive el lado tranquilo del [[anticiclon|anticiclón]], con presiones entre 1030 y 1042 hPa. Lo más llamativo es el frío nocturno. A medianoche el modelo da −12,5 °C hoy, −13,4 °C mañana y hasta −17,9 °C el domingo de madrugada en los puntos más fríos, que suelen ser los valles de montaña. Mientras tanto, cerca del Mediterráneo se rondan los 14–15 °C a mediodía.\n\nLa [[dana|DANA]] que hoy está sobre París casi no se nota en superficie. Deja nubes y algo de lluvia débil: como mucho 3–7 mm en 12 h en algún punto del país entre hoy y el domingo. Cuando se marcha hacia España, el norte queda bajo aire más templado en altura: en París, la temperatura a 850 hPa sube de 2 °C a 6 °C el domingo. Aun así, junto al suelo hace cada vez más frío. Es la misma [[inversion-termica|inversión]] que en la Meseta, pero aquí más persistente, porque el anticiclón está justo encima.\n\nEl domingo el viento a 10 m llega a 38 km/h en algún punto, probablemente en el sur. Allí las isobaras se aprietan entre el anticiclón del norte y las bajas presiones de los Alpes y el Mediterráneo, y el [[viento-y-presion|viento]] corre paralelo a ellas. [Mira aquí](#ver:46.0,3.0,5,msl+wind10,60).\n\n**París y alrededores.** Hoy, viernes, el modelo da entre 5 y 7,5 °C a medianoche y entre 6 y 7,5 °C a mediodía. El cielo estará gris, con lloviznas muy débiles: 0,7 mm por la mañana y 0,5 mm por la tarde-noche. El viento estará casi en calma, entre 7 y 8 km/h. El sábado se esperan 5–5,6 °C a medianoche y 3,6–5,1 °C a mediodía. Puede caer alguna gota (0,2 mm por la mañana y 0,1 mm por la noche), con viento de 6–8 km/h. El domingo se baja a 1,9–3,9 °C de madrugada y a mediodía se llega a 4,1–5,8 °C, sin lluvia y con algo de brisa (hasta 11 km/h). La noche del domingo al lunes es la más fría: entre −1,8 y −1,1 °C a medianoche, seca y casi sin viento (7 km/h), así que es probable una helada débil.",
+ "leccion": {
+  "concepto": "bloqueo",
+  "texto": "Hoy vas a reconocer un [[bloqueo|bloqueo]] con tus propios ojos.\n\n1. Abre el [[geopotencial-500|mapa de 500 hPa]] del domingo a las 00 UTC: [mira aquí](#ver:52.0,-5.0,4,z500+jet250,48). Busca el pequeño círculo cerrado sobre Aragón: es la DANA.\n2. Sube la vista hacia el norte. Sobre las islas Británicas, las líneas se curvan hacia arriba y forman una dorsal. Si cambias a presión en superficie ([mira aquí](#ver:52.0,-5.0,4,msl,48)), verás debajo un anticiclón de 1043 hPa sobre Escocia.\n3. Activa la capa del chorro. Fíjate en que el viento rápido no cruza Europa de oeste a este: rodea la dorsal por el norte, entre Islandia y Escocia.\n4. Mira al oeste a +72 h: la borrasca de 991 hPa al este de Terranova está detenida en mitad del océano.\n5. Conclusión: un alto al norte y un bajo justo al sur, uno sobre otro, forman un bloqueo (se llama «de tipo Rex»). Mientras dure, el tiempo cambia poco: calma y frío en el norte, chubascos alrededor de la DANA en el sur."
+ },
+ "conceptos": [
+  "anticiclon",
+  "satelite",
+  "geopotencial-500",
+  "dana",
+  "borrasca",
+  "vaguada-y-dorsal",
+  "bloqueo",
+  "corriente-en-chorro",
+  "carta-de-analisis",
+  "frentes",
+  "inversion-termica",
+  "niebla",
+  "inestabilidad-y-cape",
+  "tormentas",
+  "precipitacion",
+  "viento-y-presion"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué el domingo se espera bastante más lluvia en la península que en París?",
+   "opciones": [
+    "Porque un frente atlántico entra por Galicia",
+    "Porque la DANA se ha desplazado desde Francia hasta el interior peninsular",
+    "Porque el anticiclón de Castilla se refuerza",
+    "Porque el chorro pasa justo sobre el Mediterráneo"
+   ],
+   "correcta": 1,
+   "explicacion": "La [[dana|DANA]] que hoy está sobre París baja el domingo hasta Aragón y luego a Andalucía. A su alrededor el aire asciende y aparecen chubascos, mientras París queda bajo el anticiclón. [Mira aquí](#ver:42.0,-2.0,5,z500+precip,60)."
+  },
+  {
+   "pregunta": "En el mapa de altura del domingo a las 00 UTC, ¿qué combinación indica que hay un bloqueo?",
+   "opciones": [
+    "Una dorsal con anticiclón sobre las islas Británicas y una DANA justo al sur, sobre Aragón",
+    "Un chorro recto de oeste a este cruzando Francia",
+    "Una borrasca profunda sobre Escocia",
+    "Líneas de 500 hPa casi rectas y sin ondulaciones"
+   ],
+   "correcta": 0,
+   "explicacion": "Un alto al norte y un bajo al sur, uno encima del otro, atascan la circulación del oeste. Es un [[bloqueo|bloqueo]] de tipo Rex. [Mira aquí](#ver:50.0,-3.0,4,z500+msl,48)."
+  },
+  {
+   "pregunta": "La noche del domingo al lunes, sobre París hay unos 5 °C a 850 hPa, pero a 2 m el modelo da alrededor de −1,5 °C. ¿Qué explica esa diferencia?",
+   "opciones": [
+    "La llegada de aire ártico junto al suelo con viento del norte",
+    "Un frente frío que acaba de pasar",
+    "Una inversión térmica bajo el anticiclón: noche larga, cielo poco nuboso y viento en calma",
+    "Un viento fuerte que mezcla el aire de arriba abajo"
+   ],
+   "correcta": 2,
+   "explicacion": "Con presiones de más de 1040 hPa y viento casi en calma, el suelo se enfría y el aire frío se queda abajo, debajo de una capa más templada: es una [[inversion-termica|inversión térmica]]. [Mira aquí](#ver:48.8,2.3,6,msl+t850,72)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 101,
+  "turns": 7,
+  "reference_cost_usd": 0.514208,
+  "generated": "2026-12-04T09:00",
+  "dwd_valid": "2026-12-04T06:00"
+ }
+}

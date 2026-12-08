@@ -1,0 +1,69 @@
+{
+ "titular": "Autopista atlántica: un frente frío riega Portugal y Francia queda bajo el chorro",
+ "entradilla": "Dos borrascas muy profundas en el norte y un chorro casi recto lanzan frentes hacia el oeste de Europa. Esta tarde el centro de Portugal se lleva el chaparrón más fuerte, y Francia encadena tres días de lluvia y viento.",
+ "europa": "Hoy, miércoles, el norte de Europa tiene dos [[borrasca|borrascas]] muy profundas. Una está sobre el mar del Norte, junto a Dinamarca, y a medianoche marcaba unos 967 hPa. La otra está en el Atlántico, al oeste de Irlanda, con unos 964 hPa. Al sur, el [[anticiclon|anticiclón]] de Marruecos llega a 1026 hPa. Entre las bajas y el anticiclón, las [[presion-atmosferica|isobaras]] van muy juntas sobre el Atlántico y Europa central. Eso significa [[viento-y-presion|viento]] fuerte del oeste. [Mira aquí cómo se aprietan](#ver:50.0,-5.0,3,msl+wind10,0).\n\nA unos 10 km de altura, la [[corriente-en-chorro|corriente en chorro]] corre casi recta de oeste a este. Su núcleo, al noroeste de la Península, llega a 94 m/s (337 km/h). Es una autopista que empuja un frente tras otro hacia Europa occidental. [Fíjate en la franja morada del mapa de altura](#ver:45.0,-10.0,3,jet250+z500,0).\n\nLa carta del DWD de las 12 UTC de hoy dibuja un largo [[frentes|frente frío]] (línea azul con triángulos). Va desde el Atlántico y pasa por el Cantábrico y el golfo de León hasta una pequeña baja en el golfo de Génova. En el [[satelite|satélite]] de las 16 UTC se ve el remolino de la borrasca atlántica y la banda de nubes que barre el norte peninsular.\n\nCómo evoluciona:\n\n- **Mañana (jueves 19):** la borrasca atlántica se rellena algo (973 hPa) y empuja el frente sobre Portugal y el noroeste peninsular. La del mar del Norte se marcha al Báltico. El chorro baja hacia Francia y los Alpes: 85 m/s al noreste de Lyon.\n- **Pasado mañana (viernes 20):** la borrasca atlántica, ya débil (991 hPa), se acerca al sur de Irlanda y su lluvia cruza Francia. En Hungría se forma otra baja (987 hPa). Sobre Castilla-La Mancha se instala un anticiclón de 1024 hPa.\n- **Sábado 21 (+72 h):** al oeste de Irlanda aparece una nueva borrasca (986 hPa) bajo una [[vaguada-y-dorsal|vaguada]] que se hunde en el Atlántico. La circulación deja de ir recta y se ondula. El aire llega del suroeste a la Península y a Francia. [Compara el mapa de altura del sábado](#ver:48.0,-10.0,3,z500+t850,72). A tres días vista, el modelo aún puede cambiar dónde se coloca esa vaguada.",
+ "foco": "La Península queda en el borde sur de la autopista atlántica. El [[frentes|frente frío]] del Cantábrico ha dejado esta mañana hasta 21 mm en 12 horas en el norte. Lo más fuerte llega esta tarde y esta noche. Una [[vaguada-y-dorsal|vaguada]], que a medianoche estará sobre Asturias, empuja el frente hacia el interior. El modelo da hasta 73 mm entre las 12 y las 24 UTC de hoy en el centro de Portugal, en la zona de la sierra da Estrela. Es [[precipitacion|lluvia]] frontal y orográfica a la vez: el frente obliga al aire húmedo atlántico a subir, y las montañas lo levantan todavía más. [Mira aquí la mancha de lluvia](#ver:40.5,-7.0,6,precip+msl,24).\n\nEl viento también se nota. A 10 m de altura puede llegar a 77 km/h esta noche y a 75 km/h mañana a mediodía, sobre todo en las zonas expuestas del norte y del oeste. Mientras, el sureste está bajo una dorsal centrada en Murcia y tiene otro tiempo: a mediodía de hoy el modelo da hasta 28 °C en algún punto, y mañana hasta 26 °C.\n\nDetrás del frente entra aire más fresco. Hoy la temperatura media a 850 hPa ronda los 11 °C, y mañana a mediodía baja a unos 7 °C. El viernes el anticiclón se asienta sobre Castilla-La Mancha. Con el cielo más despejado y poco viento, el suelo pierde calor de noche: a medianoche del viernes el interior puede bajar hasta −3 °C en algún punto. Aun así, el oeste no se queda seco. Siguen cayendo entre 15 y 25 mm cada 12 horas en algún punto hasta el sábado, cuando se acerca un nuevo frente atlántico. Baleares queda lejos de las zonas de lluvia intensa que detecta el modelo.",
+ "francia": "Francia está justo debajo de la [[corriente-en-chorro|corriente en chorro]], y eso se nota. Hoy la presión baja a 982 hPa en el norte, el lado más cercano a la borrasca del mar del Norte. Las isobaras van apretadas, así que el viento a 10 m llega a 62 km/h hoy, a 77 km/h esta noche y a 75 km/h mañana a mediodía.\n\nEl mismo frente que riega la Península deja hoy hasta 30 mm entre las 00 y las 12 UTC en el sur del país, a lo largo de los Pirineos y el golfo de León. Después, lo que cambia respecto a España es que la lluvia no se va. Los restos de la borrasca atlántica entran por el oeste y dejan 35 mm el jueves y hasta 44 mm el viernes por la mañana (00–12 UTC) en algún punto. [Mira la banda de lluvia del viernes](#ver:47.0,2.0,5,precip+msl,60). El CAPE, la energía disponible para que el aire suba por sí solo, llega a unos 670 J/kg. No es mucho, pero basta para alguna [[tormentas|tormenta]] aislada. El aire también se enfría: el sábado, a 850 hPa, el punto más frío del país baja a −2 °C. En las cumbres alpinas el modelo da hasta −12 °C a medianoche. El sábado sube la presión y el viento amaina.\n\n**París y alrededores.** Hoy, miércoles, a mediodía hay unos 13 °C y a medianoche unos 10 °C. Caen chubascos débiles, de menos de 2 mm por la mañana y unos 3 mm por la tarde, con viento de hasta 30 km/h. El jueves vuelve a llover poco: unos 4 mm por la mañana y 2 mm por la tarde. A mediodía hay 12–13 °C y a medianoche 9 °C, con viento de hasta 30 km/h. El viernes caen unos 3 mm por la mañana y 4 mm por la tarde y noche. A mediodía hay 12–13 °C y a medianoche del sábado 8–9 °C. La presión sube de 990 a 1014 hPa y el viento afloja hasta 13 km/h.",
+ "leccion": {
+  "concepto": "frentes",
+  "texto": "Hoy vamos a seguir un [[frentes|frente frío]] desde la carta de análisis hasta el modelo.\n\n1. Abre la carta del DWD de las 12 UTC y busca la línea azul con triángulos que cruza el norte de España. Los triángulos apuntan hacia donde avanza el frente: hacia el sur y el este.\n2. Ahora pasa al modelo. Pon la precipitación y las isobaras de hoy a las 24 UTC: [mira aquí](#ver:41.0,-6.0,5,precip+msl,24). Verás una franja de lluvia larga y estrecha sobre Portugal y el noroeste. Esa forma alargada delata un frente.\n3. Fíjate en las isobaras sobre la franja. Se doblan un poco al cruzarla, porque el frente está en un surco de presión más baja.\n4. Por último, cambia a la temperatura a 850 hPa y compara hoy con mañana a las 12 UTC: [mira aquí](#ver:41.0,-5.0,5,t850,36). Detrás del frente, los colores se vuelven más fríos. Ese es el aire nuevo que llega.\n\nUna franja de lluvia, isobaras dobladas y un cambio de temperatura: esa es la firma de un frente frío."
+ },
+ "conceptos": [
+  "borrasca",
+  "anticiclon",
+  "presion-atmosferica",
+  "viento-y-presion",
+  "corriente-en-chorro",
+  "frentes",
+  "satelite",
+  "vaguada-y-dorsal",
+  "precipitacion",
+  "tormentas",
+  "masas-de-aire"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué llueve tanto esta tarde en el centro de Portugal?",
+   "opciones": [
+    "Porque el anticiclón de Marruecos empuja aire seco hacia el norte",
+    "Porque un frente frío obliga al aire húmedo atlántico a subir, y las montañas lo levantan aún más",
+    "Porque se forma una baja térmica por el calor del suelo",
+    "Porque hay mucha energía de tormenta (CAPE muy alto)"
+   ],
+   "correcta": 1,
+   "explicacion": "La lluvia sale de un [[frentes|frente]] guiado por una vaguada, y el relieve de la sierra da Estrela refuerza el ascenso del aire. Es [[precipitacion|lluvia]] frontal y orográfica, no de calor. [Mira aquí](#ver:40.5,-7.0,6,precip+msl,24)."
+  },
+  {
+   "pregunta": "Hoy a medianoche, ¿dónde esperarías el viento más fuerte?",
+   "opciones": [
+    "En el interior de Marruecos, bajo el anticiclón",
+    "En París, lejos de las borrascas",
+    "En el Atlántico entre Irlanda y la Península, donde las isobaras van más juntas",
+    "En Grecia, bajo la dorsal"
+   ],
+   "correcta": 2,
+   "explicacion": "Cuanto más juntas van las isobaras, más fuerte sopla el [[viento-y-presion|viento]]. Hoy se aprietan entre las borrascas del norte y el anticiclón de Marruecos. [Mira aquí](#ver:50.0,-10.0,4,msl+wind10,0)."
+  },
+  {
+   "pregunta": "Después de pasar el frente frío por la Península, ¿qué verás en el mapa de temperatura a 850 hPa?",
+   "opciones": [
+    "Colores más cálidos, porque llega aire africano",
+    "Ningún cambio, porque el frente solo trae nubes",
+    "Colores más cálidos solo en el Cantábrico",
+    "Colores más fríos, porque entra una masa de aire más fresca"
+   ],
+   "correcta": 3,
+   "explicacion": "Detrás de un frente frío llega aire más fresco: la media a 850 hPa sobre la Península baja de unos 11 °C hoy a unos 7 °C mañana a mediodía. [Mira aquí](#ver:41.0,-5.0,5,t850,36) y repasa las [[masas-de-aire|masas de aire]]."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 92,
+  "turns": 7,
+  "reference_cost_usd": 0.4904916,
+  "generated": "2026-11-18T16:43",
+  "dwd_valid": "2026-11-18T12:00"
+ }
+}

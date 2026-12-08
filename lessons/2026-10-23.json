@@ -1,0 +1,66 @@
+{
+ "titular": "Pasa el frente, entra el frío y el Atlántico prepara una borrasca explosiva",
+ "entradilla": "La borrasca del canal de la Mancha deja atrás aire fresco y un anticiclón sobre la Península. Mientras, en el Atlántico, un chorro muy potente fabrica otra borrasca que se hundirá hasta 950 hPa junto a Escocia.",
+ "europa": "La protagonista de hoy es una [[borrasca|borrasca]] profunda. A las 00 UTC estaba a unos 250 km al noroeste de Bretaña, con 975 hPa en el centro. En el [[satelite|satélite]] de las 08:20 UTC se ve de libro: una espiral de nubes enroscada sobre el canal de la Mancha y una cola nubosa que baja hacia el suroeste. La [[carta-de-analisis|carta del DWD]] de las 06 UTC la pone ya sobre el sur de Inglaterra, con unos 980 hPa. También dibuja su [[frentes|frente frío]] (la línea azul con triángulos) cruzando el norte de la Península. [Mira aquí](#ver:50.0,-4.0,5,msl+sat,0).\n\nEsta borrasca tiene encima su propia bolsa de aire frío en el [[geopotencial-500|mapa de 500 hPa]]. Cuando el centro en superficie y el de altura están uno encima del otro, la borrasca está madura y empieza a perder fuerza. Mañana a las 00 UTC estará al noreste de Países Bajos, ya en 988 hPa, y dejará lluvias fuertes allí: hasta 36 mm en 12 horas.\n\nEl segundo protagonista está en el Atlántico. La [[corriente-en-chorro|corriente en chorro]], ese río de viento a unos 10 km de altura, alcanza mañana unos 335 km/h en pleno océano. [Fíjate en el chorro](#ver:54.0,-25.0,4,jet250+msl,24). Justo debajo se forma una nueva borrasca de 980 hPa. El chorro la alimenta y la empuja hacia el este. En 24 horas su presión cae hasta 950 hPa, ya al norte de Escocia. Una caída de 30 hPa en un día es una [[ciclogenesis-explosiva|ciclogénesis explosiva]]. En altura la acompaña un hundimiento muy marcado, con unos 500 dam. [Mira lo apretadas que van las isobaras](#ver:57.0,-5.0,4,msl+wind10,48): eso significa temporal en Escocia, Irlanda y el mar del Norte, con lluvias de hasta 39 mm en 12 horas sobre Gales.\n\nPara el lunes a las 00 UTC (+72 h) el modelo lleva esa borrasca hacia Noruega. Mientras tanto, otra se acerca por el Atlántico, con 987 hPa. Su banda de lluvia, al norte de Azores, apunta hacia la Península. A tres días vista, su posición exacta todavía puede cambiar bastante.\n\nEn el Mediterráneo central el día es más tranquilo. Hay un [[anticiclon|anticiclón]] sobre los Alpes, y pasado mañana una pequeña depresión sobre el Adriático deja chubascos de hasta 36 mm.",
+ "foco": "**Hoy** el [[frentes|frente frío]] termina de cruzar el norte. La lluvia se queda sobre todo en esa zona: el modelo da hasta 14,5 mm entre las 00 y las 12 UTC. De madrugada, el viento llegó a rachas de 73 km/h, por la cercanía de la [[borrasca|borrasca]]. Durante el día irá aflojando.\n\nDetrás del frente entra aire más frío. La temperatura a 850 hPa (a unos 1500 m), el mejor termómetro de las [[masas-de-aire|masas de aire]], baja de una media de 9,7 °C a 7,8 °C. En algún punto del norte llega a rozar los 0 °C mañana a las 00 UTC. [Mira el aire fresco](#ver:41.0,-4.0,5,t850+msl,24).\n\nA la vez se instala un [[anticiclon|anticiclón]] de 1031–1032 hPa sobre la Península, con centros sobre Galicia y Aragón. El aire baja despacio, el cielo se despeja y el viento se calma por la noche. Con poco viento y sin nubes, el suelo pierde calor deprisa. Por eso, en la madrugada de **mañana**, el modelo marca hasta −1,3 °C: alguna helada débil en zonas altas del interior. Por el día, en el sur, aún se rozan los 25 °C. El modelo todavía deja algún chubasco disperso mañana por la mañana (hasta 13,9 mm), pero el tiempo es mayoritariamente seco.\n\n**Pasado mañana** cambia el decorado. El viento gira y empieza a traer aire del suroeste, más templado. El lunes a las 00 UTC la media a 850 hPa sube a 13,6 °C. Entre las 12 y las 24 UTC del domingo vuelve la lluvia (hasta 13,4 mm), probablemente en el oeste, con la llegada de aire atlántico más húmedo. Al ser +72 h, tómalo como una tendencia, no como un dato seguro.",
+ "leccion": {
+  "concepto": "masas-de-aire",
+  "texto": "Hoy puedes ver cómo una masa de aire frío entra en la Península y cómo, dos días después, la sustituye otra más templada.\n\n1. Abre la capa de temperatura a 850 hPa en el paso +0: [mira aquí](#ver:41.0,-4.0,4,t850,0). Fíjate en los colores sobre la Península: naranjas en el sur y tonos más claros en el norte.\n2. Avanza al paso +24. Los tonos fríos han bajado por el norte y el interior. La media cae a 7,8 °C y el mínimo ronda los 0 °C. Es el aire que ha entrado detrás del frente frío.\n3. Salta al paso +72: [mira aquí](#ver:40.0,-8.0,4,t850+msl,72). Los naranjas vuelven desde el suroeste y la media sube a 13,6 °C.\n4. Activa también la presión y sigue las isobaras. El viento corre casi paralelo a ellas, así que te dicen de dónde viene el aire nuevo.\n\nRecuerda: a 1500 m no influyen ni el sol de la tarde ni el frío de la noche, por eso se ve bien el «carácter» de cada masa de aire."
+ },
+ "conceptos": [
+  "borrasca",
+  "satelite",
+  "carta-de-analisis",
+  "frentes",
+  "geopotencial-500",
+  "corriente-en-chorro",
+  "ciclogenesis-explosiva",
+  "anticiclon",
+  "masas-de-aire"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué puede helar en zonas altas del interior peninsular en la madrugada de mañana, aunque de día se rocen los 25 °C en el sur?",
+   "opciones": [
+    "Porque la borrasca pasa justo por encima de la Península",
+    "Porque entra aire más frío tras el frente y el anticiclón deja noches despejadas y con poco viento",
+    "Porque sopla un viento fuerte del sur",
+    "Porque la lluvia enfría el suelo durante toda la noche"
+   ],
+   "correcta": 1,
+   "explicacion": "Detrás del frente llega aire más frío, y el [[anticiclon|anticiclón]] despeja el cielo y calma el viento, así que el suelo pierde mucho calor por la noche. [Mira aquí](#ver:41.0,-4.0,5,t850+msl,24)."
+  },
+  {
+   "pregunta": "Entre mañana y el lunes, la temperatura a 850 hPa sobre la Península sube de una media de 7,8 °C a 13,6 °C. ¿Qué significa eso?",
+   "opciones": [
+    "Que el sol de otoño calienta más el suelo",
+    "Que hay una inversión térmica en los valles",
+    "Que llega una masa de aire más templada desde el suroeste",
+    "Que se acerca una tormenta muy fuerte"
+   ],
+   "correcta": 2,
+   "explicacion": "A unos 1500 m el sol del día apenas influye. Un cambio así indica que ha llegado otra [[masas-de-aire|masa de aire]], en este caso templada y con origen atlántico. [Mira aquí](#ver:40.0,-8.0,4,t850+msl,72)."
+  },
+  {
+   "pregunta": "En la madrugada de pasado mañana (paso +48 h), ¿dónde soplará el viento más fuerte?",
+   "opciones": [
+    "Alrededor de Escocia e Irlanda, junto a la borrasca de 950 hPa",
+    "En el centro de la Península, bajo el anticiclón",
+    "Sobre los Alpes",
+    "Sobre Marruecos"
+   ],
+   "correcta": 0,
+   "explicacion": "El viento es más fuerte donde las isobaras van más apretadas, y eso ocurre alrededor de la borrasca que se ha ahondado de forma explosiva junto a Escocia. [Mira aquí](#ver:57.0,-5.0,4,msl+wind10,48)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 78,
+  "turns": 7,
+  "reference_cost_usd": 0.41342239999999997,
+  "generated": "2026-10-23T09:00",
+  "dwd_valid": "2026-10-23T06:00"
+ }
+}

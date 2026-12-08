@@ -1,0 +1,72 @@
+{
+ "titular": "Un frente atlántico se frena sobre Francia y el anticiclón vuelve el lunes",
+ "entradilla": "Una borrasca muy profunda junto a Islandia manda su frente hacia el oeste de Europa, pero un anticiclón potente en el este lo frena. Mientras, el Mediterráneo oriental se lleva las tormentas.",
+ "europa": "Hoy, viernes 27, el protagonista está al suroeste de Islandia: una [[borrasca|borrasca]] de unos 950 hPa, muy profunda, con las [[presion-atmosferica|isobaras]] muy apretadas a su alrededor. Encima tiene una bolsa de aire muy frío en altura (493 dam en el [[geopotencial-500|mapa de 500 hPa]]), así que es una borrasca madura y casi quieta.\n\nDe ella cuelga un largo sistema de [[frentes|frentes]]. En la carta del DWD se ve un frente ocluido (en rosa) que rodea Islandia y baja hasta las islas británicas. Allí se parte en dos: un frente cálido (rojo) que baja frente a Bretaña y Galicia, y un frente frío (azul) que se curva hacia el oeste por el Atlántico. En el [[satelite|satélite]] es la gran banda blanca en forma de coma. Detrás quedan unas nubes en panal: aire frío que pasa sobre un mar más templado. [Mira aquí](#ver:56.0,-15.0,4,msl+sat,0).\n\nLa [[corriente-en-chorro|corriente en chorro]] sopla con fuerza al este de Terranova (hasta 304 km/h mañana) y fabrica nuevas borrascas. Mañana, sábado, aparece una de unos 994 hPa al oeste de Irlanda, y el domingo varias de unos 970 hPa entre Islandia y el mar de Irminger.\n\nEl freno está en el este. El [[anticiclon|anticiclón]] de Escandinavia (1037 hPa hoy) se refuerza y se desplaza a Bielorrusia, donde llega a 1045 hPa el domingo. Hace de muro: los frentes atlánticos no pueden avanzar hacia el este y se quedan alargados sobre Francia y el golfo de Vizcaya durante el fin de semana.\n\nEn el Mediterráneo pasa otra cosa. Una [[vaguada-y-dorsal|vaguada]] que hoy está sobre Baleares se estira hacia el sur. Mañana deja una bolsa de aire frío en altura al sur de Túnez, casi una [[dana|DANA]]. Con el mar aún templado hay mucha energía para [[tormentas|tormentas]]: el [[inestabilidad-y-cape|CAPE]] pasa de 3000 J/kg cerca de Libia. [Fíjate en el mapa de altura y el CAPE](#ver:35.0,15.0,5,z500+cape,24). Las lluvias fuertes se van a Grecia: hasta 60 mm en 12 h mañana y hasta 101 mm al sur de Grecia en la noche del domingo al lunes.\n\nPara el lunes 30 el modelo muestra un anticiclón de 1033 hPa sobre el macizo Central y otro al este de Azores. Las borrascas se retiran al norte. A 72 horas el detalle puede cambiar, pero la tendencia a la estabilidad es clara.",
+ "foco": "Hoy la Península empezó la madrugada bajo un pequeño [[anticiclon|anticiclón]] centrado en Castilla y León (1022 hPa). Con cielo despejado y poco viento, el suelo pierde calor deprisa. Por eso a medianoche el termómetro marcaba hasta −10,6 °C en el punto más frío, seguramente en zonas altas del interior. En los valles pueden formarse [[inversion-termica|inversiones térmicas]] y algo de [[niebla|niebla]].\n\nEl frente atlántico del que hablamos en Europa llega por el noroeste. Entre las 00 y las 12 UTC de hoy deja hasta 14,3 mm en 12 horas. Como el frente se frena, la lluvia se repite: hasta 13,1 mm el sábado por la mañana y hasta 14,4 mm el domingo por la mañana. Son lluvias moderadas, sobre todo en Galicia y la cornisa cantábrica. En el resto, poca cosa. [Mira aquí la banda de lluvia el sábado](#ver:42.5,-6.0,5,msl+precip,36).\n\nEn Baleares, la [[vaguada-y-dorsal|vaguada]] en altura dejaba hoy de madrugada algo de inestabilidad: el [[inestabilidad-y-cape|CAPE]] llegaba a 504 J/kg y algún chubasco era posible. La vaguada se marcha al sur durante el día y la energía baja enseguida.\n\nEl viento sopló hoy con rachas de hasta 55 km/h en las zonas más expuestas. Afloja hasta unos 24 km/h el domingo y vuelve a unos 41 km/h el lunes.\n\nCon aire algo más templado a 1500 m (de media 7,5 °C el sábado a mediodía), a mediodía se llega a unos 19 °C en las zonas más cálidas del sur y del Mediterráneo. La presión sube hasta 1033 hPa el lunes. Vuelve la calma, y con ella las noches frías del interior.",
+ "francia": "Francia está justo en la frontera. Por el oeste llega el frente atlántico; por el este manda el aire frío. Hoy, a unos 1500 m, la temperatura va de −10 °C a +7 °C según la zona. El frío lo deja una bolsa de aire frío en altura sobre Alemania. La diferencia es enorme: es el «choque» de [[masas-de-aire|masas de aire]] que alimenta el frente.\n\nPor eso el oeste se moja y el este no. Hoy caen hasta 12,4 mm en 12 horas por Bretaña y la fachada atlántica. El sábado entre las 00 y las 12 UTC llegan hasta 15,3 mm, y el domingo otros 12–13 mm por la mañana. El frente apenas avanza porque el anticiclón del este no le deja paso. [Mira cómo se queda alargado sobre el país](#ver:47.0,0.0,5,msl+precip+t850,36). En los Alpes, la noche del viernes al sábado puede bajar hasta −19,3 °C en las cumbres.\n\nEl viento llega a unos 50 km/h en las costas y en los pasillos de viento, sobre todo el sábado. El lunes el [[anticiclon|anticiclón]] se coloca sobre el macizo Central con 1033 hPa. [Fíjate en el viento casi en calma](#ver:46.0,2.5,5,msl+wind10,72). Eso significa noches frías y posibles nieblas en los valles.\n\n**París y alrededores.** Hoy, viernes, de −2 a 2 °C a medianoche y unos 3 °C a mediodía. Está seco (0,1 mm como mucho) y apenas hay viento (menos de 10 km/h). El sábado, entre −2 y 1 °C a medianoche y unos 4 °C a mediodía. Sigue seco hasta la tarde, con alguna gota por la noche (0,7 mm) y viento flojo de hasta 13 km/h. El domingo es el día más húmedo: hasta 4,6 mm entre las 00 y las 12 UTC, con 1–4 °C a medianoche y 7–10 °C a mediodía. El lunes de madrugada la presión sube a 1031 hPa, a medianoche hay de 1 a 4 °C, ya no llueve y el viento queda en unos 10 km/h.",
+ "leccion": {
+  "concepto": "frentes",
+  "texto": "Hoy vamos a seguir un frente de verdad, desde el dibujo del meteorólogo hasta el modelo.\n\n1. Abre la carta del DWD y busca la **T** al suroeste de Islandia. De ella sale una línea rosa con semicírculos y triángulos: es un frente ocluido, donde el frente frío ya ha alcanzado al cálido.\n2. Síguela hacia el sur. Junto a Irlanda se separa en una línea roja con semicírculos (frente cálido) y otra azul con triángulos (frente frío). Los símbolos apuntan hacia donde avanza el frente.\n3. Ahora compara con el satélite: la banda blanca de nubes altas coincide con esas líneas. La lluvia nace allí porque el aire cálido se ve obligado a subir.\n4. Pasa al modelo de mañana. [Mira aquí](#ver:50.0,-8.0,4,msl+precip+t850,24): la banda azul de lluvia está justo donde cambia el color de la temperatura a 850 hPa. Ese cambio brusco de temperatura *es* el frente.\n5. Avanza a +48 h y comprueba que la banda apenas se ha movido hacia el este: el anticiclón la frena."
+ },
+ "conceptos": [
+  "borrasca",
+  "presion-atmosferica",
+  "geopotencial-500",
+  "frentes",
+  "satelite",
+  "corriente-en-chorro",
+  "anticiclon",
+  "vaguada-y-dorsal",
+  "dana",
+  "tormentas",
+  "inestabilidad-y-cape",
+  "inversion-termica",
+  "niebla",
+  "masas-de-aire"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué el frente atlántico se queda casi parado sobre Francia el fin de semana?",
+   "opciones": [
+    "Porque la corriente en chorro sopla sobre el Sáhara",
+    "Porque un anticiclón muy potente en el este de Europa le cierra el paso",
+    "Porque se forma una baja térmica sobre Francia",
+    "Porque la borrasca de Islandia se disuelve"
+   ],
+   "correcta": 1,
+   "explicacion": "El [[anticiclon|anticiclón]] pasa de Escandinavia a Bielorrusia y llega a 1045 hPa: hace de muro y los frentes no pueden seguir hacia el este. [Mira aquí](#ver:52.0,10.0,4,msl+precip,48)."
+  },
+  {
+   "pregunta": "En la carta del DWD, ¿qué tipo de frente es la línea rosa que rodea la borrasca de Islandia?",
+   "opciones": [
+    "Un frente frío",
+    "Un frente cálido",
+    "Un frente ocluido",
+    "Una línea de chubascos"
+   ],
+   "correcta": 2,
+   "explicacion": "El rosa, con semicírculos y triángulos alternados, es un [[frentes|frente ocluido]]: el frente frío ha alcanzado al cálido cerca del centro de la borrasca. En el satélite es la cabeza de la «coma» nubosa. [Mira aquí](#ver:62.0,-20.0,4,msl+sat,0)."
+  },
+  {
+   "pregunta": "¿Qué tiempo cabe esperar en el centro de Francia el lunes 30 de madrugada?",
+   "opciones": [
+    "Viento flojo, sin lluvia y noche fría, por el anticiclón",
+    "Temporal de viento por el paso de una borrasca",
+    "Tormentas fuertes por mucho CAPE",
+    "Lluvia persistente del frente atlántico"
+   ],
+   "correcta": 0,
+   "explicacion": "El modelo pone un [[anticiclon|anticiclón]] de 1033 hPa sobre el macizo Central: aire que baja, isobaras separadas y poco viento. [Mira aquí](#ver:46.0,2.5,5,msl+wind10,72)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 76,
+  "turns": 7,
+  "reference_cost_usd": 0.45264000000000004,
+  "generated": "2026-11-27T09:00",
+  "dwd_valid": "2026-11-27T00:00"
+ }
+}

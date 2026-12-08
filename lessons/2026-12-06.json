@@ -1,0 +1,73 @@
+{
+ "titular": "Un anticiclón gigante tapa Europa y una DANA riega el Mediterráneo español",
+ "entradilla": "Un muro de altas presiones desde Escocia hasta Chequia frena las borrascas atlánticas. Mientras tanto, por debajo de él, una bolsa de aire frío en altura cruza la Península hacia el sur y deja lluvias fuertes en el este.",
+ "europa": "Hoy domingo manda un enorme [[anticiclon|anticiclón]]. A las 00 UTC tenía un centro sobre Escocia con 1042,7 hPa y otro casi igual sobre Chequia, con 1041,7 hPa. En un anticiclón el aire baja despacio, se seca y casi no deja que se formen nubes de lluvia. La [[carta-de-analisis|carta de análisis]] del servicio alemán, de las 06 UTC, dibuja lo mismo: dos **H** de 1040 hPa, una sobre Gran Bretaña y otra sobre Alemania. [Mira aquí](#ver:50.0,5.0,4,msl,0) qué grande es.\n\nEse anticiclón funciona como un muro. La [[borrasca|borrasca]] que hoy está en pleno Atlántico, al norte de Azores, se ahonda deprisa: baja de 1008 a 990 hPa en un día. Son 18 hPa, una caída fuerte, aunque no llega a ser una [[ciclogenesis-explosiva|ciclogénesis explosiva]]. Aun así, no consigue avanzar hacia el este: sube hacia Islandia y se va rellenando. Pasado mañana llega otra más profunda (981 hPa) cerca de Terranova, y también se queda lejos. En el satélite se ve su gran remolino de nubes en el Atlántico, mientras Europa queda tapada por nubes bajas y grises o con el cielo despejado.\n\nEl segundo protagonista está en altura. En el [[geopotencial-500|mapa de 500 hPa]], que muestra el relieve de la atmósfera a unos 5500 m, aparece un pequeño círculo cerrado de 568 dam sobre Aragón. Es una [[dana|DANA]]: una bolsa de aire frío que se ha separado de la circulación general. No se ve en el mapa de superficie, porque abajo domina la alta presión, pero es la que manda en el tiempo de la Península. Su viaje:\n\n- **hoy**: sobre Aragón;\n- **mañana lunes**: sobre Andalucía occidental;\n- **pasado mañana**: al sur del mar de Alborán;\n- **miércoles**: ya sobre el norte de África, al este de Marruecos.\n\n[Fíjate en el mapa de altura de mañana](#ver:39.0,-3.0,5,z500+t850,24) para ver el círculo cerrado sobre el sur peninsular.\n\nA partir del martes el anticiclón se desplaza hacia el suroeste: va de Alemania a Bretaña y después al País Vasco. Eso deja libre el norte del continente. Para el miércoles a las 00 UTC, el modelo coloca un tramo de [[corriente-en-chorro|corriente en chorro]] de 246 km/h sobre Escocia, que traerá aire más frío del noroeste hacia el centro de Europa, y una borrasca débil sobre Provenza. A 72 horas estos detalles todavía pueden cambiar.",
+ "foco": "La DANA es la clave. Arriba lleva aire frío, y abajo el Mediterráneo todavía está templado en diciembre. Ese contraste hace que el aire se vuelva inestable: las burbujas de aire húmedo que suben siguen más calientes que su entorno y crecen en vertical. Además, al sur del anticiclón el viento sopla del este (levante) y empuja aire húmedo del mar contra la costa y sus montañas. Ahí el aire está obligado a subir, y por eso llueve. La ficha de la [[precipitacion|precipitación]] lo explica con más detalle.\n\nLos números son importantes. Entre las 00 y las 12 UTC de hoy, el modelo da hasta 47,1 mm en 12 horas en algún punto. Entre las 12 y las 24 UTC da 42,8 mm, y mañana por la mañana 36,3 mm. Mañana a mediodía la [[inestabilidad-y-cape|CAPE]] llega a 608 J/kg, suficiente para alguna [[tormentas|tormenta]]. En el mapa, la lluvia se concentra sobre todo en la vertiente mediterránea, en Baleares y cerca de Alborán: [mira aquí](#ver:39.0,0.0,5,precip+msl,24). Son máximos puntuales: no lloverá así en todas partes.\n\nEl martes, festivo, la DANA ya se aleja hacia África y la lluvia baja a unos 8 o 9 mm como mucho en 12 horas. El miércoles solo quedan restos (2,7 mm).\n\nEn el interior, el cielo despejado y el aire seco dejan noches muy frías. Mañana a las 00 UTC el punto más frío de la región bajará hasta −10,1 °C, seguramente en zonas altas de la meseta o en el Pirineo. A mediodía la costa mediterránea y el sur rondarán los 18 °C. El viento no pasará de 39 a 46 km/h. El miércoles a las 00 UTC subirá hasta 53 km/h, probablemente en el valle del Ebro o el Ampurdán, donde el relieve canaliza el [[vientos-regionales|cierzo y la tramontana]].",
+ "francia": "Francia queda justo debajo del anticiclón. Hay poco viento y el aire está quieto. En el norte se forma una capa de nubes bajas y grises que no se va. En el sur, en cambio, el cielo está despejado y las noches son muy frías. A las 00 UTC de hoy, el punto más frío del país marcaba −14,2 °C, seguramente en los valles altos de los Alpes. A esa misma hora, en la costa mediterránea y en Córcega había hasta 15 °C. En el satélite se ve bien ese manto gris sobre la mitad norte: [mira aquí](#ver:47.0,2.5,5,sat,0).\n\nLa carta alemana dibuja un [[frentes|frente]] frío débil que baja desde Escandinavia y cruza el Benelux hacia el norte de Francia. El modelo apenas le saca lluvia: como mucho 2,9 mm entre las 00 y las 12 UTC de hoy. El anticiclón aplasta el frente y no deja subir el aire.\n\nEl cambio llega entre el martes y el miércoles. El anticiclón se mueve hacia Bretaña y el País Vasco, y aparece una borrasca débil sobre Provenza. Las isobaras se juntan sobre el sur del país y el viento se refuerza: 40 km/h el martes a las 12 UTC y 53 km/h el miércoles a las 00 UTC. Lo más probable es que sea mistral en el valle del Ródano y tramontana en el Languedoc. Al mismo tiempo, desde el noreste entra aire más frío: a 850 hPa la temperatura más baja del país pasa a −2 °C.\n\n**París y alrededores.** *Hoy domingo*: unos 3,5–4,8 °C a medianoche y 2,9–4,4 °C a mediodía. Casi no hay diferencia entre el día y la noche, algo típico del cielo gris bajo una [[inversion-termica|inversión térmica]] (a 1500 m hace más calor, unos 7 °C). Solo alguna llovizna sin importancia (0,1 mm) y viento flojo, de 10 km/h como mucho. *Lunes*: de −1,6 a −0,9 °C a medianoche y de 1,1 a 2,8 °C a mediodía, con 0,1 mm como mucho y viento de 4 a 7 km/h. *Martes*: el día más frío, de −2,9 a −1,1 °C a medianoche y de 1,0 a 3,2 °C a mediodía. Seco y casi sin viento (5–8 km/h). *Noche del martes al miércoles*: el tiempo cambia. Llegan nubes y algo de viento del noroeste (hasta 15 km/h), unos 0,5 mm de lluvia por la tarde-noche del martes, y a las 00 UTC del miércoles el termómetro sube a 5,0–6,7 °C.",
+ "leccion": {
+  "concepto": "viento-y-presion",
+  "texto": "Hoy vas a deducir de dónde viene el viento solo con las isobaras.\n\n1. Abre el mapa de presión de mañana a las 00 UTC: [mira aquí](#ver:46.0,5.0,4,msl+wind10,24). Busca la **A** sobre Alemania y Bélgica, de 1041,7 hPa.\n2. Recuerda la regla del [[viento-y-presion|viento y la presión]]. En el hemisferio norte, el aire gira alrededor de un anticiclón en el sentido de las agujas del reloj, casi paralelo a las [[presion-atmosferica|isobaras]].\n3. Recorre una isobara por el lado sur del anticiclón. Ahí el giro horario lleva el aire de este a oeste. Baja hasta el Mediterráneo occidental: ese es el levante que empuja la humedad contra Valencia y Baleares. Comprueba que las flechas de viento lo confirman.\n4. Ahora mira el miércoles a las 00 UTC: [mira aquí](#ver:43.5,3.0,5,msl+wind10,72). Entre la **A** del País Vasco y la **B** de Provenza, las isobaras están mucho más juntas. Cuanto más juntas están, más fuerte sopla el viento. Por eso ahí aparecen rachas de 53 km/h."
+ },
+ "conceptos": [
+  "anticiclon",
+  "carta-de-analisis",
+  "borrasca",
+  "ciclogenesis-explosiva",
+  "geopotencial-500",
+  "dana",
+  "corriente-en-chorro",
+  "precipitacion",
+  "inestabilidad-y-cape",
+  "tormentas",
+  "vientos-regionales",
+  "frentes",
+  "inversion-termica",
+  "viento-y-presion",
+  "presion-atmosferica"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "Mañana a las 00 UTC el anticiclón está sobre Alemania y Bélgica. ¿De dónde soplará el viento en el Mediterráneo occidental, al sur de ese anticiclón?",
+   "opciones": [
+    "Del oeste (poniente)",
+    "Del este (levante)",
+    "Del sur",
+    "Del norte"
+   ],
+   "correcta": 1,
+   "explicacion": "El aire gira en sentido horario alrededor del anticiclón, así que por su lado sur viaja de este a oeste: es levante. [Mira aquí](#ver:44.0,3.0,4,msl+wind10,24) y repasa la ficha de [[viento-y-presion|por qué sopla el viento]]."
+  },
+  {
+   "pregunta": "¿Por qué el mapa de superficie no muestra ninguna borrasca sobre España aunque llueva con fuerza en el este?",
+   "opciones": [
+    "Porque la lluvia la trae un frente atlántico",
+    "Porque se trata de una baja térmica",
+    "Porque la causa es una DANA en altura y en superficie domina la alta presión",
+    "Porque el modelo no ve la lluvia"
+   ],
+   "correcta": 2,
+   "explicacion": "La bolsa de aire frío solo aparece como un círculo cerrado en el mapa de 500 hPa. En superficie la presión sigue siendo alta. [Mira aquí](#ver:39.0,-3.0,5,z500,24) y consulta la ficha de la [[dana|DANA]]."
+  },
+  {
+   "pregunta": "¿Qué hará la DANA en los próximos tres días y qué supone eso para la lluvia en la Península?",
+   "opciones": [
+    "Bajará hacia el norte de África y la lluvia irá a menos",
+    "Se quedará fija sobre Aragón y lloverá cada vez más",
+    "Subirá hacia Francia y llevará allí la lluvia",
+    "Se unirá a la borrasca atlántica y traerá temporal"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasa de Aragón a Andalucía occidental, después a Alborán y el miércoles llega al este de Marruecos. Por eso los máximos de lluvia bajan de más de 40 mm a menos de 3 mm. [Mira aquí](#ver:34.0,-2.0,5,z500+precip,72)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 103,
+  "turns": 7,
+  "reference_cost_usd": 0.5052806,
+  "generated": "2026-12-06T09:00",
+  "dwd_valid": "2026-12-06T06:00"
+ }
+}
