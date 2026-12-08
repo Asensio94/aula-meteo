@@ -1,0 +1,30 @@
+{
+ "titular": "Tormentas del Mediterráneo hacia Italia y calma anticiclónica en la Península",
+ "entradilla": "Una vaguada sobre el golfo de Vizcaya ha creado una pequeña borrasca que hoy deja tormentas en el este peninsular antes de marcharse a Italia. Detrás llegan las altas presiones y unas noches frías, hasta que una borrasca atlántica más profunda se acerque a Bretaña.",
+ "europa": "Hoy, martes, Europa está partida en dos. Al este hay un gran [[anticiclon|anticiclón]] de 1044 hPa al oeste de los Urales. En altura, al norte de Moscú, hay un [[bloqueo|bloqueo]], que es un atasco de la circulación del oeste. Al oeste, el aire frío del Atlántico baja hacia el sur y forma una [[vaguada-y-dorsal|vaguada]], un «valle» en el [[geopotencial-500|mapa de 500 hPa]]. A las 00 UTC estaba sobre el golfo de Vizcaya, con una bolsa fría de 551 dam al sur de Irlanda.\n\n**Primer protagonista: la borrasca mediterránea.** Delante de una vaguada el aire tiende a subir, y ahí nacen las [[borrasca|borrascas]]. Hoy se ha formado una pequeña, de 1010 hPa, sobre Cataluña. En octubre el Mediterráneo aún está templado y le da mucha energía: la [[inestabilidad-y-cape|inestabilidad (CAPE)]] llega a unos 4000 J/kg al este de Baleares. Es combustible de sobra para las tormentas. [Mira aquí la mancha de CAPE](#ver:40.0,5.0,5,cape+msl,0).\n\nMañana a las 00 UTC la borrasca ya estará en el golfo de Génova, con 1005,6 hPa. La [[carta-de-analisis|carta del DWD]] de esa hora la dibuja con sus [[frentes|frentes]], y el frente frío se curva hacia Argelia. El modelo prevé hasta 89 mm en 12 horas en el norte de Italia y 66 mm en Cerdeña. [Fíjate en la lluvia sobre Italia](#ver:43.0,9.0,5,msl+precip,24). Pasado mañana la lluvia fuerte se habrá ido al Adriático y los Balcanes, con hasta 124 mm.\n\n**Segundo protagonista: el anticiclón que entra por el oeste.** Mientras tanto, el anticiclón de las Azores (1030 hPa) se estira hacia el este. Pasado mañana a las 00 UTC habrá centros de unos 1028-1029 hPa sobre Galicia y Aragón.\n\n**Tercer protagonista: el chorro atlántico.** La [[corriente-en-chorro|corriente en chorro]] cruza el Atlántico a unos 80-84 m/s, unos 300 km/h. A +72 h llega hasta Francia y ayuda a ahondar una borrasca de 979 hPa al noroeste de Bretaña. Entre su centro y su entorno hay 30 hPa de diferencia: isobaras muy apretadas y mucho viento en el canal de la Mancha. Encima tiene una bolsa fría en altura de 534 dam. [Mira el chorro y la borrasca](#ver:50.0,-12.0,4,jet250+z500,72). Ojo: es una predicción a tres días y su posición y profundidad todavía pueden cambiar.",
+ "foco": "**Hoy** el este peninsular y Baleares tienen la parte movida. La pequeña [[borrasca|borrasca]] sobre Cataluña y el aire muy inestable sobre el mar (CAPE de casi 3000 J/kg en la región a las 00 UTC) favorecen los chubascos tormentosos. El modelo da un máximo de 71,5 mm entre las 00 y las 12 UTC en algún punto de la región, y es probable que caiga en el entorno de Cataluña y Baleares, donde estaba la borrasca. Por la tarde la lluvia se debilita: el máximo baja a 17 mm entre las 12 y las 24 UTC.\n\n**Mañana**, miércoles, la borrasca ya se ha ido a Italia y la energía se agota: el CAPE baja a unos 170 J/kg. Aún pueden caer hasta 11 mm por la mañana, con restos de inestabilidad o algún frente débil por el norte. La presión sube con rapidez, de 1023 a 1028 hPa.\n\n**Pasado mañana**, jueves, el [[anticiclon|anticiclón]] se instala encima, con 1029 hPa sobre Galicia y Aragón. El aire que baja despeja el cielo. Con noches largas, cielos limpios y poco viento, el suelo pierde mucho calor: el modelo marca mínimas de hasta −3 °C en las zonas altas. Por el día, máximas de hasta 23-25 °C en el sur.\n\n**En la noche del jueves al viernes**, la borrasca de Bretaña empuja sus frentes hacia el norte peninsular. Pueden dejar hasta 11 mm en 12 h, sobre todo en Galicia y el Cantábrico. Al sur, una [[vaguada-y-dorsal|dorsal]] sobre Castilla y León mantiene seco el interior. [Mira la lluvia en el norte](#ver:43.0,-6.0,5,msl+precip,72).",
+ "leccion": {
+  "concepto": "vaguada-y-dorsal",
+  "texto": "Hoy vas a aprender a reconocer una vaguada y una dorsal en el mapa de 500 hPa y a relacionarlas con el tiempo.\n\n1. Abre el [[geopotencial-500|mapa de 500 hPa]] de hoy: [mira aquí](#ver:46.0,-4.0,4,z500+t850,0). Sigue las líneas negras (isohipsas) de oeste a este. Sobre el golfo de Vizcaya se doblan hacia el sur en forma de **U** y traen colores fríos. Eso es una **vaguada**.\n2. Busca el lado este de la U, el que va por delante. Allí el aire tiende a subir. Comprueba que coincide con la borrasca de Cataluña y con las tormentas de Baleares.\n3. Ahora pasa ese mismo mapa a +72 h. Sobre Castilla y León las líneas se doblan hacia el norte en forma de **∩**, con 574 dam. Eso es una **dorsal**: el aire baja y el tiempo se calma.\n4. Pregunta para ti: ¿en qué lado de la dorsal esperarías la lluvia del viernes? Pista: busca la siguiente vaguada al noroeste, junto a Bretaña."
+ },
+ "conceptos": [
+  "anticiclon",
+  "bloqueo",
+  "vaguada-y-dorsal",
+  "geopotencial-500",
+  "borrasca",
+  "inestabilidad-y-cape",
+  "carta-de-analisis",
+  "frentes",
+  "corriente-en-chorro"
+ ],
+ "_meta": {
+  "model": [
+   "claude-haiku-5-5",
+   "claude-opus-5-5"
+  ],
+  "duration_s": 56,
+  "turns": 7,
+  "reference_cost_usd": 0.3488596
+ }
+}

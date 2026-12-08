@@ -382,13 +382,12 @@ def rebuild_shared():
 
 
 def _history():
-    """Concept -> days it appeared in, and the archive entries, from data/days/*/explain.json."""
+    """Concept -> days it appeared in, and the archive entries, from lessons/*.json."""
     titles = {c["slug"]: c["title"] for c in load_cards()}
     history, entries = {}, []
-    root = config.DATA / "days"
-    for d in sorted(root.glob("*/explain.json"), reverse=True) if root.exists() else []:
+    for d in sorted(config.LESSONS.glob("*.json"), reverse=True):
         text = json.loads(d.read_text(encoding="utf-8"))
-        date = d.parent.name
+        date = d.stem
         if not (config.SITE / "days" / date / "index.html").exists():
             continue
         lesson = text.get("leccion", {}).get("concepto")

@@ -1,0 +1,71 @@
+{
+ "titular": "Un gran anticiclón calma Europa; solo la cola de un frente moja Francia y el Cantábrico",
+ "entradilla": "Las altas presiones se instalan desde la Península hasta los Balcanes y desvían las borrascas hacia el norte. Un frente casi parado deja nubes y lluvia en el noroeste de Francia, y bajo el anticiclón las noches se vuelven frías y con nieblas.",
+ "europa": "Hoy Europa está dominada por un gran cinturón de altas presiones. Un [[anticiclon|anticiclón]] de 1040 hPa se extiende de los Balcanes a Ucrania y otro, de 1030 hPa, se asienta sobre Castilla y León. Entre los dos, las [[presion-atmosferica|isobaras]] están muy separadas, así que sopla poco viento en buena parte del continente ([mira aquí](#ver:48.0,10.0,4,msl,0)).\n\n¿Por qué tanta calma? Arriba, en el [[geopotencial-500|mapa de 500 hPa]], una [[vaguada-y-dorsal|dorsal]] cubre el oeste de Europa. Una dorsal es una lengua de aire templado en altura que se abomba hacia el norte. La [[corriente-en-chorro|corriente en chorro]], el río de viento que guía a las borrascas, tiene que rodearla: hoy pasa sobre Irlanda a unos 234 km/h y en los próximos días sube hacia Islandia y el mar de Noruega. Por eso las [[borrasca|borrascas]] fuertes se quedan lejos: una de 958 hPa en el mar de Noruega hoy y otra de 964 hPa al sur de Groenlandia mañana.\n\nLo único que molesta cerca de nosotros es la cola de un [[frentes|frente]] casi parado. En la [[carta-de-analisis|carta de análisis]] del DWD de las 18 UTC se ve como una línea larga que cruza el Atlántico, el golfo de Vizcaya, Bretaña y el canal de la Mancha, y sigue hasta Escandinavia con pequeñas «T» colgadas. El [[satelite|satélite]] de esta noche lo confirma: una banda de nubes altas va del Atlántico al centro de Europa, mientras la Península está casi despejada.\n\nEn altura, mañana aparece sobre la Mancha una pequeña vaguada. Pasado mañana se queda aislada sobre París como una [[dana|DANA]] muy débil, de 572 dam, metida dentro de la dorsal ([fíjate en el mapa de altura](#ver:49.0,2.0,5,z500+jet250,48)). Apenas trae aire frío, pero mantiene nubes y algo de lluvia en Francia. Alrededor sigue mandando el anticiclón, que cambia de sitio: mañana se sitúa sobre Irlanda y Chequia (1034 y 1037 hPa) y pasado mañana al sur de Dinamarca (1041 hPa).\n\nMás lejos, otra bolsa de aire frío en altura sobre el Egeo deja lluvias fuertes al este de Chipre, de hasta 56 mm en 12 h. En el Atlántico se forma una baja con chubascos intensos al suroeste de Azores. A +72 h esa baja es lo más incierto del mapa.",
+ "foco": "En la península ibérica y Baleares manda el [[anticiclon|anticiclón]] de Castilla y León. Hoy tiene 1030 hPa, pasado mañana llega a unos 1035 hPa y casi no se mueve. Bajo él el aire baja, se seca y despeja el cielo. Eso tiene dos caras.\n\nDe día hace sol y una temperatura suave: a mediodía se llega a 19–20 °C en las zonas más templadas. De noche no hay nubes que hagan de manta, así que el suelo pierde calor deprisa y enfría el aire que tiene encima. A medianoche, el valor más bajo del modelo pasa de unos −3 °C hoy a casi −6 °C la madrugada del sábado. A unos 1500 m, en cambio, la media se queda en 6–7 °C todos los días. Es la señal de una [[inversion-termica|inversión térmica]]: el aire frío se queda abajo, en valles y mesetas. Donde haya humedad pueden salir heladas y [[niebla|nieblas]] que tarden en irse.\n\nLa excepción es el extremo norte. La cola del frente del golfo de Vizcaya roza seguramente el Cantábrico y Galicia. El modelo da hasta 9 mm desde el mediodía de hoy hasta la medianoche, y hasta 14 mm mañana entre las 00 y las 12 UTC, que es el momento más lluvioso ([mira aquí](#ver:43.5,-5.0,5,msl+precip,36)). Mañana por la tarde quedan hasta 7 mm, el viernes por la mañana unos 5 mm y el viernes por la noche casi nada. Baleares y el resto del país siguen secos.\n\nNo hay energía para [[tormentas|tormentas]]: el CAPE apenas pasa de 90 J/kg. El viento es flojo en general, con rachas de unos 40 km/h solo en algún punto expuesto.",
+ "francia": "Francia está justo en la frontera entre el anticiclón y el [[frentes|frente]] parado, y eso la parte en dos.\n\nEl noroeste es lo más gris. La banda de nubes y lluvia que pasa por Bretaña y la Mancha deja hasta 24 mm entre la medianoche y el mediodía de hoy y hasta 20 mm hasta la medianoche, con rachas de 47–49 km/h. Mañana por la mañana aún caen hasta 13 mm. Después la lluvia baja a unos 6 mm cada 12 h, más repartida ([mira aquí](#ver:47.5,-1.0,5,msl+precip,12)). ¿Por qué no se acaba de ir? Probablemente por la pequeña [[dana|DANA]] que se aísla sobre París pasado mañana: hace subir algo de aire y no deja que el cielo se despeje del todo ([mira el mapa de altura](#ver:48.0,2.0,5,z500+t850,48)). El viento, en cambio, baja de 30 km/h desde pasado mañana, cuando el anticiclón crece al norte.\n\nEn el sureste hay calma. En los valles de los Alpes el modelo marca hasta −13 °C a medianoche todos los días: es frío de montaña, y la [[inversion-termica|inversión térmica]] lo refuerza. A mediodía, en el sur se llega a 15–17 °C.\n\n**París y alrededores.** Hoy, miércoles: unos 6–7 °C a medianoche y 7,5–9 °C a mediodía. Llovizna floja, con 1,2 mm por la mañana y otro tanto por la tarde y la noche. Viento suave, de 10–13 km/h. Mañana, jueves: 5–6 °C a medianoche y 8–9,5 °C a mediodía. La mañana sale casi seca (0,1 mm) y por la tarde y la noche caen hasta 0,9 mm. Viento de 6–12 km/h. Viernes: 4,5–5,5 °C a medianoche y 5,5–8 °C a mediodía, apenas 0,5 mm por la mañana y viento muy flojo (6–9 km/h). La madrugada del sábado enfría: 1–3,5 °C a medianoche, calma (4 km/h) y sin lluvia.",
+ "leccion": {
+  "concepto": "inversion-termica",
+  "texto": "Vamos a buscar una inversión térmica sobre París la madrugada del sábado.\n\n1. Abre la temperatura a 850 hPa con las isobaras para el paso de +72 h ([mira aquí](#ver:48.5,2.3,6,t850+msl,72)). El color indica la temperatura a unos 1500 m. Sobre París está en unos 3 °C.\n2. Mira ahora las isobaras. París está bajo el anticiclón, con unos 1035 hPa y las líneas muy separadas. Eso quiere decir que el viento es casi nulo (4 km/h) y que el aire está bajando.\n3. Compara con la temperatura a 2 m que da el modelo a esa hora: entre 0,8 y 3,6 °C.\n4. Haz la cuenta. Normalmente el aire se enfría unos 6,5 °C por cada 1000 m que subes. Con 3 °C a 1500 m, abajo esperaríamos unos 13 °C. Si abajo hace lo mismo o menos, la temperatura no baja al subir, sino que sube. Eso es una inversión.\n5. Piensa por qué pasa. La noche de diciembre es larga, el viento está en calma y, si el cielo se abre, el suelo pierde su calor hacia el espacio. El aire frío y pesado se queda atrapado bajo una capa más templada que hace de tapa. Si hay humedad, se forma niebla."
+ },
+ "conceptos": [
+  "anticiclon",
+  "presion-atmosferica",
+  "geopotencial-500",
+  "vaguada-y-dorsal",
+  "corriente-en-chorro",
+  "borrasca",
+  "frentes",
+  "carta-de-analisis",
+  "satelite",
+  "dana",
+  "inversion-termica",
+  "niebla",
+  "tormentas"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "La madrugada del sábado, en París hace casi la misma temperatura a 2 m (de 0,8 a 3,6 °C) que a 1500 m (unos 3 °C). ¿Por qué?",
+   "opciones": [
+    "Porque llega un frente frío del Atlántico",
+    "Porque hay una inversión térmica bajo el anticiclón, con calma y una noche larga",
+    "Porque la corriente en chorro baja hasta el suelo",
+    "Porque una tormenta enfría el aire"
+   ],
+   "correcta": 1,
+   "explicacion": "Bajo el anticiclón no hay viento que mezcle el aire. El suelo se enfría de noche y el aire frío se queda abajo, debajo de una capa más templada: es una [[inversion-termica|inversión térmica]]. [Mira aquí](#ver:48.5,2.3,6,t850+msl,72) cómo a 850 hPa el aire no está más frío que en superficie."
+  },
+  {
+   "pregunta": "¿Por qué las borrascas fuertes del Atlántico no llegan a la Península esta semana?",
+   "opciones": [
+    "Porque el chorro está demasiado flojo para moverlas",
+    "Porque en diciembre no se forman borrascas",
+    "Porque la dorsal y el anticiclón desvían el chorro hacia Irlanda e Islandia",
+    "Porque el chorro sopla del este"
+   ],
+   "correcta": 2,
+   "explicacion": "La [[corriente-en-chorro|corriente en chorro]] rodea la dorsal por el norte y se lleva a las borrascas hacia Islandia y el mar de Noruega. [Mira aquí](#ver:55.0,-10.0,4,z500+jet250,24) por dónde pasa el chorro."
+  },
+  {
+   "pregunta": "Mañana el modelo pone una «B» sobre el canal de la Mancha con unos 1025 hPa. ¿Por qué se considera una borrasca si su presión es alta?",
+   "opciones": [
+    "Porque su presión es más baja que la de su alrededor",
+    "Porque en invierno cualquier valor por encima de 1020 hPa es bajo",
+    "Porque allí está lloviendo",
+    "Porque el modelo se ha equivocado"
+   ],
+   "correcta": 0,
+   "explicacion": "Una [[borrasca|borrasca]] es una zona con menos presión que su entorno, sea cual sea la cifra. Aquí está rodeada de anticiclones de más de 1030 hPa. [Mira aquí](#ver:50.0,-1.5,5,msl,24) cómo las isobaras se cierran a su alrededor."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 122,
+  "turns": 7,
+  "reference_cost_usd": 0.5346994,
+  "generated": "2026-12-02T22:30",
+  "dwd_valid": "2026-12-02T18:00"
+ }
+}

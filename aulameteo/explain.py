@@ -65,13 +65,25 @@ def _claude_env() -> dict:
     gitignored file and given only to this subprocess, so the user's own Claude sessions don't change.
     """
     env = os.environ.copy()
+    token = env.get("CLAUDE_CODE_OAUTH_TOKEN", "")  # GitHub Actions passes the repository secret this way
     if config.CLAUDE_TOKEN_FILE.exists():
-        # Notepad may add a BOM, and copying the token from a wrapped terminal line can leave a space or
-        # line break inside it; a token never contains whitespace, so drop all of it.
-        token = "".join(config.CLAUDE_TOKEN_FILE.read_text(encoding="utf-8-sig").split())
-        if token:
-            env["CLAUDE_CODE_OAUTH_TOKEN"] = token
+        token = config.CLAUDE_TOKEN_FILE.read_text(encoding="utf-8-sig")
+    # Notepad may add a BOM, and copying the token from a wrapped terminal line can leave a space or
+    # line break inside it; a token never contains whitespace, so drop all of it.
+    token = "".join(token.split())
+    if token:
+        env["CLAUDE_CODE_OAUTH_TOKEN"] = token
     return env
+
+
+def _login_hint() -> str:
+    if os.environ.get("GITHUB_ACTIONS"):
+        return ("the repository secret CLAUDE_CODE_OAUTH_TOKEN has expired or is wrong. Create a token with: "
+                f"claude setup-token, save it with: gh secret set CLAUDE_CODE_OAUTH_TOKEN -R "
+                f"{config.GITHUB_USER}/aula-meteo and run the workflow again")
+    state = "has expired or is wrong" if config.CLAUDE_TOKEN_FILE.exists() else "is missing"
+    return (f"the token in data\\claude-token.txt {state}. Create one with: claude setup-token, save it in "
+            "that file and run .\\run_daily.ps1")
 
 
 def work_dir(day: dt.date) -> Path:
@@ -141,10 +153,7 @@ def explain(day, run, detections, chart_paths, dwd, sat, recent_lessons) -> dict
     if envelope.get("is_error") or proc.returncode != 0:
         result = str(envelope.get("result"))
         if "Failed to authenticate" in result or "Not logged in" in result:
-            state = "has expired or is wrong" if config.CLAUDE_TOKEN_FILE.exists() else "is missing"
-            raise RuntimeError(f"claude -p could not log in ({result}): the token in data\\claude-token.txt "
-                               f"{state}. Create one with: claude setup-token, save it in that file and run "
-                               ".\\run_daily.ps1")
+            raise RuntimeError(f"claude -p could not log in ({result}): {_login_hint()}")
         raise RuntimeError(f"claude -p error: {result}")
     out = envelope.get("structured_output")
     if out is None:

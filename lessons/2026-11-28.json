@@ -1,0 +1,73 @@
+{
+ "titular": "Un frente atlántico moja el noroeste y luego el anticiclón se adueña de todo",
+ "entradilla": "Una borrasca al oeste de Irlanda empuja hoy y mañana un frente sobre Galicia y Francia, que se va apagando al chocar con las altas presiones. Desde el lunes manda el anticiclón: tiempo seco, poco viento y noches muy frías, mientras en Grecia llueve con fuerza.",
+ "europa": "Hoy Europa está partida en dos. Al oeste, el Atlántico está activo. Al este manda un enorme [[anticiclon|anticiclón]], una zona de altas presiones, de más de 1040 hPa entre Suecia y los países bálticos, con aire frío y seco.\n\n**Primer protagonista: la borrasca atlántica.** Una [[borrasca|borrasca]] de unos 994 hPa gira al oeste de Irlanda. En la [[carta-de-analisis|carta de análisis]] del DWD de las 06 UTC aparece como una T de 990 hPa con sus [[frentes|frentes]]. Hay un frente ocluido junto a Irlanda y un frente cálido que toca Bretaña. Un frente frío baja en arco hacia el suroeste, frente a Galicia. En el [[satelite|satélite]] de las 08:20 UTC se ve como una banda blanca que baja desde Irlanda hasta el noroeste peninsular. [Mira aquí la lluvia que deja hasta el mediodía de hoy](#ver:48.0,-8.0,4,msl+precip,12).\n\nEse frente se topa con un muro. Las altas presiones del este no le dejan avanzar, así que cruza Francia y el norte peninsular entre hoy y mañana cada vez más débil. Detrás llega más anticiclón. Mañana hay 1030 hPa al oeste de la Península, el lunes un núcleo de 1032 hPa sobre el País Vasco y el martes 1 otro al sureste de Bélgica. Se forma así un puente de altas presiones desde el Atlántico hasta Ucrania. En altura, una [[vaguada-y-dorsal|dorsal]] (una cresta de aire templado en el mapa de 500 hPa) se asienta sobre la Península y Francia.\n\n**Segundo protagonista: el Mediterráneo central.** Hoy hay una pequeña vaguada en altura sobre el norte de Italia. Mañana baja hacia el sur y queda como una bolsa cerrada de aire frío al noreste de Sicilia, lo que llamamos una [[dana|DANA]]. Bajo ella se refuerza una borrasca al suroeste de Grecia. El modelo da hasta 45 mm en 12 horas sobre Grecia mañana y hasta 73 mm al suroeste del Egeo el lunes de madrugada. [Fíjate en el mapa de altura](#ver:39.5,19.0,4,z500+t850,24).\n\n**Tercer acto, con más dudas.** El martes 1 la [[corriente-en-chorro|corriente en chorro]] se acelera hasta unos 282 km/h al oeste de Irlanda. Lanza borrascas hacia Islandia y Noruega, donde el modelo deja hasta 44 mm. Además asoma una borrasca de 1004 hPa a unos 700 km al noroeste de la Península. [Mira aquí el chorro](#ver:52.0,-15.0,3,jet250+msl,72). A 72 horas son piezas que el modelo aún puede mover.",
+ "foco": "La lluvia entra por el noroeste con la cola del frente frío. Galicia es la primera en recibirla. El modelo da hasta 10 mm entre las 00 y las 12 UTC de hoy y 16 mm entre hoy a mediodía y la medianoche. Mañana domingo por la mañana llegan casi 20 mm. Es lluvia frontal, reforzada porque el aire húmedo atlántico choca con las montañas gallegas y cantábricas y se ve obligado a subir: así funciona la [[precipitacion|precipitación]] orográfica. [Mira aquí dónde cae](#ver:42.5,-5.0,5,precip+msl,36).\n\nDespués el frente se deshace contra el anticiclón. En el norte quedan lluvias cada vez más flojas: hasta 9 mm el domingo por la tarde, 8 mm el lunes por la mañana y 3 mm el lunes por la noche. En el centro, el sur, el Mediterráneo y Baleares apenas llueve. El viento a 10 m no pasa de unos 40 km/h en los puntos más expuestos. La energía para tormentas es mínima (CAPE de 128 J/kg como mucho), así que no habrá [[tormentas|tormentas]].\n\nLo más interesante es la temperatura. A unos 1500 m (850 hPa) el aire es templado: entre 1 y 11 °C. Pero a medianoche de hoy había hasta −7 °C en el interior, y a medianoche del martes el modelo baja a −10 °C. Mientras, a mediodía se alcanzan unos 18–19 °C en las zonas más templadas del litoral. ¿Por qué hace tanto frío abajo si arriba no lo hace? Bajo el anticiclón el cielo está despejado y casi no hay viento. El suelo pierde calor de noche y enfría el aire que tiene encima, que queda atrapado bajo el aire más templado de arriba: es una [[inversion-termica|inversión térmica]]. En esas condiciones es típica la [[niebla|niebla]] en valles y mesetas a partir del lunes.",
+ "francia": "Francia está justo en la frontera entre los dos mundos. A medianoche de hoy, a unos 1500 m de altura, la temperatura iba de −8 °C en el noreste a 9 °C en el suroeste. Son dos [[masas-de-aire|masas de aire]] muy distintas. En tierra, lo alto de los Alpes llegó a −19,5 °C.\n\nEl frente cálido entra hoy por el noroeste. Hasta mediodía el modelo da hasta 20 mm en 12 horas. La presión baja a 1008 hPa en la costa y el viento llega a 52 km/h. Esta noche y mañana domingo la banda cruza el país de oeste a este y pierde fuerza, con un máximo de 16–18 mm por cada tramo de 12 horas.\n\nEl lunes el anticiclón se pone encima y vuelve el tiempo seco. Aun así, el modelo marca viento de hasta 48 km/h el lunes a mediodía y 51 km/h el martes de madrugada, además de hasta 13 mm de lluvia en algún punto la noche del lunes. Los datos no dicen dónde. Lo más probable es que sea en el sur, entre las altas presiones del norte y la vaguada que pasa por Italia. Allí el relieve encauza y acelera el viento: son el mistral y la tramontana, dos [[vientos-regionales|vientos regionales]]. [Compruébalo en el mapa](#ver:44.5,4.0,5,msl+wind10,60).\n\n**París y alrededores.** *Hoy sábado*: entre −1,5 y 1,3 °C a medianoche y entre 2,7 y 4,4 °C a mediodía. Seco y con viento flojo, de 13 km/h como mucho. *Mañana domingo*: entre 1 y 3,7 °C a medianoche. Llueve por la mañana, con hasta 10,5 mm entre las 00 y las 12 UTC. A mediodía, entre 4,3 y 7,3 °C, y por la tarde solo quedan restos (1,2 mm). Viento flojo, de 14 km/h o menos. *Lunes 30*: entre 1,7 y 4,2 °C a medianoche y entre 4,7 y 8,2 °C a mediodía. Seco, con la presión cerca de 1030 hPa y viento de 10 km/h como mucho. *Martes 1 a medianoche*: entre 4,6 y 5,9 °C, sin lluvia apreciable.",
+ "leccion": {
+  "concepto": "anticiclon",
+  "texto": "Hoy vamos a ver cómo un anticiclón se adueña del mapa y qué cambia debajo de él.\n\n1. Abre la presión en superficie de hoy ([mira aquí](#ver:52.0,8.0,3,msl,0)). Busca la A más alta: está entre Suecia y los países bálticos, con unos 1040 hPa. Fíjate en que las isobaras de su centro están muy separadas, y eso significa poco viento.\n2. Pasa al paso 48 con presión y lluvia ([mira aquí](#ver:45.0,0.0,4,msl+precip,48)). Ahora hay una A sobre el País Vasco con 1032 hPa. Comprueba que las manchas azules de lluvia quedan fuera, en el borde del Cantábrico o lejos, al norte.\n3. Busca París en ese mismo mapa. Está dentro de la isobara de 1028 hPa, sin lluvia, y los datos le dan viento de 10 km/h como mucho.\n4. Piensa en el porqué. En un anticiclón el aire baja despacio, se calienta al comprimirse y se seca. Por eso cuesta tanto que se formen nubes. A cambio, de noche el suelo se enfría sin freno, y por eso hay heladas y nieblas."
+ },
+ "conceptos": [
+  "anticiclon",
+  "borrasca",
+  "carta-de-analisis",
+  "frentes",
+  "satelite",
+  "vaguada-y-dorsal",
+  "dana",
+  "corriente-en-chorro",
+  "precipitacion",
+  "tormentas",
+  "inversion-termica",
+  "niebla",
+  "masas-de-aire",
+  "vientos-regionales",
+  "presion-atmosferica"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué el frente que llega hoy a Galicia y Bretaña se va debilitando al avanzar hacia el este?",
+   "opciones": [
+    "Porque la corriente en chorro lo desvía hacia África",
+    "Porque choca con altas presiones, donde el aire baja y se seca",
+    "Porque el Mediterráneo le roba la humedad",
+    "Porque cruza los Pirineos y se queda sin agua"
+   ],
+   "correcta": 1,
+   "explicacion": "El frente se topa con el gran [[anticiclon|anticiclón]] del este y con el que llega desde el Atlántico. Allí el aire desciende y no deja subir al aire húmedo. [Mira aquí cómo se adelgaza la banda de lluvia](#ver:46.0,0.0,4,msl+precip,24)."
+  },
+  {
+   "pregunta": "El lunes a medianoche hay un anticiclón de unos 1032 hPa sobre el País Vasco. ¿Qué tiempo es más probable ese día en París?",
+   "opciones": [
+    "Lluvia intensa con viento fuerte",
+    "Tormentas por la tarde",
+    "Seco y con viento flojo",
+    "Nieve abundante"
+   ],
+   "correcta": 2,
+   "explicacion": "Bajo un [[anticiclon|anticiclón]] las isobaras están muy separadas y el aire desciende. Por eso en París el modelo da tiempo seco y viento de 10 km/h como mucho. [Mira aquí la presión del lunes](#ver:47.0,1.0,5,msl+wind10,48)."
+  },
+  {
+   "pregunta": "Entre mañana domingo y el lunes, ¿qué zona recibe las lluvias más fuertes según el modelo?",
+   "opciones": [
+    "Grecia y el sur del mar Egeo",
+    "Galicia",
+    "París y alrededores",
+    "Baleares"
+   ],
+   "correcta": 0,
+   "explicacion": "La bolsa de aire frío en altura que baja hacia Sicilia y luego hacia el Egeo, una [[dana|DANA]], hace subir el aire húmedo del Mediterráneo. El modelo da hasta 73 mm en 12 horas al suroeste del Egeo. [Mira aquí](#ver:37.5,22.0,5,precip+z500,48)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 108,
+  "turns": 7,
+  "reference_cost_usd": 0.5296519999999999,
+  "generated": "2026-11-28T09:00",
+  "dwd_valid": "2026-11-28T06:00"
+ }
+}

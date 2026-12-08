@@ -20,7 +20,7 @@ BRANCH = "gh-pages"
 
 
 def prune_old_days(today: dt.date | None = None):
-    """Drop day pages older than KEEP_SITE_DAYS (the texts stay in data/days)."""
+    """Drop day pages older than KEEP_SITE_DAYS (the texts stay in lessons/)."""
     cutoff = (today or dt.date.today()) - dt.timedelta(days=config.KEEP_SITE_DAYS)
     root = config.SITE / "days"
     for d in root.iterdir() if root.exists() else []:
@@ -78,6 +78,8 @@ def publish(message: str):
     try:
         _git("push", "--force", "--quiet", "origin", f"{commit}:refs/heads/{BRANCH}", env=env, options=options)
     except RuntimeError as exc:
+        if os.environ.get("GITHUB_ACTIONS"):  # pushes with the workflow's own token (contents: write)
+            raise
         raise RuntimeError(f"{exc}\nThe GitHub login has probably expired. Log in again as {config.GITHUB_USER} "
                            "with: gh auth login -h github.com   and then: .\\run_daily.ps1 --rebuild-site") from None
     log.info("Published %s to %s", commit[:8], BRANCH)

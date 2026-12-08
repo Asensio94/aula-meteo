@@ -1,0 +1,73 @@
+{
+ "titular": "Una bolsa fría en altura baja del Loira a Andalucía bajo un gran anticiclón",
+ "entradilla": "Europa vive bajo altas presiones, pero a 5500 m una pequeña bolsa de aire frío baja desde Francia hacia el sur de la Península. Trae lluvia al este peninsular mientras París se queda gris, seco y cada vez más frío.",
+ "europa": "Hoy, sábado, casi toda Europa está bajo un gran cinturón de altas presiones. A medianoche el modelo situaba un [[anticiclon|anticiclón]] de unos 1037 hPa sobre Castilla y León y otro de 1041 hPa al norte de Chequia. Las isobaras están muy separadas, así que hay poco viento en casi todo el continente ([mira aquí](#ver:48.0,5.0,3,msl,0)). La [[carta-de-analisis|carta de análisis]] del DWD de las 06 UTC lo confirma con sus **H** de 1035 y 1040 hPa. El [[satelite|satélite]] enseña dónde acaba esta zona tranquila: una larga banda de nubes de un [[frentes|frente]] que va de las Azores a Noruega y pasa al oeste de Irlanda ([mira aquí](#ver:52.0,-12.0,3,sat,0)).\n\nEl protagonista del día está escondido arriba. En el [[geopotencial-500|mapa de 500 hPa]] se ve un pequeño círculo cerrado, de unos 568 dam, sobre el valle del Loira. Es una bolsa de aire frío en altura, una [[dana|DANA]] modesta, separada de la [[corriente-en-chorro|corriente en chorro]]. Casi no se nota en superficie, pero mueve el tiempo de los próximos días. Mañana estará junto a los Pirineos (565 dam), el lunes sobre Andalucía occidental y el martes al norte de Marruecos ([mira cómo baja](#ver:43.0,-2.0,4,z500+t850,24)).\n\nAl norte de esa bolsa fría, el anticiclón se refuerza: mañana tendrá unos 1043 hPa sobre Escocia y el lunes 1042 hPa sobre Alemania. Con altas presiones al norte y una baja en altura al sur, la circulación del oeste se atasca. Es un esquema típico de [[bloqueo|bloqueo]].\n\nMientras tanto, el Atlántico está muy activo:\n- Una [[borrasca|borrasca]] que sale de Terranova se profundiza hasta unos 990 hPa el lunes, en mitad del océano, a la latitud de Irlanda. La empuja un chorro de más de 200 km/h.\n- El martes, otra borrasca al este de Terranova baja a unos 985 hPa, 24 hPa menos que a su alrededor.\n- Al sur de las Azores el aire es cálido y húmedo y tiene mucha [[inestabilidad-y-cape|energía para tormentas]] (hasta 1728 J/kg hoy).\n\nNinguna llega a Europa. Chocan contra el anticiclón y giran hacia Islandia ([mira aquí](#ver:50.0,-25.0,3,msl+precip+jet250,48)). Lo más dudoso a +72 h es cuánto aguantará ese muro. Si se debilita antes, el Atlántico podría empezar a entrar.",
+ "foco": "En la Península el fin de semana tiene dos caras.\n\n**Hoy, sábado**, todavía manda el [[anticiclon|anticiclón]]. Con cielos despejados y aire quieto, el suelo pierde mucho calor por la noche. A medianoche el modelo daba −7,4 °C en el punto más frío del interior y unos 19 °C en las zonas más templadas del litoral. La lluvia es casi nula: hasta 3 mm en las primeras 12 horas.\n\n**Desde esta tarde** llega la bolsa fría en altura desde Francia. Pasa por el este y acaba sobre Andalucía occidental. Juntos, el anticiclón al norte y esta baja al sur hacen soplar viento del este, el levante (uno de los [[vientos-regionales|vientos regionales]]). Ese viento trae aire húmedo del Mediterráneo, que choca con las sierras de la costa y sube. Arriba hace más frío, así que el aire sube aún mejor: es la receta de la [[precipitacion|lluvia]] ([mira dónde la pone el modelo](#ver:39.0,-1.0,5,precip+msl,36)).\n\nLluvia máxima en 12 horas, según el modelo:\n- Hoy, de 12 a 00 UTC: hasta 12 mm.\n- Mañana, domingo, de 00 a 12 UTC: hasta 39 mm, el momento más lluvioso.\n- Domingo, de 12 a 00 UTC: hasta 33 mm.\n- Lunes por la mañana: hasta 29 mm, con CAPE de hasta 528 J/kg. Por eso puede haber chubascos con alguna [[tormentas|tormenta]].\n- Martes: la lluvia baja a unos 10 mm, porque la bolsa fría se va hacia Marruecos.\n\nEl viento sube un poco: hasta 46 km/h el lunes a mediodía, seguramente por el levante en el litoral o en el Estrecho. A 1500 m el aire también se enfría: el domingo a mediodía hay puntos por debajo de 0 °C. En el interior, lejos de las nubes, siguen las heladas: −6 °C a medianoche el lunes y el martes.",
+ "francia": "Hoy la bolsa fría está justo encima de Francia, sobre el Loira. Pero en vez de quedarse, se va hacia el sur. Por eso la poca lluvia del país cae hoy: hasta 4 mm por la mañana y hasta 9 mm entre las 12 y las 00 UTC. Lo más probable es que caiga en la mitad sur, por donde sale la bolsa hacia los Pirineos. Mañana, domingo, queda como mucho algo de 3 mm. Desde el lunes, ni 1 mm en 12 horas.\n\nDetrás llega el anticiclón, que el lunes alcanza casi 1042 hPa en el nordeste del país ([mira aquí](#ver:47.0,3.0,5,msl+t850,48)). Con tanta presión y poco viento (como mucho 37 km/h, y menos desde el lunes), el aire frío se queda abajo. El contraste es grande: a medianoche hay valores de −16 °C en las zonas altas de los Alpes y unos 15 °C en el extremo sur. Hay otra señal curiosa: a 1500 m el aire está a 5–6 °C, más templado que en el suelo en muchas zonas. Eso es una [[inversion-termica|inversión térmica]], que guarda el frío y la humedad cerca del suelo.\n\n**París y alrededores.** Hoy, sábado: 6 °C a medianoche y unos 4–5 °C a mediodía. El día no se templa, señal de cielo gris. Puede caer alguna gota (0,2 mm como mucho) y apenas hay viento (máx. 9 km/h). Domingo: entre 3 y 5 °C a medianoche y 4–5 °C a mediodía, seco (0,1 mm) y con calma (5–7 km/h). Lunes: primera helada, entre −1,7 y −0,7 °C a medianoche, y solo 2,5–3,7 °C a mediodía. Seco y sin viento (3–6 km/h). Martes: otra helada, entre −2,2 y −1,2 °C a medianoche, seco y con calma total.",
+ "leccion": {
+  "concepto": "geopotencial-500",
+  "texto": "Hoy vamos a seguir una bolsa fría en el mapa de 500 hPa. Las líneas negras de ese mapa se parecen a las curvas de nivel de un mapa de montañas: los valores bajos son «valles» de aire frío.\n\n1. Abre el mapa de altura de hoy ([mira aquí](#ver:47.0,2.0,5,z500+t850,0)). Busca sobre Francia una línea que se cierra sobre sí misma, con unos 568 dam. Ese círculo es la bolsa fría.\n2. Compara: alrededor, sobre las islas británicas y el Atlántico, los valores llegan a 576–580 dam. El aire es más cálido y más alto: es una [[vaguada-y-dorsal|dorsal]].\n3. Pasa a +24 h y luego a +48 h ([mira aquí](#ver:39.0,-4.0,5,z500+t850,48)). El círculo baja hacia los Pirineos y luego a Andalucía occidental.\n4. Ahora pon la capa de lluvia en +36 h. La lluvia aparece por delante y alrededor de la bolsa fría, no debajo del anticiclón.\n\nLa idea clave: en superficie solo se ven altas presiones, pero el mapa de 500 hPa avisa de dónde el aire puede subir y dar lluvia."
+ },
+ "conceptos": [
+  "anticiclon",
+  "carta-de-analisis",
+  "satelite",
+  "frentes",
+  "geopotencial-500",
+  "dana",
+  "corriente-en-chorro",
+  "bloqueo",
+  "borrasca",
+  "inestabilidad-y-cape",
+  "vientos-regionales",
+  "precipitacion",
+  "tormentas",
+  "inversion-termica",
+  "vaguada-y-dorsal"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Hacia dónde se mueve la bolsa fría de 500 hPa entre hoy y el lunes a medianoche?",
+   "opciones": [
+    "Del valle del Loira a Andalucía occidental",
+    "Del valle del Loira hacia los Alpes",
+    "Se queda quieta sobre Francia",
+    "Del valle del Loira hacia las Azores"
+   ],
+   "correcta": 0,
+   "explicacion": "El círculo cerrado del [[geopotencial-500|mapa de 500 hPa]] pasa de estar sobre el Loira a estar junto a los Pirineos y, el lunes, sobre Andalucía occidental. [Mira aquí](#ver:40.0,-3.0,4,z500,48)."
+  },
+  {
+   "pregunta": "¿Por qué se espera lluvia en el este de la Península mientras París sigue casi seco?",
+   "opciones": [
+    "Porque llega una borrasca atlántica por Galicia",
+    "Porque la bolsa fría en altura y el viento del este hacen subir aire húmedo del Mediterráneo",
+    "Porque el anticiclón de Escocia trae aire húmedo del norte",
+    "Porque el chorro pasa justo encima de Valencia"
+   ],
+   "correcta": 1,
+   "explicacion": "El levante empuja aire húmedo contra la costa y el aire frío de arriba ayuda a que suba y forme nubes. París queda bajo el anticiclón, con aire que baja. [Mira aquí](#ver:41.0,0.0,4,precip+msl,36)."
+  },
+  {
+   "pregunta": "¿Por qué las borrascas atlánticas no llegan a Francia ni a la Península en estos tres días?",
+   "opciones": [
+    "Porque se deshacen al tocar aguas frías",
+    "Porque el chorro las lleva hacia el sur de Canarias",
+    "Porque el gran anticiclón sobre Europa les cierra el paso y las desvía hacia Islandia",
+    "Porque la DANA las atrae hacia el Mediterráneo"
+   ],
+   "correcta": 2,
+   "explicacion": "Las isobaras de 1040 hPa o más sobre Europa forman un muro, y las borrascas giran hacia el norte por el Atlántico. Es un esquema de [[bloqueo|bloqueo]]. [Mira aquí](#ver:52.0,-15.0,3,msl+jet250,48)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 93,
+  "turns": 7,
+  "reference_cost_usd": 0.4825606,
+  "generated": "2026-12-05T09:00",
+  "dwd_valid": "2026-12-05T06:00"
+ }
+}

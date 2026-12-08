@@ -1,0 +1,93 @@
+name: Clase diaria
+
+# Once a day: download the ECMWF 00 UTC run, detect the systems, ask Claude for the text (claude -p with
+# the owner's subscription, through a long-lived `claude setup-token` token kept as a repository
+# secret), build the page and publish gh-pages. The 00 UTC open data is complete well before 09 UTC;
+# :17 avoids the load GitHub has on the hour, and its cron may run some minutes late anyway.
+# By hand (Actions > Clase diaria > Run workflow) it can also rebuild the page with the saved text or
+# only the shared pages, and skip publishing.
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Qué hacer"
+        type: choice
+        options: [hoy, reutilizar-texto, solo-fichas-y-archivo]
+        default: hoy
+      publish:
+        description: "Publicar en la web"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write           # commit lessons/ and publish gh-pages
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Install Claude Code
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      # The site keeps the last 180 day pages; the run adds today's, so it starts from the published one.
+      - name: Restore the published site
+        run: |
+          git fetch -q --depth=1 origin gh-pages
+          mkdir -p site
+          git archive FETCH_HEAD | tar -x -C site
+
+      - name: Build the lesson
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          MODE: ${{ inputs.mode || 'hoy' }}
+          PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          args=()
+          [ "$MODE" = "reutilizar-texto" ] && args+=(--reuse-text)
+          [ "$MODE" = "solo-fichas-y-archivo" ] && args+=(--rebuild-site)
+          [ "$PUBLISH" = "true" ] && args+=(--publish)
+          python -m aulameteo.daily "${args[@]}"
+
+      # Even if publishing failed: the text cost a Claude call and is the input of tomorrow's run.
+      # Not on a trial run without publishing, so lessons/ never disagrees with the web.
+      - name: Commit the lesson
+        if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.publish) }}
+        run: |
+          git add lessons
+          if git diff --cached --quiet; then
+            echo "No new lesson."
+          else
+            git commit -q -m "Lesson of $(date -u +%Y-%m-%d)"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi
+
+      - name: Keep the run's files
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: day-${{ github.run_id }}
+          path: |
+            data/days/
+            data/logs/
+          retention-days: 14

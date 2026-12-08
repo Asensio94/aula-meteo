@@ -27,8 +27,8 @@ def _setup_logging():
 
 def _recent_lessons(day, n=5):
     out = []
-    for p in sorted((config.DATA / "days").glob("*/explain.json"), reverse=True):
-        if p.parent.name >= day.isoformat():
+    for p in sorted(config.LESSONS.glob("*.json"), reverse=True):
+        if p.stem >= day.isoformat():
             continue
         out.append(json.loads(p.read_text(encoding="utf-8"))["leccion"]["concepto"])
         if len(out) == n:
@@ -56,7 +56,7 @@ def run(day: dt.date, reuse_text=False):
     layers_data = layers.build(ds)
     charts = quicklook.render(ds, run_time, detections, out)
 
-    text_path = out / "explain.json"
+    text_path = config.LESSONS / f"{day.isoformat()}.json"
     text = json.loads(text_path.read_text(encoding="utf-8")) if reuse_text and text_path.exists() else None
     if text:  # rebuilding: keep the time and the DWD chart the text was written with
         meta = text["_meta"]
@@ -71,6 +71,7 @@ def run(day: dt.date, reuse_text=False):
         text = explain.explain(day, run_time, detections, charts, dwd, sat, _recent_lessons(day))
         text["_meta"]["generated"] = generated.isoformat(timespec="minutes")
         text["_meta"]["dwd_valid"] = dwd["valid"].isoformat(timespec="minutes") if dwd else None
+        config.LESSONS.mkdir(exist_ok=True)
         text_path.write_text(json.dumps(text, ensure_ascii=False, indent=1), encoding="utf-8")
         log.info("Explanation: %s (%s s)", text["titular"], text["_meta"]["duration_s"])
 

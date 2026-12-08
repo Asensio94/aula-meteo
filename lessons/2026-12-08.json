@@ -1,0 +1,72 @@
+{
+ "titular": "Un anticiclón gigante sobre Francia cede paso al norte y al mistral",
+ "entradilla": "Hoy un anticiclón de más de 1040 hPa trae calma y heladas de la península a Francia. En dos días el chorro del Atlántico lo empuja hacia el suroeste, se forma una borrasca en Provenza y empiezan el viento del norte y la lluvia.",
+ "europa": "Hoy, martes 8, manda un [[anticiclon|anticiclón]] enorme con el centro casi encima de París: 1040,7 hPa a medianoche. Un anticiclón es una zona de presión alta donde el aire baja despacio, se seca y despeja el cielo. Se extiende desde la península hasta los Balcanes, donde tiene otro núcleo de 1038 hPa. En la [[carta-de-analisis|carta de análisis]] del DWD de las 06 UTC hay letras H sobre Francia, la península, Italia y los Balcanes. Al sur del canal de la Mancha no aparece ni un [[frentes|frente]]. [Mira aquí](#ver:47.0,3.0,4,msl,0) qué separadas están las isobaras sobre Francia.\n\nLos frentes están más al norte. Uno frío cruza Irlanda y Gran Bretaña y enlaza con una banda nubosa que sube hasta Noruega. En el [[satelite|satélite]] infrarrojo es una gran franja blanca y curvada. Debajo, Iberia y el Mediterráneo occidental salen casi limpios de nubes. Frente a Terranova, una [[borrasca|borrasca]] de 978,8 hPa enrosca sus nubes en espiral. Está lejos, y mañana se habrá rellenado hasta 994 hPa.\n\nLa pieza que lo cambia todo es la [[corriente-en-chorro|corriente en chorro]], un río de viento a unos 10 km de altura. Mañana y pasado mañana cruza el Atlántico a 271–280 km/h ([fíjate en el mapa de altura](#ver:55.0,-15.0,3,z500+jet250,48)). El día 11 su núcleo pasa por encima de Londres a 228 km/h. Al final de ese chorro se ahonda una borrasca junto a Noruega: 974,7 hPa pasado mañana a medianoche, y 981,5 hPa al este del Báltico el día 11.\n\nEn la parte trasera de esa borrasca sopla viento del norte, que trae aire frío hacia Europa central. En el mapa de 500 hPa se dibuja como una [[vaguada-y-dorsal|vaguada]], un «valle» de las isobaras de altura por el que baja el aire frío. El día 11 llega hasta Lyon ([mira aquí](#ver:48.0,6.0,4,z500+t850,72)).\n\nCon eso:\n\n- **El anticiclón se retira hacia el suroeste.** Mañana está sobre Burdeos (1037,4 hPa), pasado mañana sobre el País Vasco (1033,7 hPa) y el día 11 ya en el Atlántico, al oeste de la península (1031,5 hPa).\n- **Nace una borrasca en Provenza.** Tiene 1021,9 hPa mañana y baja a 1005,7 hPa el día 11. El golfo de León y el de Génova son un sitio clásico para que se forme una borrasca cuando el aire frío llega a los Alpes.\n\nOjo: a +72 h el modelo todavía puede mover unos cientos de kilómetros la borrasca de Provenza y el chorro.",
+ "foco": "**Hoy** el anticiclón cubre la península con hasta 1039 hPa. Con cielo despejado, viento flojo y noches de casi 15 horas, el suelo pierde mucho calor. A medianoche se registran −6,7 °C en los puntos más fríos del interior, mientras que en la costa mediterránea había hasta 18,8 °C.\n\nUn poco al suroeste del mar de Alborán hay una pequeña bolsa de aire frío en altura, una [[dana|DANA]] débil (568,9 dam a 500 hPa). El aire de debajo se vuelve algo inestable: a medianoche tenía 456 J/kg de [[inestabilidad-y-cape|CAPE]] y el modelo deja hasta 5,4 mm de 00 a 12 UTC. Lo más probable es que sean chubascos dispersos en el sur o cerca de Alborán. Esa bolsa se va hacia Argelia y el Sáhara, así que no se quedará.\n\n**Mañana y pasado mañana** el anticiclón se coloca sobre el golfo de Vizcaya y la borrasca de Provenza se ahonda. Entre las dos, la presión cae deprisa de oeste a este y el aire corre hacia el sur [[viento-y-presion|casi paralelo a las isobaras]]. Esa es la receta de los [[vientos-regionales|vientos regionales]] del norte: el cierzo en el valle del Ebro y la tramontana en el Ampurdán y Menorca. Las rachas del modelo llegan a 55 km/h mañana a medianoche, 60 km/h a mediodía y 65 km/h pasado mañana a medianoche ([mira aquí](#ver:41.5,1.5,5,msl+wind10,48)). Con ese viento entra aire más frío en el nordeste: −2,0 °C a 850 hPa mañana a mediodía. Las noches siguen heladas: pasado mañana a medianoche hay −8,3 °C en lo más frío.\n\n**El día 10 por la tarde** el anticiclón se va al Atlántico y el chorro se acerca al norte. Así vuelven las [[precipitacion|precipitaciones]], con hasta 9,8 mm entre las 12 y las 24 UTC. Lo más probable es que caigan en el Cantábrico y el Pirineo.",
+ "francia": "**Hoy** Francia está justo bajo el centro del anticiclón. Casi no hay viento, el cielo está raso de noche y el frío se acumula en los valles: a medianoche se llegó a −14,9 °C en el punto más frío, probablemente en los Alpes o el Jura. Es un caso de [[inversion-termica|inversión térmica]]. A unos 1500 m (850 hPa) sobre París había 4–5 °C, pero junto al suelo había −0,7 °C, así que arriba hacía más calor que abajo. Esa «tapa» deja el aire frío y húmedo atrapado y favorece la [[niebla|niebla]] y las nubes bajas.\n\n**Mañana** el aire frío del norte entra por el nordeste: hasta −3,7 °C a 850 hPa. La borrasca de Provenza, ya contada, hace con el Ródano lo mismo que con el Ebro: lo convierte en un pasillo para el mistral. Las rachas del modelo llegan a 55 km/h a medianoche y a 64 km/h a mediodía.\n\n**Pasado mañana** la borrasca se ahonda y la lluvia aumenta. Deja hasta 17,6 mm de 12 a 24 UTC mañana y hasta 26,9 mm el día 10 de 12 a 24 UTC, que es el máximo de los tres días. Lo más probable es que caiga cerca de la borrasca: Provenza, los Alpes del sur y Córcega, con nieve en las cumbres. El viento sube hasta 68 km/h y el chorro pasa por el norte a 63 m/s ([mira aquí](#ver:45.0,4.0,5,msl+precip,72)).\n\n**París y alrededores.** *Hoy (8)*: −0,7 a −0,4 °C a medianoche y apenas 0,8–3,3 °C a mediodía. El viento es casi nulo (4–7 km/h) y no hay lluvia que valga (0,1 y 0,4 mm). Será un día gris y frío, quizá con niebla. *Mañana (9)*: llega aire del Atlántico, la inversión se rompe y se pasa de 3,0–4,8 °C a medianoche a 10,0–11,5 °C a mediodía. Habrá alguna llovizna (0,2 y 0,6 mm) y el viento subirá de 9 a 19 km/h. *Pasado mañana (10)*: 9,5–10,5 °C a medianoche y 9,2–10,5 °C a mediodía, con lluvia débil (1,2 mm por la mañana y 2,2 mm de 12 a 24 UTC) y viento de hasta 25 km/h. El 11 a medianoche baja a 7,2–7,7 °C, y a 850 hPa a solo 0,7 °C: detrás llega aire más frío.",
+ "leccion": {
+  "concepto": "vientos-regionales",
+  "texto": "Vamos a ver de dónde salen el cierzo, la tramontana y el mistral de pasado mañana.\n\n1. Abre la presión y el viento a +48 h ([mira aquí](#ver:43.5,2.5,5,msl+wind10,48)). Busca la **A** sobre el País Vasco (1033,7 hPa) y la **B** al este de Provenza (1015,4 hPa).\n2. Cuenta las isobaras que hay entre las dos. Son unos 18 hPa en pocos cientos de kilómetros. Cuanto más juntas están las isobaras, más fuerte sopla el viento.\n3. Mira las flechas. El viento no va en línea recta de la A a la B: corre casi paralelo a las isobaras y gira a nuestro favor para bajar de norte a sur.\n4. Ahora fíjate en el relieve. Ese chorro de aire del norte se cuela por los pasillos que encuentra: el valle del Ebro (cierzo), el Ampurdán y Menorca (tramontana) y el valle del Ródano (mistral). Al estrecharse el paso, el viento se acelera.\n5. Pasa a +72 h. La B baja a 1005,7 hPa, así que la diferencia de presión crece y el viento en Francia llega a 68 km/h."
+ },
+ "conceptos": [
+  "anticiclon",
+  "carta-de-analisis",
+  "frentes",
+  "satelite",
+  "borrasca",
+  "corriente-en-chorro",
+  "vaguada-y-dorsal",
+  "dana",
+  "inestabilidad-y-cape",
+  "viento-y-presion",
+  "vientos-regionales",
+  "precipitacion",
+  "inversion-termica",
+  "niebla"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué soplará viento fuerte del norte en el Ebro, el Ampurdán y el Ródano pasado mañana?",
+   "opciones": [
+    "Porque una baja térmica calienta la península",
+    "Porque hay mucha diferencia de presión entre el anticiclón del golfo de Vizcaya y la borrasca de Provenza",
+    "Porque la DANA de Alborán se acerca a Cataluña",
+    "Porque el anticiclón de París se refuerza todavía más"
+   ],
+   "correcta": 1,
+   "explicacion": "Las isobaras se aprietan entre la A del País Vasco y la B de Provenza, y el relieve canaliza ese aire del norte ([mira aquí](#ver:43.5,2.5,5,msl+wind10,48)). Es la receta de los [[vientos-regionales|vientos regionales]] del norte."
+  },
+  {
+   "pregunta": "Hoy a medianoche, sobre París, hacía 4–5 °C a unos 1500 m y bajo cero junto al suelo. ¿Por qué?",
+   "opciones": [
+    "Porque ha llegado un frente frío",
+    "Porque cae nieve que enfría el suelo",
+    "Porque bajo el anticiclón, sin viento y con la noche despejada, el suelo se enfría y se forma una inversión térmica",
+    "Porque el chorro pasa justo encima de París"
+   ],
+   "correcta": 2,
+   "explicacion": "Con calma y cielo despejado, el aire de abajo se enfría mucho y queda atrapado bajo otro más templado: es una [[inversion-termica|inversión térmica]]. Fíjate en el centro de altas presiones sobre París ([mira aquí](#ver:48.5,2.5,5,msl+t850,0))."
+  },
+  {
+   "pregunta": "¿Qué le pasa al anticiclón que hoy está sobre Francia en los próximos tres días?",
+   "opciones": [
+    "Se va hacia el suroeste, hasta el Atlántico al oeste de la península",
+    "Se queda quieto sobre París",
+    "Se desplaza hacia Escandinavia",
+    "Se convierte en una borrasca sobre Provenza"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasa por Burdeos y el País Vasco y el día 11 está al oeste de la península, empujado por el chorro y la vaguada que bajan desde el norte ([mira aquí](#ver:44.0,-8.0,4,msl,72)). Así se mueve un [[anticiclon|anticiclón]] cuando la circulación en altura cambia."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 105,
+  "turns": 7,
+  "reference_cost_usd": 0.5136446,
+  "generated": "2026-12-08T09:00",
+  "dwd_valid": "2026-12-08T06:00"
+ }
+}
