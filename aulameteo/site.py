@@ -83,7 +83,7 @@ def _footer():
   <a href="https://view.eumetsat.int/">EUMETSAT</a> (© EUMETSAT), carta de análisis del
   <a href="https://opendata.dwd.de/weather/charts/analysis/">Deutscher Wetterdienst</a> (CC BY 4.0),
   cartografía <a href="https://www.naturalearthdata.com/">Natural Earth</a> (dominio público) y mapa con
-  <a href="https://maplibre.org/">MapLibre GL</a>. Texto redactado cada día por Claude (Anthropic) a partir
+  <a href="https://maplibre.org/">MapLibre GL</a>. Texto generado con inteligencia artificial a partir
   de esos datos: es una explicación didáctica, no una predicción oficial ni un aviso. Para avisos, consulta
   <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos">AEMET</a>.</p>
 </footer>
@@ -99,7 +99,7 @@ def write_assets(history, latest=None):
     assets.mkdir(parents=True, exist_ok=True)
     for name in ("sw.js", "app.webmanifest"):
         shutil.copy(config.WEB / name, config.SITE / name)
-    for name in ("app.js", "app.css", "basemap.js", "classroom.js", "icon-192.png", "icon-512.png"):
+    for name in ("app.js", "app.css", "basemap.js", "classroom.js", "tutor.js", "icon-192.png", "icon-512.png"):
         shutil.copy(config.WEB / name, assets / name)
     for name in ("maplibre-gl.js", "maplibre-gl.css"):
         shutil.copy(config.WEB / "vendor" / name, assets / name)
@@ -155,7 +155,8 @@ def _quiz(questions, titles, root):
         if not 0 <= q.get("correcta", -1) < len(opts):
             continue
         buttons = "".join(f'<button type="button">{html.escape(o)}</button>' for o in opts)
-        items.append(f'''<li class="q" data-correct="{q["correcta"]}"><p>{html.escape(q["pregunta"])}</p>
+        topic = html.escape(q.get("concepto", ""))
+        items.append(f'''<li class="q" data-topic="{topic}" data-correct="{q["correcta"]}"><p>{html.escape(q["pregunta"])}</p>
         <div class="opts">{buttons}</div><div class="why" hidden>{render(q["explicacion"], titles, root)}</div></li>''')
     if not items:
         return ""
@@ -185,7 +186,7 @@ def _method():
     <li><b>Imágenes reales.</b> Se añaden la última carta de análisis del DWD, dibujada por meteorólogos
     con los frentes, y una imagen infrarroja de Meteosat. En el mapa, las capas de satélite (infrarrojo,
     vapor de agua y color) se piden en directo al servidor de EUMETSAT al abrir la página.</li>
-    <li><b>Explicación.</b> Claude lee los sistemas detectados, los mapas del modelo, la carta y la imagen de
+    <li><b>Explicación.</b> El modelo de lenguaje lee los sistemas detectados, los mapas del modelo, la carta y la imagen de
     satélite, y redacta el texto del día con enlaces a las fichas y al mapa. Las cifras salen del paso 2;
     si algo del texto no cuadra con el mapa, manda el mapa.</li>
   </ol>
@@ -255,6 +256,7 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
                                  + ";\n", encoding="utf-8")
     lesson_title = f"Lección del día: {html.escape(titles[lesson_slug])}" if lesson_slug else "Lección del día"
     quiz = _quiz(text.get("preguntas") or [], titles, root)
+    provider = "Codex" if text.get("_meta", {}).get("provider") == "Codex" else "archivo histórico"
     page = _head(f"Aula Meteo · {day:%d/%m/%Y}", root,
                  f'<link rel="stylesheet" href="{root}assets/maplibre-gl.css">') + f"""<body class="day">
 {_header(root, lede, _figures(detections, run))}
@@ -268,6 +270,10 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
 <main class="daygrid" data-generated="{payload['generated']}">
   <article class="story" id="lectura">
     {nav}
+    <details id="tutor" class="quiz card" hidden>
+      <summary>Mi profesor <span class="progress"></span></summary>
+      <div class="training" aria-live="polite"></div>
+    </details>
     <h2 class="headline">{html.escape(text['titular'])}</h2>
     <p class="standfirst">{html.escape(text['entradilla'])}</p>
     <h3 class="label">Europa y el Atlántico</h3>
@@ -278,6 +284,7 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
       {leccion}
     </section>
     {quiz}
+    <p class="note">Redacción asistida · {provider}</p>
     {dwd_block}
   </article>
   <section class="mapcol" id="mapa" aria-label="Mapa interactivo">
@@ -309,6 +316,7 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
 <script src="{root}assets/concepts.js"></script>
 <script src="data.js"></script>
 <script src="{root}assets/app.js"></script>
+<script src="{root}assets/tutor.js"></script>
 </body>
 </html>
 """

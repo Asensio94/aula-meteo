@@ -9,7 +9,7 @@ $trigger = New-ScheduledTaskTrigger -Daily -At 11:00
 # StartWhenAvailable: if the computer was off at 11:00, run as soon as it is back on.
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 45) `
     -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
-Register-ScheduledTask -TaskName "Aula Meteo" -Description "Aula Meteo: daily page (ECMWF + Claude)" `
+Register-ScheduledTask -TaskName "Aula Meteo" -Description "Aula Meteo: daily page (ECMWF + Codex)" `
     -Action $action -Trigger $trigger -Settings $settings -Force | Out-Null
 $info = Get-ScheduledTask -TaskName "Aula Meteo" | Get-ScheduledTaskInfo
 Write-Host "Tarea 'Aula Meteo' registrada. Próxima ejecución: $($info.NextRunTime)"
