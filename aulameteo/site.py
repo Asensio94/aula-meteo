@@ -99,7 +99,7 @@ def write_assets(history, latest=None):
     assets.mkdir(parents=True, exist_ok=True)
     for name in ("sw.js", "app.webmanifest"):
         shutil.copy(config.WEB / name, config.SITE / name)
-    for name in ("app.js", "app.css", "basemap.js", "classroom.js", "tutor.js", "icon-192.png", "icon-512.png"):
+    for name in ("app.js", "app.css", "basemap.js", "classroom.js", "tutor.js", "lab.js", "icon-192.png", "icon-512.png"):
         shutil.copy(config.WEB / name, assets / name)
     for name in ("maplibre-gl.js", "maplibre-gl.css"):
         shutil.copy(config.WEB / "vendor" / name, assets / name)
@@ -211,7 +211,7 @@ def _method():
 """
 
 
-def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated, titles, days_list):
+def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated, titles, days_list, practice=None):
     root = "../../"
     europa = render(text["europa"], titles, root)
     foci = []  # one section per focus region the text covers (older days only have the Peninsula)
@@ -243,6 +243,7 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
     lede = (f"{long_date(day).capitalize()} · Modelo del {run:%d/%m} a las {run:%H} UTC "
             "(hora universal) · Previsión a 72 horas")
     payload = {
+        "practice": practice,
         "date": day.isoformat(), "run": run.strftime("%Y-%m-%dT%H:%MZ"),
         "generated": generated.strftime("%Y-%m-%dT%H:%MZ"),
         "satTime": sat_time.strftime("%Y-%m-%dT%H:%M:00Z"),
@@ -270,6 +271,16 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
 <main class="daygrid" data-generated="{payload['generated']}">
   <article class="story" id="lectura">
     {nav}
+    <div id="lab" hidden>
+      <details id="forecast" class="card">
+        <summary>Mi predicción <span></span></summary>
+        <div class="lab-body"></div>
+      </details>
+      <details id="course" class="card">
+        <summary>Meteorología dinámica <span></span></summary>
+        <div class="lab-body"></div>
+      </details>
+    </div>
     <details id="tutor" class="quiz card" hidden>
       <summary>Mi profesor <span class="progress"></span></summary>
       <div class="training" aria-live="polite"></div>
@@ -317,6 +328,7 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
 <script src="data.js"></script>
 <script src="{root}assets/app.js"></script>
 <script src="{root}assets/tutor.js"></script>
+<script src="{root}assets/lab.js"></script>
 </body>
 </html>
 """
@@ -394,13 +406,13 @@ def _page_index(latest):
         f'<body><p><a href="{target}">Ir al día de hoy</a></p></body></html>\n', encoding="utf-8")
 
 
-def build_day(day, run, detections, layers_data, text, dwd, sat_time, generated):
+def build_day(day, run, detections, layers_data, text, dwd, sat_time, generated, practice=None):
     """Write today's page and refresh the shared pages (concepts, archive, index)."""
     history, entries = _history()
     titles = {c["slug"]: c["title"] for c in load_cards()}
     days_list = sorted({dt.date.fromisoformat(e["date"]) for e in entries} | {day}, reverse=True)
     write_assets(history)
-    _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated, titles, days_list)
+    _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated, titles, days_list, practice)
     rebuild_shared()
 
 

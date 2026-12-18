@@ -7,6 +7,28 @@ conceptos. Se genera en local y se publica en <https://asensio94.github.io/aula-
 
 > **Estado: activo.** Se actualiza solo y sigue en desarrollo.
 
+## Mi predicción y meteorología dinámica
+
+Abre la clase antes de las 00 h del día siguiente en tiempo universal (UTC). Elige Santander
+o París-Orly y deja por escrito qué esperas, por qué y qué te haría cambiar de idea.
+La predicción queda cerrada en ese navegador. Al abrir la clase siguiente en el mismo
+dispositivo podrás revisar tu razonamiento. Borrar el almacenamiento local elimina el diario.
+Las clases ya publicadas sin este ejercicio mantienen su formato anterior.
+
+El modelo ofrece la celda más próxima a 24 horas. El contraste usa [partes aeronáuticos
+METAR](https://aviationweather.gov/data/api/) del aeropuerto a las 00 h para temperatura y
+viento sostenido (nudos × 1,852 para obtener km/h). La lluvia se refiere a lluvia o llovizna
+codificada en los partes de cada media hora entre 00 y 05:30 inclusive. Basta un positivo.
+Para verificar un negativo se necesitan los doce partes interpretables. Puede llover entre
+partes. El error de Brier es el cuadrado de la diferencia entre la probabilidad en escala
+de cero a uno y el resultado (uno si llovió, cero en caso contrario). Sin evidencia suficiente
+queda pendiente. Se solicitan hasta siete días de partes recientes, sin garantía de recuperación.
+
+El itinerario enlaza mapas, fichas y preguntas desde el gradiente de presión hasta la
+convección. Cada respuesta correcta desbloquea el paso siguiente. Para profundizar,
+véanse los materiales del servicio meteorológico estadounidense sobre [chorro](https://www.weather.gov/source/zhu/ZHU_Training_Page/winds/JetStream_Stuff/300_200_chart.htm)
+y [movimiento vertical](https://www.weather.gov/source/zhu/ZHU_Training_Page/Miscellaneous/omega/omega.html).
+
 ## Instalar y estudiar sin conexión
 
 Abre la última clase en el navegador y pulsa **Instalar app**. En iPhone o iPad usa Safari y elige
