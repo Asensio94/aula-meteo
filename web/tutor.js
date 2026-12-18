@@ -157,7 +157,7 @@
   capture();
   render();
   panel.hidden = false;
-  panel.open = cards().some(c=>c.due<=date()) || (cards().length===0 && questions.some(q=>q.dataset.topic));
+  panel.open = !document.querySelector('#practica') && cards().some(c=>c.due<=date());
   document.querySelector('#quiz')?.addEventListener('click', e=>{
     if (e.target.closest('.opts button')) {read();capture();render();}
   });
