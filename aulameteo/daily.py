@@ -67,7 +67,7 @@ def run(day: dt.date, reuse_text=False):
     else:
         dwd = fetch.fetch_dwd_analysis(out)
         sat_time = generated - dt.timedelta(minutes=40 + generated.minute % 10)
-        sat = fetch.fetch_satellite(out, sat_time)  # only Claude looks at it
+        sat = fetch.fetch_satellite(out, sat_time)
         text = explain.explain(day, run_time, detections, charts, dwd, sat, _recent_lessons(day))
         text["_meta"]["generated"] = generated.isoformat(timespec="minutes")
         text["_meta"]["dwd_valid"] = dwd["valid"].isoformat(timespec="minutes") if dwd else None

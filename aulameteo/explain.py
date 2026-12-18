@@ -1,23 +1,18 @@
-"""Ask Claude (headless Claude Code, on the user's subscription) to explain the day.
-
-The call is isolated from the user's own setup: custom system prompt, no settings, no MCP servers,
-no skills, only the Read tool, and a working directory outside the projects tree so that no
-CLAUDE.md is picked up. The model reads hechos.json and the images from that directory.
-"""
+"""Generate a public weather lesson using the signed-in local Codex CLI."""
 import datetime as dt
 import json
-import logging
 import os
+import re
 import shutil
 import subprocess
+import tempfile
+import time
 from pathlib import Path
 
 from PIL import Image
 
 from . import config, detect
 from .concepts import LINK_RE, load_cards
-
-log = logging.getLogger(__name__)
 
 STORY_STEPS = [0, 24, 48, 72]
 MAP_LAYERS = {"msl": "Presión en superficie", "z500": "Geopotencial 500 hPa", "t850": "Temperatura 850 hPa",
@@ -38,47 +33,72 @@ SCHEMA = {
         "conceptos": {"type": "array", "items": {"type": "string"}},
         "preguntas": {"type": "array", "items": {
             "type": "object",
-            "properties": {"pregunta": {"type": "string"},
+            "properties": {"concepto": {"type": "string"}, "pregunta": {"type": "string"},
                            "opciones": {"type": "array", "items": {"type": "string"}},
                            "correcta": {"type": "integer"}, "explicacion": {"type": "string"}},
-            "required": ["pregunta", "opciones", "correcta", "explicacion"]}},
+            "required": ["concepto", "pregunta", "opciones", "correcta", "explicacion"]}},
     },
     "required": ["titular", "entradilla", "europa", *(f["field"] for f in config.FOCI),
                  "leccion", "conceptos", "preguntas"],
 }
 
 
-def _claude_exe() -> str:
-    """The scheduled task may run with a shorter PATH; fall back to the per-user install."""
-    found = shutil.which("claude")
+def _strict(schema):
+    if schema["type"] == "object":
+        schema["additionalProperties"] = False
+        for child in schema["properties"].values():
+            _strict(child)
+    elif schema["type"] == "array":
+        _strict(schema["items"])
+
+
+_strict(SCHEMA)
+
+
+def _codex_exe():
+    found = shutil.which("codex.exe") or shutil.which("codex")
     if found:
         return found
-    local = Path.home() / ".local" / "bin" / "claude.exe"
-    return str(local) if local.exists() else "claude"
+    if os.name == "nt":
+        # Desktop updates change the package directory. Resolve it for the signed-in user.
+        path = subprocess.check_output(
+            ["powershell.exe", "-NoProfile", "-Command",
+             "(Get-AppxPackage -Name OpenAI.Codex | Select-Object -First 1).InstallLocation"],
+            text=True, timeout=30).strip()
+        exe = Path(path) / "app" / "resources" / "codex.exe"
+        if path and exe.is_file():
+            return str(exe)
+    raise RuntimeError("Codex no disponible. Comprueba codex login status.")
 
 
-def _claude_env() -> dict:
-    """The environment for claude -p, with the long-lived token if there is one.
-
-    The interactive login (claude auth login) expired twice in a month for this unattended run
-    (12/11 and 30/11/2026). claude setup-token makes a token that lasts about a year; it is kept in a
-    gitignored file and given only to this subprocess, so the user's own Claude sessions don't change.
-    """
-    env = os.environ.copy()
-    if config.CLAUDE_TOKEN_FILE.exists():
-        # Notepad may add a BOM, and copying the token from a wrapped terminal line can leave a space or
-        # line break inside it; a token never contains whitespace, so drop all of it.
-        token = "".join(config.CLAUDE_TOKEN_FILE.read_text(encoding="utf-8-sig").split())
-        if token:
-            env["CLAUDE_CODE_OAUTH_TOKEN"] = token
-    return env
+def _environment():
+    # Keep the user's existing ChatGPT sign-in, never supply provider keys.
+    return {k: v for k, v in os.environ.items()
+            if not k.upper().startswith(("OPENAI_", "ANTHROPIC_", "CLAUDE_", "GITHUB_", "GH_", "CODEX_"))}
 
 
-def work_dir(day: dt.date) -> Path:
-    base = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "aula-meteo" / "work" / day.isoformat()
-    shutil.rmtree(base, ignore_errors=True)
-    base.mkdir(parents=True)
-    return base
+def _validate(out, slugs):
+    if not isinstance(out, dict) or set(out) != set(SCHEMA["required"]):
+        raise ValueError("Incomplete lesson")
+    if out["leccion"]["concepto"] not in slugs or len(out["preguntas"]) != 3:
+        raise ValueError("Invalid lesson concept or quiz length")
+    texts = [out[k] for k in ("titular", "entradilla", "europa", *(f["field"] for f in config.FOCI))]
+    texts.append(out["leccion"]["texto"])
+    for q in out["preguntas"]:
+        options = q["opciones"]
+        if (q["concepto"] not in slugs or not 3 <= len(options) <= 4 or len(set(options)) != len(options)
+                or type(q["correcta"]) is not int or not 0 <= q["correcta"] < len(options)):
+            raise ValueError("Invalid quiz answers")
+        texts.extend([q["pregunta"], q["explicacion"], *options])
+    if not any(q["concepto"] == out["leccion"]["concepto"] for q in out["preguntas"]):
+        raise ValueError("Quiz does not practice the lesson")
+    for text in texts:
+        if not text.strip() or "<" in text or re.search(r"\]\((?!#ver:)|https?://|javascript:|^\s*\[.+?\]:", text, re.I | re.M):
+            raise ValueError("Empty or unsafe lesson text")
+        if any(m[1] not in slugs for m in LINK_RE.finditer(text)):
+            raise ValueError("Unknown concept in lesson")
+    if not set(out["conceptos"]) <= slugs:
+        raise ValueError("Unknown concepts")
 
 
 def facts(day, run, detections, dwd, sat, recent_lessons):
@@ -106,57 +126,39 @@ def facts(day, run, detections, dwd, sat, recent_lessons):
 
 
 def explain(day, run, detections, chart_paths, dwd, sat, recent_lessons) -> dict:
-    wd = work_dir(day)
-    (wd / "hechos.json").write_text(
-        json.dumps(facts(day, run, detections, dwd, sat, recent_lessons), ensure_ascii=False, indent=1),
-        encoding="utf-8")
-    for p in chart_paths.values():
-        shutil.copy(p, wd / p.name)
-    if dwd:
-        img = Image.open(dwd["path"]).convert("RGB")
-        img.thumbnail((1800, 1800))
-        img.save(wd / "analisis_dwd.jpg", quality=85)
-    if sat:
-        shutil.copy(sat["path"], wd / "satelite.png")
-
-    cmd = [_claude_exe(), "-p",
-           "--model", config.CLAUDE_MODEL,
-           "--system-prompt-file", str(config.PROMPTS / "system.md"),
-           "--setting-sources", "",
-           "--strict-mcp-config",
-           "--tools", "Read", "--allowedTools", "Read",
-           "--disable-slash-commands",
-           "--no-session-persistence",
-           "--output-format", "json",
-           "--json-schema", json.dumps(SCHEMA)]
-    prompt = (f"Hoy es {day:%d/%m/%Y}. Lee hechos.json y las imágenes de este directorio y escribe la "
-              "explicación del día siguiendo tus instrucciones.")
-    log.info("Calling claude -p in %s", wd)
-    proc = subprocess.run(cmd, input=prompt, cwd=wd, capture_output=True, text=True,
-                          encoding="utf-8", timeout=900, env=_claude_env())
-    try:  # a failed call (exit 1) still prints its JSON envelope, which says why
-        envelope = json.loads(proc.stdout)
-    except json.JSONDecodeError:
-        raise RuntimeError(f"claude -p failed ({proc.returncode}): {proc.stderr[-2000:] or proc.stdout[-2000:]}")
-    if envelope.get("is_error") or proc.returncode != 0:
-        result = str(envelope.get("result"))
-        if "Failed to authenticate" in result or "Not logged in" in result:
-            state = "has expired or is wrong" if config.CLAUDE_TOKEN_FILE.exists() else "is missing"
-            raise RuntimeError(f"claude -p could not log in ({result}): the token in data\\claude-token.txt "
-                               f"{state}. Create one with: claude setup-token, save it in that file and run "
-                               ".\\run_daily.ps1")
-        raise RuntimeError(f"claude -p error: {result}")
-    out = envelope.get("structured_output")
-    if out is None:
-        text = envelope["result"].strip().removeprefix("```json").removesuffix("```")
-        out = json.loads(text)
-    out["_meta"] = {"model": envelope.get("modelUsage") and list(envelope["modelUsage"]) or config.CLAUDE_MODEL,
-                    "duration_s": round(envelope.get("duration_ms", 0) / 1000),
-                    "turns": envelope.get("num_turns"),
-                    "reference_cost_usd": envelope.get("total_cost_usd")}
-    sections = ["europa", *(f["field"] for f in config.FOCI)]
-    unknown = {m.group(1) for k in sections for m in LINK_RE.finditer(out.get(k, ""))} - \
-              {c["slug"] for c in load_cards()}
-    if unknown:
-        log.warning("Explanation used unknown concept slugs (shown as plain text): %s", sorted(unknown))
-    return out
+    exe, env = _codex_exe(), _environment()
+    with tempfile.TemporaryDirectory(prefix="aula-meteo-") as tmp:
+        wd = Path(tmp)
+        status = subprocess.run([exe, "login", "status"], cwd=wd, env=env, capture_output=True,
+                                text=True, encoding="utf-8", timeout=30)
+        if status.returncode or "Logged in using ChatGPT" not in status.stdout + status.stderr:
+            raise RuntimeError("Inicia sesión con ChatGPT. Comprueba codex login status.")
+        inputs = facts(day, run, detections, dwd, sat, recent_lessons)
+        images = dict((p.name, p) for p in chart_paths.values())
+        if dwd:
+            chart = wd / "analisis_dwd.jpg"
+            with Image.open(dwd["path"]) as original:
+                img = original.convert("RGB")
+                img.thumbnail((1800, 1800))
+                img.save(chart, quality=85)
+            images[chart.name] = chart
+        if sat:
+            images["satelite.png"] = sat["path"]
+        schema, result = wd / "schema.json", wd / "lesson.json"
+        schema.write_text(json.dumps(SCHEMA), encoding="utf-8")
+        cmd = [exe, "exec", "--ignore-user-config", "--ephemeral", "--skip-git-repo-check",
+               "--sandbox", "read-only", "--output-schema", str(schema), "-o", str(result)]
+        for path in images.values():
+            cmd.extend(["--image", str(Path(path).resolve())])
+        prompt = ((config.PROMPTS / "system.md").read_text("utf-8")
+                  + "\nImágenes adjuntas en orden: " + ", ".join(images)
+                  + "\nhechos.json:\n" + json.dumps(inputs, ensure_ascii=False))
+        start = time.monotonic()
+        proc = subprocess.run([*cmd, "-"], input=prompt, cwd=wd, env=env, capture_output=True,
+                              text=True, encoding="utf-8", errors="replace", timeout=900)
+        if proc.returncode or not result.is_file():
+            raise RuntimeError(f"Codex exec failed ({proc.returncode}). Comprueba codex login status y la cuota.")
+        out = json.loads(result.read_text("utf-8"))
+        _validate(out, {c["slug"] for c in inputs["conceptos"]})
+        out["_meta"] = {"provider": "Codex", "duration_s": round(time.monotonic() - start)}
+        return out

@@ -21,7 +21,7 @@ PL_LEVELS = [850, 500, 250]
 WIND10_PARAMS = ["10u", "10v"]  # own file, so runs downloaded before it was added still work
 
 # Regions the daily explanation zooms into, each with its own section on the page. "field" is the
-# key of that section in Claude's JSON ("foco" stays for the Peninsula: days written before France
+# key of that section in the lesson JSON ("foco" stays for the Peninsula: days written before France
 # was added only have that one). "detail" is a smaller area summarised inside the region.
 FOCI = [
     {"key": "peninsula", "field": "foco", "name": "península ibérica y Baleares", "short": "Península",
@@ -34,7 +34,3 @@ FOCI = [
 KEEP_GRIB_DAYS = 2
 GITHUB_USER = "Asensio94"  # owner of the repo; publish.py pushes with this account's gh login
 KEEP_SITE_DAYS = 180  # ~2 MB a day: about 360 MB on GitHub Pages (limit 1 GB)
-
-# Headless Claude Code on the user's subscription ("opus", "sonnet" or a full model id).
-CLAUDE_MODEL = "opus"
-CLAUDE_TOKEN_FILE = DATA / "claude-token.txt"  # from `claude setup-token`; gitignored with the rest of data/

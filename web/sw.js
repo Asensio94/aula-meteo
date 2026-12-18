@@ -23,6 +23,7 @@ async function save(date, generated) {
     const files = ['app.css','app.js','classroom.js','basemap.js','concepts.js','maplibre-gl.js',
       'maplibre-gl.css','icon-192.png','icon-512.png'].map(f => root+'assets/'+f);
     files.push(root+'conceptos.html',root+'app.webmanifest');
+    if (html.includes('assets/tutor.js')) files.push(root+'assets/tutor.js');
     if (html.includes('dwd_analysis.jpg')) files.push(path+'dwd_analysis.jpg');
     const data = await fetch(path+'data.js',{cache:'no-store'});
     if (!data.ok || data.redirected || !html.includes('data-generated="' + generated + '"')) throw Error('Invalid lesson');

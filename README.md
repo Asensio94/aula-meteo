@@ -2,7 +2,7 @@
 
 Una clase diaria de meteorología con los mapas reales del día. Cada mañana descarga el modelo del
 ECMWF para Europa y el Atlántico, detecta las borrascas, anticiclones, DANA, vaguadas y el chorro, y
-genera una página con un mapa interactivo, una explicación escrita por Claude y enlaces a fichas de
+genera una página con un mapa interactivo, una explicación escrita con Codex y enlaces a fichas de
 conceptos. Se genera en local y se publica en <https://asensio94.github.io/aula-meteo/>.
 
 > **Estado: activo.** Se actualiza solo y sigue en desarrollo.
@@ -24,6 +24,24 @@ Compartir → Añadir a pantalla de inicio. Puedes seguir usando la web sin inst
 La app se publica al generar una clase nueva con esta versión del generador. El proceso de publicación
 debe usar esa revisión. La rama de código y la rama que sirve la web son independientes.
 
+## Mi profesor
+
+Las clases se redactan con [Codex en modo no interactivo](https://developers.openai.com/codex/noninteractive/)
+usando el acceso de ChatGPT de la cuenta local. El proceso comprueba el tipo de inicio de sesión antes
+de enviar el material y se detiene si detecta autenticación por clave. Consume la cuota del plan.
+Las clases ya publicadas conservan su redacción original.
+
+Antes de leer el titular, abre **Mi profesor** y compara tu interpretación con el mapa.
+Cada pregunta de las nuevas clases identifica el concepto que practica. El primer fallo vuelve
+al día siguiente y un acierto avanza a intervalos de 3, 7, 14 y 30 días. Se muestran primero los
+repasos vencidos. Los intervalos son una pauta inicial, no una medida del dominio de la materia.
+
+El navegador guarda localmente las preguntas practicadas, las explicaciones, los errores y la
+próxima fecha. Puedes repetirlas sin conexión desde una clase descargada. El mapa de otra fecha
+requiere red y que siga en el archivo. Las clases antiguas sin etiqueta de concepto conservan su
+test original. El progreso no se envía al generador ni se sincroniza entre dispositivos. Borrarlo
+desde el panel retira solo los repasos y las respuestas asociadas a esas clases.
+
 ## Cómo funciona
 
 1. **Descarga** (`fetch.py`): la pasada de las 00 UTC del modelo IFS del ECMWF (0,25°, datos abiertos)
@@ -38,13 +56,11 @@ debe usar esa revisión. La rama de código y la rama que sirve la web son indep
 4. **Capas** (`layers.py`): isobaras e isohipsas como GeoJSON, campos de color como PNG
    reproyectados a Mercator y el viento a 10 m como rejilla de 1° (velocidad y dirección), todo
    incrustado en la página.
-5. **Explicación** (`explain.py`): llama a Claude Code en modo no interactivo (`claude -p`) con la
-   suscripción del usuario, aislado de su configuración (prompt propio en `prompts/system.md`, sin
-   ajustes, sin MCP, solo la herramienta Read, en un directorio de trabajo fuera de este árbol). Lee los
-   sistemas detectados, dos láminas del modelo (`quicklook.py`), la carta del DWD y el satélite, y
-   devuelve JSON: titular, Europa, una sección por región foco (península ibérica y Baleares; Francia,
-   con un párrafo para París y alrededores), lección del día, tres preguntas de «Ponte a prueba» y
-   conceptos usados.
+5. **Explicación** (`explain.py`): Codex en modo no interactivo con la sesión personal de ChatGPT
+   recibe los datos meteorológicos públicos, las láminas del modelo, la carta y el satélite disponibles.
+   Se ejecuta en una carpeta temporal con configuración de usuario desactivada, entorno sin claves de
+   proveedores, permisos de solo lectura y salida estructurada. Antes de publicar se comprueban
+   conceptos, preguntas, opciones e índices de las respuestas. Si falla, se conserva la web publicada.
 6. **Web** (`site.py`, `web/app.js`): una página por día con el mapa (MapLibre), deslizador de
    tiempo, capas (flechas de viento que se densifican al acercarse; satélite en vivo en infrarrojo,
    vapor de agua o color), cajón de fichas, enlaces «mira aquí» que mueven el mapa, una guía «Cómo leer
@@ -53,7 +69,7 @@ debe usar esa revisión. La rama de código y la rama que sirve la web son indep
 7. **Publicación** (`publish.py`): sube `site/` a la rama `gh-pages` como un único commit sin
    historial, reescrito cada día (cada página lleva unos 2 MB de datos del mapa; con historial el repo
    crecería unos 700 MB al año). La web guarda los últimos 180 días; los textos se quedan en `data/`.
-   No hay GitHub Actions: la explicación sale de la suscripción de Claude del ordenador que la genera.
+   No hay GitHub Actions: la explicación sale de la sesión de ChatGPT del ordenador que la genera.
 
 ## Contraste / validación
 
@@ -69,9 +85,9 @@ para que no se pierda la lluvia que cae entre los pasos principales.
   (proyección estereográfica).
 - La detección es deliberadamente simple: puede marcar vaguadas débiles o perder sistemas pequeños.
 - El texto lo redacta un modelo de lenguaje: es didáctico, no una predicción oficial ni un aviso.
-- Depende de que el ordenador esté encendido a la hora de la tarea y de un token de Claude Code
-  (`data\claude-token.txt`, de `claude setup-token`, dura alrededor de un año). El login normal
-  (`claude auth login`) caducaba cada pocas semanas y paraba la clase sin avisar.
+- El ordenador tiene que encenderse para ejecutar la tarea. Requiere Codex con sesión de ChatGPT
+  y cuota disponible. Si cambia la cuenta de Windows o caduca el acceso, comprueba `codex login status`
+  desde el usuario de la tarea. No se usa un proveedor alternativo al fallar.
 
 ## Pendiente
 
@@ -86,14 +102,15 @@ python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 .venv\Scripts\python -m aulameteo.basemap          # una vez: costas y fronteras (Natural Earth)
 .\register_task.ps1                                # una vez: tarea diaria a las 11:00
-claude setup-token                                 # una vez al año: pega el token en data\claude-token.txt (Bloc de notas)
+codex login                                        # elige ChatGPT en tu cuenta personal
+codex login status                                 # debe indicar Logged in using ChatGPT
 .\run_daily.ps1                                    # el día de hoy (y lo publica)
-.\run_daily.ps1 --reuse-text                       # rehacer la página sin volver a llamar a Claude (misma carta del DWD)
+.\run_daily.ps1 --reuse-text                       # rehacer la página sin volver a llamar a Codex (misma carta del DWD)
 .\run_daily.ps1 --rebuild-site                     # solo fichas y archivo (tras editar concepts/)
 ```
 
 `run_daily.ps1` siempre publica; para probar sin publicar, `.venv\Scripts\python -m aulameteo.daily`
-con las mismas opciones. Las regiones foco (`FOCI`) y el modelo de Claude se cambian en `aulameteo/config.py`. Las fichas son Markdown
+con las mismas opciones. Las regiones foco (`FOCI`) se cambian en `aulameteo/config.py`. Las fichas son Markdown
 en `concepts/`; en el texto, `[[slug|palabra]]` enlaza una ficha y `[mira aquí](#ver:LAT,LON,ZOOM,CAPAS,PASO)`
 mueve el mapa.
 
@@ -104,7 +121,7 @@ mueve el mapa.
 | `data/grib/AAAAMMDD/` | GRIB del modelo (se guardan los dos últimos días) |
 | `data/days/AAAA-MM-DD/detections.json` | Sistemas detectados por paso |
 | `data/days/AAAA-MM-DD/explain.json` | Texto generado y metadatos de la llamada |
-| `data/days/AAAA-MM-DD/*.png` | Láminas del modelo, carta del DWD y satélite que vio Claude |
+| `data/days/AAAA-MM-DD/*.png` | Láminas del modelo, carta del DWD y satélite del día |
 | `data/logs/AAAA-MM.log` | Registro de cada ejecución |
 | `site/` | La web generada (últimos 180 días); se publica en la rama `gh-pages` |
 

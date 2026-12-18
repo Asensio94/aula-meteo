@@ -2,6 +2,7 @@
 scratch/
 data/
 site/
+lessons/
 *.grib2
 *.idx
 __pycache__/
