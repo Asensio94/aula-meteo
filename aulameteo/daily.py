@@ -12,7 +12,7 @@ import json
 import logging
 import sys
 
-from . import config, detect, explain, fetch, fields, layers, publish, quicklook, site
+from . import config, detect, explain, fetch, fields, layers, practice, publish, quicklook, site
 
 log = logging.getLogger("aulameteo")
 
@@ -75,7 +75,8 @@ def run(day: dt.date, reuse_text=False):
         log.info("Explanation: %s (%s s)", text["titular"], text["_meta"]["duration_s"])
 
     publish.prune_old_days()
-    site.build_day(day, run_time, detections, layers_data, text, dwd, sat_time, generated)
+    site.build_day(day, run_time, detections, layers_data, text, dwd, sat_time, generated,
+                   practice.make_practice(ds, day))
     fetch.prune_old_grib()
     log.info("Done: %s", config.SITE / "days" / day.isoformat() / "index.html")
 

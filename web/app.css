@@ -189,3 +189,14 @@ dialog::backdrop{background:#102a4299}
 @media(max-width:360px){.study{font-size:14px;gap:3px}.study button{font-size:14px;padding-inline:5px}}
 
 #tutor .training h3{font:600 19px/1.3 var(--font-title);color:var(--accent)}
+#lab summary{cursor:pointer;color:var(--accent);font:600 19px/1.4 var(--font-title)}
+#lab summary span,#lab small{font:14px/1.4 var(--font-data);color:var(--muted)}
+#lab :is(form,details details,.lab-body){margin-block:14px}
+#lab :is(form,details details){padding-top:12px;border-top:1px solid var(--line)}
+#lab :is(label,button,input,textarea,select){display:block;width:100%;box-sizing:border-box;font:inherit;margin-block:8px}
+#lab :is(button,input,textarea,select){padding:9px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);min-height:44px}
+#lab button{cursor:pointer;color:var(--paper);background:var(--accent)}
+#lab a{display:inline-block;margin:6px 12px 6px 0}
+#lab table{width:100%;font-size:14px;text-align:center;margin:10px 0}
+#lab p{overflow-wrap:anywhere}
+#lab p:empty{display:none}
