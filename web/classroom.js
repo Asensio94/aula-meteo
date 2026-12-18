@@ -23,7 +23,8 @@
       const link = event.target.closest('a');
       if (!link || !mobile.matches) return;
       if (link.hash === '#mapa' || link.classList.contains('view')) {
-        if (el('mapa').getBoundingClientRect().top > innerHeight / 2) {
+        const top = el('mapa').getBoundingClientRect().top;
+        if (link.classList.contains('view') || top > innerHeight / 2 || top < 0) {
           lastY = window.scrollY;
           read.textContent = 'Volver';
         }
@@ -32,7 +33,7 @@
         window.scrollTo(0, lastY);
         read.textContent = 'Lectura';
       } else if (links.includes(link)) read.textContent = 'Lectura';
-    });
+    }, true);
     function update() {
       const active = links.filter(a => a.hash !== '#mapa' || mobile.matches)
         .filter(a => el(a.hash.slice(1)).getBoundingClientRect().top < 115)

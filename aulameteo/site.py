@@ -240,8 +240,7 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
     <a class="concept" href="{root}conceptos.html#carta-de-analisis" data-concept="carta-de-analisis">Cómo leer esta carta</a>.</p>
     <a href="dwd_analysis.jpg" target="_blank" rel="noopener"><img src="dwd_analysis.jpg" alt="Carta de análisis de superficie del DWD con isobaras y frentes sobre el Atlántico norte y Europa" loading="lazy"></a>
   </section>"""
-    lede = (f"{long_date(day).capitalize()} · Modelo del {run:%d/%m} a las {run:%H} UTC "
-            "(hora universal) · Previsión a 72 horas")
+    lede = long_date(day).capitalize()
     payload = {
         "practice": practice,
         "date": day.isoformat(), "run": run.strftime("%Y-%m-%dT%H:%MZ"),
@@ -260,17 +259,28 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
     provider = "Codex" if text.get("_meta", {}).get("provider") == "Codex" else "archivo histórico"
     page = _head(f"Aula Meteo · {day:%d/%m/%Y}", root,
                  f'<link rel="stylesheet" href="{root}assets/maplibre-gl.css">') + f"""<body class="day">
-{_header(root, lede, _figures(detections, run))}
+{_header(root, lede)}
 <nav class="study" aria-label="Secciones de la clase">
-  <a href="#lectura">Lectura</a><a href="#mapa">Mapa</a><a href="#leccion">Lección</a>
+  <a href="#lectura">Lectura</a><a href="#mapa">Mapa</a>
+  {'<a href="#practica">Practicar</a>' if practice else ''}
+  <a href="#leccion">Lección</a>
   {'<a href="#quiz">Test</a>' if quiz else ''}
   {'<a href="#carta">Carta</a>' if dwd else ''}
   <button id="save-day" hidden>Guardar</button>
 </nav>
 <p id="saved-status" role="status" hidden></p>
 <main class="daygrid" data-generated="{payload['generated']}">
-  <article class="story" id="lectura">
-    {nav}
+  <section class="brief" id="lectura">
+    <div class="edition"><span>Europa y el Atlántico</span>{nav}</div>
+    <h2 class="headline">{html.escape(text['titular'])}</h2>
+    <p class="standfirst">{html.escape(text['entradilla'])}</p>
+    <details class="highlights">
+      <summary>Datos destacados del modelo</summary>
+      {_figures(detections, run)}
+    </details>
+  </section>
+  <article class="story">
+    <section id="practica" aria-label="Practicar">
     <div id="lab" hidden>
       <details id="forecast" class="card">
         <summary>Mi predicción <span></span></summary>
@@ -285,9 +295,8 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
       <summary>Mi profesor <span class="progress"></span></summary>
       <div class="training" aria-live="polite"></div>
     </details>
-    <h2 class="headline">{html.escape(text['titular'])}</h2>
-    <p class="standfirst">{html.escape(text['entradilla'])}</p>
-    <h3 class="label">Europa y el Atlántico</h3>
+    </section>
+    <h3 class="label">Análisis de la situación</h3>
     {europa}
     {foci}
     <section class="lesson card" id="leccion">
@@ -299,6 +308,10 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
     {dwd_block}
   </article>
   <section class="mapcol" id="mapa" aria-label="Mapa interactivo">
+    <div class="maphead">
+      <span>Modelo del {run:%d/%m} · {run:%H} <abbr title="Hora universal coordinada">UTC</abbr> · 72&nbsp;h</span>
+      <button type="button" id="tourbtn">Cómo leer el mapa</button>
+    </div>
     <div class="mapbox">
       <div id="map" role="application" aria-label="Mapa meteorológico de Europa"></div>
       <div id="tour" class="tour" hidden aria-live="polite"></div>
@@ -309,8 +322,10 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
       </div>
     </div>
     <div class="controls">
-      <p class="tourline"><button type="button" id="tourbtn" class="label">Cómo leer este mapa</button></p>
-      <fieldset id="layers"><legend class="label">Capas</legend></fieldset>
+      <details class="layer-picker">
+        <summary>Capas del mapa</summary>
+        <fieldset id="layers" aria-label="Capas"></fieldset>
+      </details>
       <div id="legends"></div>
       <p class="note" id="mapnote"></p>
     </div>

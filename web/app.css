@@ -200,3 +200,94 @@ dialog::backdrop{background:#102a4299}
 #lab table{width:100%;font-size:14px;text-align:center;margin:10px 0}
 #lab p{overflow-wrap:anywhere}
 #lab p:empty{display:none}
+
+/* Daily edition. Keep archived pages with their original two-column layout. */
+.day:has(.brief){
+ --ui:system-ui,sans-serif;--ground:#f5f7f8;--paper:#fff;--line:#d5e0e5;
+ --ink:#142e40;--accent:#086489;--muted:#496171;
+}
+@media(prefers-color-scheme:dark){
+ .day:has(.brief){--ground:#101e29;--paper:#192e3c;--line:#354d5e;--ink:#eef6fa;--muted:#b1c6d3;--accent:#87d9f6}
+}
+.day:has(.brief) .site-header{
+ grid-template-columns:auto 1fr auto;align-items:center;padding:15px 28px;gap:24px;
+ background:linear-gradient(115deg,#102c43,#165773);max-width:none;
+}
+.day:has(.brief) .site-header h1{font:700 29px/1.1 var(--font-text);letter-spacing:-.04em;text-transform:none}
+.day:has(.brief) .site-header h1 span{font-style:italic}
+.day:has(.brief) .site-header .lede{font:14px var(--ui);color:#e2f5ff}
+.day:has(.brief) :is(.topnav,.study,.topnav button,.study button,.maphead button,.layer-picker summary,.highlights summary){
+ font:600 14px/1.3 var(--ui);letter-spacing:normal;text-transform:none}
+.day:has(.brief) .study{gap:26px;box-shadow:none;padding:0 28px;min-height:50px}
+.day:has(.brief) .study button{border:1px solid var(--line);border-radius:20px;padding:7px 15px}
+.daygrid:has(.brief){padding:24px 28px;gap:0 36px;grid-template-columns:minmax(0,43fr) minmax(0,57fr)}
+.brief{min-width:0}
+.edition,.maphead,.daynav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.edition,.edition .daynav{font:600 12px/1.5 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.edition .daynav a{text-decoration:none}
+.brief .headline{font:700 clamp(32px,3.1vw,48px)/1.08 var(--font-text);letter-spacing:-.035em;margin:16px 0;text-wrap:balance}
+.brief .standfirst{font:19px/1.5 var(--font-text);color:var(--muted);margin:0;text-wrap:pretty}
+.highlights{margin:8px 0 18px}
+.highlights summary,.layer-picker summary{cursor:pointer;color:var(--accent);padding:10px 0}
+.highlights .figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:16px}
+.highlights .figures b{font-size:20px}
+.brief ~ .story{grid-column:1;line-height:1.65;font-size:18px}
+#practica{background:var(--paper);border-radius:14px;overflow:hidden}
+#practica #tutor,#practica #lab>details{margin:0;padding:0;border:0;border-radius:0;box-shadow:none}
+#practica #course,#practica #tutor{border-top:1px solid var(--line)}
+#practica :is(#lab>details,#tutor)>summary{display:flex;align-items:center;padding:15px 18px;gap:10px;color:var(--ink);font:600 15px/1.4 var(--ui);list-style:none}
+#practica :is(#lab>details,#tutor)>summary::-webkit-details-marker{display:none}
+#practica :is(#lab>details,#tutor)>summary::after{content:"＋";color:var(--accent);font:20px/1 var(--ui)}
+#practica :is(#lab>details,#tutor)[open]>summary::after{content:"−"}
+#practica :is(#lab>details,#tutor)>summary span{font:13px/1.3 var(--ui);color:var(--accent);margin-left:auto;text-align:right}
+#practica :is(.lab-body,.training){padding:0 18px 16px;margin:0}
+#practica #lab button{font:600 15px var(--ui)}
+.brief ~ .mapcol{grid-column:2;grid-row:1/3;min-width:0;gap:0;top:64px;height:calc(100dvh - 82px);
+ background:var(--paper);border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 5px 22px #122e450a}
+.maphead{padding:10px 16px;font:13px/1.4 var(--ui);color:var(--muted)}
+.maphead button{flex:none;color:var(--accent);background:none;border:0;cursor:pointer;padding:5px 0}
+.maphead button:hover,.edition a:hover{text-decoration:underline}
+.maphead + .mapbox{border:none;box-shadow:none;min-height:0}
+.maphead ~ .controls{display:block;padding:0 16px 10px;font:13px/1.4 var(--ui);max-height:36%}
+.maphead ~ .controls fieldset{min-width:0;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:4px 10px}
+.maphead ~ .controls .layer{min-height:30px}
+.maphead ~ .controls .layer span{white-space:normal;line-height:1.25}
+.maphead ~ .controls .layer a.info{flex:none}
+.maphead ~ .controls #legends{margin-top:8px;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}
+.maphead ~ .controls .note{font:12px/1.45 var(--ui);margin-top:5px}
+.maphead + .mapbox .timebar{border-bottom:1px solid var(--line);padding:9px 14px}
+.maphead + .mapbox #play{border-radius:50%;background:#116083;color:white;border:0;flex:none}
+.maphead + .mapbox input{min-width:0}
+@media(max-width:1050px){
+ .day:has(.brief) .site-header{gap:12px;padding:14px 18px}
+ .day:has(.brief) .topnav{gap:12px}
+}
+@media(max-width:900px){
+ .day:has(.brief) .site-header{grid-template-columns:1fr auto;gap:10px}
+ .day:has(.brief) .site-header .lede{text-align:right;font-size:12px;max-width:18ch}
+ .day:has(.brief) .site-header h1{font-size:24px}
+ .day:has(.brief) .topnav{grid-column:1/-1;justify-content:space-between;gap:6px}
+ .day:has(.brief) :is(.topnav,.study,.study button,.topnav button){font-size:13px}
+ .day:has(.brief) :is(.study button,.topnav button){margin:0;padding:6px 8px}
+ .day:has(.brief) .study{gap:14px;flex-wrap:nowrap;overflow-x:auto;padding:0 14px;min-height:44px}
+ .daygrid:has(.brief){grid-template-columns:minmax(0,1fr);padding:18px 16px}
+ .brief .headline{font-size:clamp(28px,6.6vw,36px);margin:10px 0}
+ .brief .standfirst{font-size:17px;line-height:1.42}
+ .highlights{margin:4px 0 6px}
+ .brief ~ .mapcol{grid-column:1;grid-row:2;height:auto;position:static;margin:0 -6px 18px}
+ .maphead{padding:7px 10px;font-size:11px}
+ .day:has(.brief) .maphead button{font-size:12px}
+ .maphead + .mapbox #map{height:clamp(260px,43dvh,430px)}
+ .maphead ~ .controls{max-height:none;padding:0 12px 10px}
+ .maphead ~ .controls .layer{min-height:40px}
+ .maphead + .mapbox .timebar{gap:6px;padding:6px}
+ .maphead + .mapbox output{font-size:11px}
+ #practica :is(#lab>details,#tutor)>summary{padding:14px 12px;font-size:14px}
+}
+@media(max-width:400px){
+ .day:has(.brief) .study{gap:clamp(5px,calc(10vw - 27px),10px);padding:0 6px}
+ .day:has(.brief) :is(.topnav,.topnav button,.study,.study button){font-size:12px}
+}
+@media(max-width:350px){
+ .day:has(.brief) .study button{padding:5px 3px}
+}

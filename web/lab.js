@@ -124,7 +124,9 @@
       [form.querySelector("h3")?.textContent || form.parentNode.querySelector("summary").textContent, new FormData(form)]));
     panel.replaceChildren();
     const open = Date.now() < deadline;
-    lab.querySelector("#forecast span").textContent = open ? target : "Plazo cerrado";
+    lab.querySelector("#forecast span").textContent = open
+      ? new Date(deadline).toLocaleDateString("es-ES", {day:"numeric", month:"short", timeZone:"UTC"})
+      : "Plazo cerrado";
     add(panel, "p", "Aeropuertos · " + target + " · Hora universal (UTC). Cierre a las 00 h. Cada predicción queda fija en este navegador.");
     add(panel, "small", "Contraste con partes aeronáuticos METAR cada media hora. El mapa de precipitación cubre un periodo más largo.");
     let keys = [];

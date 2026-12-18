@@ -101,8 +101,8 @@
 
   const map = new maplibregl.Map({
     container: "map",
-    center: [5, 48],
-    zoom: window.innerWidth < 700 ? 2 : 2.9,
+    center: [-2, 50],
+    zoom: window.innerWidth < 700 ? 2 : 2.65,
     minZoom: 2,
     maxZoom: 8,
     maxBounds: [[-70, 15], [75, 82]],
@@ -122,6 +122,9 @@
     },
   });
   window.aulaMap = map;  // handy from the console
+  const picker = document.querySelector(".layer-picker");
+  if (picker) picker.open = window.matchMedia("(min-width:901px)").matches;
+  new ResizeObserver(() => map.resize()).observe(map.getContainer());
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
   map.addControl(new maplibregl.AttributionControl({
     compact: true,
@@ -412,7 +415,7 @@
     map.flyTo({ center: [v.lon, v.lat], zoom: v.zoom, speed: 1.4 });
     const mapEl = document.querySelector(".mapbox");
     const r = mapEl.getBoundingClientRect();
-    if (r.top < 0 || r.bottom > window.innerHeight) mapEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (r.top < 56 || r.bottom > window.innerHeight) mapEl.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
   /* ------------------------------------------------------------------ concept drawer */
