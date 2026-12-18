@@ -7,6 +7,23 @@ conceptos. Se genera en local y se publica en <https://asensio94.github.io/aula-
 
 > **Estado: activo.** Se actualiza solo y sigue en desarrollo.
 
+## Instalar y estudiar sin conexión
+
+Abre la última clase en el navegador y pulsa **Instalar app**. En iPhone o iPad usa Safari y elige
+Compartir → Añadir a pantalla de inicio. Puedes seguir usando la web sin instalar nada.
+
+- **Mapa** salta de la lectura al mapa. En el móvil, **Volver** recupera tu posición en el texto.
+- **Guardar** descarga una clase por dispositivo y navegador, con sus mapas del modelo, la carta si existe,
+  las fichas y el test. Espera la confirmación antes de cerrar. La siguiente descarga pide permiso para
+  sustituirla y conserva la anterior si falla. Sin red, abre la aplicación desde su icono o la portada.
+- El satélite, algunas etiquetas y el resto del archivo necesitan conexión. La copia local puede desaparecer
+  si el navegador recupera espacio. Comprueba siempre la fecha del modelo.
+- En **Archivo** puedes buscar por fecha, titular o concepto. Los días publicados antes de esta versión
+  conservan su página original y no ofrecen la descarga hasta que se regeneren.
+
+La app se publica al generar una clase nueva con esta versión del generador. El proceso de publicación
+debe usar esa revisión. La rama de código y la rama que sirve la web son independientes.
+
 ## Cómo funciona
 
 1. **Descarga** (`fetch.py`): la pasada de las 00 UTC del modelo IFS del ECMWF (0,25°, datos abiertos)

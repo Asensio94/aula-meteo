@@ -39,6 +39,10 @@ def _head(title, root, extra=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122e45">
+<link rel="manifest" href="{root}app.webmanifest">
+<link rel="apple-touch-icon" href="{root}assets/icon-192.png">
+<script defer src="{root}assets/classroom.js"></script>
 <title>{html.escape(title)}</title>
 {favicon_link(ACCENT, ACCENT_DARK)}
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,8 +62,17 @@ def _header(root, lede, figures=""):
   <h1><a href="{root}index.html" class="home">{LOGO_SVG}Aula <span>Meteo</span></a></h1>
   <p class="lede">{lede}</p>
   {figures}
-  <nav class="topnav label"><a href="{root}index.html">Hoy</a><a href="{root}conceptos.html">Conceptos</a><a href="{root}archivo.html">Archivo</a></nav>
+  <nav class="topnav label" aria-label="Aula"><a href="{root}index.html">Última clase</a><a href="{root}conceptos.html">Conceptos</a><a href="{root}archivo.html">Archivo</a>
+    <button id="install" hidden>Instalar app</button>
+  </nav>
 </header>
+<dialog id="install-help" aria-label="Instalar Aula Meteo">
+  <h2>Instalar Aula Meteo</h2>
+  <p>En iPhone o iPad, abre esta página en Safari y pulsa Compartir → Añadir a pantalla de inicio. En Chrome o Edge, busca la opción de instalación en el menú.</p>
+  <p>Para estudiar sin red, guarda una clase desde su menú. Instalar la aplicación por sí solo no descarga los mapas.</p>
+  <form method="dialog"><button>Cerrar</button></form>
+</dialog>
+<p id="connection" role="status" hidden></p>
 """
 
 
@@ -84,7 +97,9 @@ def _footer():
 def write_assets(history, latest=None):
     assets = config.SITE / "assets"
     assets.mkdir(parents=True, exist_ok=True)
-    for name in ("app.js", "app.css", "basemap.js"):
+    for name in ("sw.js", "app.webmanifest"):
+        shutil.copy(config.WEB / name, config.SITE / name)
+    for name in ("app.js", "app.css", "basemap.js", "classroom.js", "icon-192.png", "icon-512.png"):
         shutil.copy(config.WEB / name, assets / name)
     for name in ("maplibre-gl.js", "maplibre-gl.css"):
         shutil.copy(config.WEB / "vendor" / name, assets / name)
@@ -146,7 +161,7 @@ def _quiz(questions, titles, root):
         return ""
     return f'''<section class="quiz card" id="quiz">
       <h3 class="label">Ponte a prueba</h3>
-      <p class="note">{len(items)} preguntas sobre el tiempo de hoy. Puedes mirar el mapa antes de contestar.</p>
+      <p class="note">{len(items)} preguntas sobre esta clase. Puedes mirar el mapa antes de contestar.</p>
       <ol>{"".join(items)}</ol>
       <p class="score" aria-live="polite"></p>
     </section>'''
@@ -224,8 +239,8 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
     <a class="concept" href="{root}conceptos.html#carta-de-analisis" data-concept="carta-de-analisis">Cómo leer esta carta</a>.</p>
     <a href="dwd_analysis.jpg" target="_blank" rel="noopener"><img src="dwd_analysis.jpg" alt="Carta de análisis de superficie del DWD con isobaras y frentes sobre el Atlántico norte y Europa" loading="lazy"></a>
   </section>"""
-    lede = (f"Una clase diaria de meteorología con los mapas reales de hoy. "
-            f"{long_date(day).capitalize()}, pasada del modelo de las {run:%H} UTC del {run:%d/%m}.")
+    lede = (f"{long_date(day).capitalize()} · Modelo del {run:%d/%m} a las {run:%H} UTC "
+            "(hora universal) · Previsión a 72 horas")
     payload = {
         "date": day.isoformat(), "run": run.strftime("%Y-%m-%dT%H:%MZ"),
         "generated": generated.strftime("%Y-%m-%dT%H:%MZ"),
@@ -243,22 +258,29 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
     page = _head(f"Aula Meteo · {day:%d/%m/%Y}", root,
                  f'<link rel="stylesheet" href="{root}assets/maplibre-gl.css">') + f"""<body class="day">
 {_header(root, lede, _figures(detections, run))}
-<main class="daygrid">
-  <article class="story">
+<nav class="study" aria-label="Secciones de la clase">
+  <a href="#lectura">Lectura</a><a href="#mapa">Mapa</a><a href="#leccion">Lección</a>
+  {'<a href="#quiz">Test</a>' if quiz else ''}
+  {'<a href="#carta">Carta</a>' if dwd else ''}
+  <button id="save-day" hidden>Guardar</button>
+</nav>
+<p id="saved-status" role="status" hidden></p>
+<main class="daygrid" data-generated="{payload['generated']}">
+  <article class="story" id="lectura">
     {nav}
     <h2 class="headline">{html.escape(text['titular'])}</h2>
     <p class="standfirst">{html.escape(text['entradilla'])}</p>
     <h3 class="label">Europa y el Atlántico</h3>
     {europa}
     {foci}
-    <section class="lesson card">
+    <section class="lesson card" id="leccion">
       <h3 class="label">{lesson_title}</h3>
       {leccion}
     </section>
     {quiz}
     {dwd_block}
   </article>
-  <section class="mapcol" aria-label="Mapa interactivo">
+  <section class="mapcol" id="mapa" aria-label="Mapa interactivo">
     <div class="mapbox">
       <div id="map" role="application" aria-label="Mapa meteorológico de Europa"></div>
       <div id="tour" class="tour" hidden aria-live="polite"></div>
@@ -269,7 +291,7 @@ def _page_day(day, run, detections, layers_data, text, dwd, sat_time, generated,
       </div>
     </div>
     <div class="controls">
-      <p class="tourline"><button type="button" id="tourbtn" class="label">Cómo leer el mapa de hoy</button></p>
+      <p class="tourline"><button type="button" id="tourbtn" class="label">Cómo leer este mapa</button></p>
       <fieldset id="layers"><legend class="label">Capas</legend></fieldset>
       <div id="legends"></div>
       <p class="note" id="mapnote"></p>
@@ -346,7 +368,9 @@ def _page_archive(entries):
         for e in entries)
     page = _head("Aula Meteo · Archivo", "") + f"""<body class="archive">
 {_header('', 'Todos los días explicados, del más reciente al más antiguo.')}
-<main class="prose"><ol class="archive-list">{rows}</ol></main>
+<main class="prose"><label id="search-box" hidden>Buscar en el archivo
+<input type="search" placeholder="Concepto, titular o fecha" id="search"></label>
+<p id="matches" role="status"></p><ol class="archive-list">{rows}</ol></main>
 {_footer()}
 </body>
 </html>

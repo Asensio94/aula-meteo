@@ -59,7 +59,10 @@
   function loadLayers() {
     try {
       const saved = JSON.parse(localStorage.getItem(STORE));
-      if (Array.isArray(saved) && saved.length) return saved;
+      if (Array.isArray(saved) && saved.length) {
+        const available = navigator.onLine ? saved : saved.filter(id => !SAT[id]);
+        if (available.length) return available;
+      }
     } catch (e) { /* private mode or blocked storage */ }
     return ["msl", "precip"];
   }
@@ -86,7 +89,7 @@
     const now = new Date();
     const today = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
     const age = Math.round((Date.parse(today) - Date.parse(day)) / 864e5);
-    if (age < 1 || (age === 1 && now.getHours() < 12)) return;
+    if (age < 1) return;
     const note = document.createElement("p");
     note.className = "stale";
     note.textContent = `Esta es la última clase publicada, del ${day.slice(8, 10)}/${day.slice(5, 7)}. ` +
@@ -99,7 +102,7 @@
   const map = new maplibregl.Map({
     container: "map",
     center: [5, 48],
-    zoom: 2.9,
+    zoom: window.innerWidth < 700 ? 2 : 2.9,
     minZoom: 2,
     maxZoom: 8,
     maxBounds: [[-70, 15], [75, 82]],
@@ -594,7 +597,7 @@
       const done = items.filter((li, i) => answers[i] != null);
       const ok = items.filter((li, i) => answers[i] === Number(li.dataset.correct)).length;
       quiz.querySelector(".score").textContent = done.length === items.length
-        ? `Has acertado ${ok} de ${items.length}.` + (ok === items.length ? " ¡Ya sabes leer el mapa de hoy!" : " Repasa las fichas enlazadas y vuelve mañana.")
+        ? `Has acertado ${ok} de ${items.length}.` + (ok === items.length ? " ¡Has completado la clase!" : " Repasa las fichas enlazadas.")
         : done.length ? `Llevas ${ok} de ${done.length}.` : "";
     };
     items.forEach((li, qi) => {
