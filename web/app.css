@@ -102,10 +102,79 @@ a.info{display:inline-grid;place-items:center;width:17px;height:17px;border:1px 
 .archive-list .data{color:var(--accent);margin-right:8px}
 
 @media (max-width:900px){
-  .daygrid{grid-template-columns:1fr}
+  .daygrid{grid-template-columns:minmax(0,1fr)}
   .mapcol{position:static;height:auto}
   .mapbox{flex:none}
   .story{max-width:none}
   #map{flex:none;height:62vh}
   .controls{max-height:none;overflow:visible}
 }
+
+/* The day's issue and quick access to the map while reading. */
+[hidden]{display:none!important}
+html{scroll-padding-top:62px}
+.site-header{position:relative;isolation:isolate;overflow:hidden;padding:22px 24px 12px;gap:12px;
+ color:#f7fbff;background:linear-gradient(107deg,#102a42 22%,#194c6d 75%,#1e6482)}
+.site-header::before{content:"";position:absolute;inset:0;z-index:-1;
+ background:repeating-radial-gradient(ellipse 29% 92% at 91% 5%,transparent 0 17px,#afe2fc38 18px 19px,transparent 20px 29px);
+ mask-image:linear-gradient(90deg,transparent 34%,black)}
+.site-header h1{font-size:clamp(36px,4.2vw,54px)}
+.site-header h1 span,.site-header .figures b{color:#a6e2ff}
+.site-header .logo .logo-breast{fill:#8fd7fc}
+.site-header .logo{color:#fff}
+.site-header .lede{font-size:16px;max-width:none}
+.site-header .figures{border-color:#ffffff42;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.site-header .figures span{color:#e1edf5;font-size:13px;letter-spacing:.04em}
+.site-header .figures b{font-size:clamp(17px,2vw,26px);font-weight:500}
+.topnav,.study{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.topnav a,.study a{text-decoration:none}
+.topnav a:hover,.study a:hover{text-decoration:underline}
+.study{position:sticky;top:0;z-index:10;background:var(--paper);padding:4px 20px;max-width:1440px;margin:auto;
+ font:600 17px/1.1 var(--font-title);border-bottom:1px solid var(--line);box-shadow:0 3px 8px #122e4510}
+.study a{padding:12px 0}
+.study a[aria-current]{color:var(--accent);box-shadow:inset 0 -3px var(--accent)}
+.study button,.topnav button,dialog button{cursor:pointer;background:none;color:inherit;border:1px solid currentColor;
+ padding:8px 12px;font:600 16px/1 var(--font-title);margin-left:auto;border-radius:4px}
+.study button{color:var(--accent)}
+.mapcol{top:60px;height:calc(100dvh - 74px)}
+.story{min-width:0}
+.timebar input{min-width:0}
+.timebar button{height:40px;width:40px}
+.daygrid{padding-top:18px}
+.lesson,.quiz{border-top:3px solid var(--accent)}
+#saved-status,#connection{margin:0 auto;padding:10px 18px;max-width:1440px;background:var(--paper);font-size:15px}
+#connection{background:#ffedc8;color:#403114}
+dialog{max-width:min(420px,90vw);border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:#102a4299}
+#search{display:block;width:100%;margin-top:8px;padding:12px;color:inherit;background:var(--paper);border:1px solid var(--muted);font:inherit}
+@media(max-width:900px){
+ .mapcol{position:static;height:auto}
+ .study{gap:14px}
+ .site-header .figures{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .site-header .figures div{grid-column:span 2}
+ .site-header .figures div:nth-child(n+4){grid-column:span 3}
+ .site-header .figures div{min-width:0;align-content:start}
+ .topnav{gap:14px}
+ .site-header{padding:18px 14px 12px}
+ .site-header .lede{font-size:15px;line-height:1.35}
+ .site-header::before{mask-image:linear-gradient(180deg,black,transparent 56%)}
+ .timebar output{min-width:0;font-size:12px}
+ .study{justify-content:space-between;font-size:16px;padding:4px 12px;gap:6px;flex-wrap:wrap}
+ .study button,.topnav button{padding:9px 7px;margin-left:0;font-size:15px}
+ .topnav{justify-content:space-between;font-size:14px;letter-spacing:.03em;gap:5px}
+ .mapbox{min-height:0}
+ #map{height:55dvh;min-height:210px}
+}
+@media(max-width:480px){
+ .site-header .figures b{font-size:16px}
+ .site-header .figures span{font-size:11.5px;line-height:1.2}
+ .site-header .figures{gap:10px 6px}
+ .daygrid{padding:10px 12px 20px}
+ .study{font-size:15px;padding-inline:8px}
+}
+@media(display-mode:standalone){#install{display:none}}
+@media(min-width:901px){
+ .study a[href="#mapa"]{display:none}
+ .daygrid{scroll-margin-top:0}
+}
+@media(max-width:360px){.study{font-size:14px;gap:3px}.study button{font-size:14px;padding-inline:5px}}
