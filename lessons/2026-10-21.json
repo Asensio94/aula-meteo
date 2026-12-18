@@ -1,0 +1,70 @@
+{
+ "titular": "Una borrasca se ahonda deprisa frente a Bretaña y luego vuelve el anticiclón",
+ "entradilla": "Hoy un frente frío deja atrás la Península. Entre mañana y pasado mañana el chorro atlántico ahonda muy deprisa una borrasca frente a Bretaña, que traerá viento y lluvia al norte peninsular. El fin de semana empieza con altas presiones y aire más fresco.",
+ "europa": "Esta madrugada la [[carta-de-analisis|carta de análisis]] del DWD (06 UTC) muestra una [[borrasca|borrasca]] sobre Irlanda, de unos 995 hPa. Su [[frentes|frente frío]] baja por Francia y el Cantábrico hasta el oeste de Portugal. En el Mediterráneo hay otra baja más débil junto al golfo de León, y cerca de Túnez se acumula mucha energía para [[tormentas|tormentas]]: el [[inestabilidad-y-cape|CAPE]] llega a unos 3500 J/kg ([mira aquí](#ver:37.0,11.0,5,cape,0)). Al este, un [[anticiclon|anticiclón]] muy potente, de 1041 hPa, se extiende al sur de los Urales.\n\nLa protagonista del día todavía no ha nacido del todo. Fíjate en la [[corriente-en-chorro|corriente en chorro]]: un río de viento de casi 290 km/h que mañana cruza el Atlántico de Terranova hasta casi Europa ([mira el mapa de altura](#ver:47.0,-22.0,3,jet250+z500,24)). Bajo ese chorro, mañana a las 00 UTC, hay una borrasca modesta al oeste de Irlanda, de 1001 hPa.\n\nEn las 24 horas siguientes pasa lo siguiente:\n\n- El chorro tira del aire hacia arriba y hacia fuera, y la borrasca se vacía muy deprisa.\n- Pasado mañana a las 00 UTC está ya a unos 270 km al noroeste de Bretaña con 978 hPa: **casi 23 hPa menos en un día**. Es una [[ciclogenesis-explosiva|ciclogénesis explosiva]] de libro.\n- En altura la acompaña una bolsa fría cerrada en el [[geopotencial-500|mapa de 500 hPa]], con viento muy fuerte en su flanco sur.\n\nLas isobaras se aprietan alrededor de la borrasca entre el canal de la Mancha y el golfo de Vizcaya ([mira aquí](#ver:48.5,-5.0,5,msl+wind10,48)). Cuanto más juntas están, más fuerte sopla el viento.\n\nMientras tanto, el Mediterráneo central sigue revuelto. Mañana el modelo da más de 100 mm en 12 h cerca del Adriático, frente a los Balcanes, y también llueve en los Alpes.\n\nEl sábado a las 00 UTC la borrasca ya está sobre el norte de Alemania y se ha rellenado hasta 995 hPa. Por detrás, el anticiclón de las Azores entra de lleno en la Península. Ojo: a +72 h los detalles (la posición exacta y la profundidad de la borrasca) todavía pueden cambiar entre una pasada del [[modelos-numericos|modelo]] y la siguiente.",
+ "foco": "**Hoy, miércoles**, el [[frentes|frente frío]] termina de cruzar el norte. Entre las 00 y las 12 UTC deja hasta unos 12 mm en la zona más mojada, sobre todo en la mitad norte ([mira aquí](#ver:42.0,-4.0,5,msl+precip,12)). En el satélite de las 12:30 UTC se ve el cielo bastante despejado en el sur y el centro. De día se llega a unos 25 °C en los puntos más cálidos.\n\n**Mañana, jueves**, el [[anticiclon|anticiclón]] se acerca por el oeste y la presión sube hasta unos 1028 hPa. Será un día bastante tranquilo, con algo de lluvia débil en el extremo norte.\n\n**Pasado mañana, viernes**, se nota la borrasca de Bretaña. Entre la noche del jueves y la madrugada del viernes el modelo da hasta unos 14 mm en 12 h. Lo lógico es que caigan en el norte y el noroeste, que es la parte más cercana a la borrasca. Allí las isobaras van muy juntas y las rachas a 10 m llegan a unos 77 km/h. Es la causa directa: [[viento-y-presion|el viento sopla más fuerte]] donde la presión cambia más deprisa en poca distancia ([mira aquí](#ver:43.0,-5.0,5,wind10+msl,48)). Las temperaturas de día aún rondan los 25 °C en el sur.\n\n**El sábado** llega un anticiclón de más de 1030 hPa centrado entre Galicia y Aragón. En el norte todavía puede llover algo (hasta unos 11 mm en 12 h). En los [[masas-de-aire|850 hPa]] entra aire más fresco: en algún punto la temperatura baja de 0 °C. Con cielos despejados y poco viento, las madrugadas serán frías en el interior ([mira aquí](#ver:41.0,-4.0,5,msl+t850,72)).",
+ "leccion": {
+  "concepto": "ciclogenesis-explosiva",
+  "texto": "Vamos a comprobar con tus propios ojos si la borrasca de esta semana es «explosiva».\n\n1. Abre el mapa de presión de mañana a las 00 UTC ([mira aquí](#ver:47.0,-24.0,4,msl,24)). Busca la B al oeste de Irlanda y lee su presión central: unos 1001 hPa. Fíjate en que tiene pocas isobaras cerradas a su alrededor.\n2. Avanza 24 horas ([mira aquí](#ver:49.0,-8.0,4,msl,48)). Ahora está al noroeste de Bretaña con unos 978 hPa y un buen puñado de isobaras apretadas.\n3. Resta: 1001 − 978 ≈ 23 hPa en 24 horas.\n4. Compara con el umbral. La regla clásica es de 24 hPa en un día a 60° de latitud. Cerca de los 48° se rebaja a unos 21 hPa. Nuestra borrasca lo supera.\n5. Busca la causa: activa la capa del chorro ([mira aquí](#ver:48.0,-20.0,4,jet250+msl,24)). La borrasca crece justo bajo ese río de viento, que se lleva el aire hacia arriba y la «vacía».",
+  "concepto_extra": ""
+ },
+ "conceptos": [
+  "borrasca",
+  "carta-de-analisis",
+  "frentes",
+  "tormentas",
+  "inestabilidad-y-cape",
+  "anticiclon",
+  "corriente-en-chorro",
+  "ciclogenesis-explosiva",
+  "geopotencial-500",
+  "modelos-numericos",
+  "viento-y-presion",
+  "masas-de-aire"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué la borrasca del Atlántico se ahonda tanto entre mañana y pasado mañana?",
+   "opciones": [
+    "Porque pasa sobre el Mediterráneo, que está más caliente",
+    "Porque avanza justo bajo una corriente en chorro muy intensa",
+    "Porque el anticiclón de los Urales la empuja hacia el oeste",
+    "Porque el sol calienta mucho el suelo de Francia"
+   ],
+   "correcta": 1,
+   "explicacion": "La borrasca crece bajo un chorro de casi 290 km/h, que retira aire en altura y la vacía. Así baja de unos 1001 a unos 978 hPa en un día: es una [[ciclogenesis-explosiva|ciclogénesis explosiva]]. [Mira aquí](#ver:48.0,-20.0,4,jet250+msl,24)."
+  },
+  {
+   "pregunta": "En la madrugada del viernes, ¿en qué parte de la región foco esperarías el viento más fuerte?",
+   "opciones": [
+    "En la costa de Andalucía oriental",
+    "En Baleares",
+    "En Galicia y el Cantábrico",
+    "En el centro de la Meseta sur"
+   ],
+   "correcta": 2,
+   "explicacion": "Es la zona más cercana a la borrasca de Bretaña. Allí las isobaras van más juntas, y cuanto más apretadas están, más fuerte sopla el [[viento-y-presion|viento]]. [Mira aquí](#ver:44.0,-5.0,5,wind10+msl,48)."
+  },
+  {
+   "pregunta": "¿Qué tiempo cabe esperar en el interior peninsular el sábado de madrugada, y por qué?",
+   "opciones": [
+    "Noches frías y cielos despejados, por un anticiclón centrado sobre la Península",
+    "Tormentas fuertes, por la llegada de una DANA",
+    "Mucho viento del sur, por una borrasca sobre Portugal",
+    "Calor nocturno, por una baja térmica"
+   ],
+   "correcta": 0,
+   "explicacion": "A +72 h hay un [[anticiclon|anticiclón]] de más de 1030 hPa entre Galicia y Aragón y entra aire más fresco en 850 hPa. Con el cielo despejado y poco viento, el suelo se enfría mucho de noche. [Mira aquí](#ver:41.0,-4.0,5,msl+t850,72)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 58,
+  "turns": 7,
+  "reference_cost_usd": 0.37714159999999997,
+  "generated": "2026-10-21T13:14",
+  "dwd_valid": "2026-10-21T06:00"
+ }
+}

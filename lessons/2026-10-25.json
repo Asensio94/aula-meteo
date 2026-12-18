@@ -1,0 +1,71 @@
+{
+ "titular": "Una borrasca atlántica se refuerza en el norte mientras el anticiclón protege la Península",
+ "entradilla": "Una borrasca muy profunda se aleja hacia Noruega y otra crece deprisa en el Atlántico, empujada por un chorro de 300 km/h. La Península queda bajo el anticiclón, con tardes templadas y solo algún frente que roza el norte.",
+ "europa": "Hoy, domingo, el protagonista es una [[borrasca|borrasca]] muy profunda, de unos 950 hPa, que a medianoche estaba al norte de Escocia. Fíjate en lo juntas que están las [[presion-atmosferica|isobaras]] a su alrededor: cuanto más apretadas, más fuerte sopla el [[viento-y-presion|viento]] ([mira aquí](#ver:58.0,-5.0,4,msl+wind10,0)). En el [[geopotencial-500|mapa de 500 hPa]] tiene justo encima un pozo de aire frío. Es una borrasca madura que hoy se va hacia Noruega y se rellena poco a poco. En la [[carta-de-analisis|carta del DWD]] de las 12 UTC aparece como una T de 960 hPa sobre el mar del Norte. Su [[frentes|frente frío]] se extiende hasta el norte de la Península.\n\nMientras tanto, desde el Atlántico llega el relevo. Junto a los restos de la antigua tormenta Josephine (la «EX-JOSEPHINE» de la carta alemana) se organiza una borrasca nueva. Pasa justo bajo una [[corriente-en-chorro|corriente en chorro]] muy fuerte, que mañana a medianoche llega a unos 84 m/s (301 km/h) al oeste de Irlanda ([mira aquí](#ver:53.0,-22.0,4,jet250+z500,24)). Ese río de viento en altura se lleva aire de lo alto de la borrasca, y por eso la presión en el centro baja. Pasa de 978 hPa el lunes a 957 hPa el martes a medianoche, al oeste de Escocia: 21 hPa en un día, casi una [[ciclogenesis-explosiva|ciclogénesis explosiva]]. Fíjate en la espiral de lluvia que la rodea ([mira aquí](#ver:57.0,-14.0,4,msl+precip,48)). El miércoles sigue hacia el mar de Noruega.\n\nMás al sur, el [[anticiclon|anticiclón]] subtropical se extiende desde Marruecos sobre la Península, con 1025–1030 hPa. Hace de muro: obliga a las borrascas a pasar por el norte.\n\nEn el otro extremo del Mediterráneo hay un tercer actor. Una [[vaguada-y-dorsal|vaguada]] que hoy baja por el Adriático acaba separándose de la circulación general. Mañana es ya una [[dana|DANA]] al sur de Grecia ([mira aquí](#ver:38.0,21.0,5,z500+precip,24)). El aire frío en altura sobre un mar todavía templado da chubascos fuertes. El modelo prevé hasta 70 mm en 12 horas sobre Grecia mañana y más de 100 mm al sureste del Egeo el miércoles. Las DANA son difíciles de prever, así que esas cifras todavía pueden cambiar.",
+ "foco": "En la Península y Baleares manda el [[anticiclon|anticiclón]]. Hoy, domingo, el [[frentes|frente frío]] de la borrasca escocesa apenas roza el Cantábrico. Deja como mucho unos 10 mm en 12 horas en el norte, con viento de hasta unos 58 km/h en las zonas más expuestas. En el resto, el cielo está bastante despejado, como se ve en el [[satelite|satélite]].\n\nPara ser finales de octubre, hace bueno. La temperatura a 850 hPa, el mejor termómetro de la [[masas-de-aire|masa de aire]], sube de unos 11 °C de media hoy a unos 14 °C el lunes y el martes. Las máximas de la tarde rondan los 27 °C en las zonas más cálidas. Pero bajo el anticiclón las noches son despejadas y el suelo pierde mucho calor: en algunos valles del interior las mínimas bajan a 2–5 °C.\n\nEl martes por la tarde llega la cola del frente frío de la gran borrasca atlántica. Deja hasta unos 10 mm en el noroeste ([mira aquí](#ver:43.0,-7.0,5,msl+precip,60)). Detrás entra aire más fresco: en algún punto del norte la temperatura a 850 hPa baja a unos 2 °C, y la media de la región cae a unos 11 °C el miércoles.\n\nUn detalle para seguir: el miércoles a medianoche el modelo calcula en algún punto de la región un CAPE de hasta 1264 J/kg, una medida de la [[inestabilidad-y-cape|inestabilidad]], con lluvias de hasta 6 mm. Podría caer algún chubasco tormentoso aislado ([mira aquí](#ver:40.0,-1.0,5,cape+precip,72)). Pero a tres días es un detalle que el modelo puede cambiar.",
+ "leccion": {
+  "concepto": "frentes",
+  "texto": "Hoy aprenderás a encontrar un [[frentes|frente frío]] en tres mapas distintos.\n\n1. En la carta del DWD de las 12 UTC, sigue la línea azul con triángulos que baja desde el mar del Norte hasta el Cantábrico. Los triángulos señalan hacia dónde avanza: hacia el sureste.\n2. Ahora mira el satélite infrarrojo ([mira aquí](#ver:47.0,-3.0,4,sat,12)). Un frente se ve como una banda de nubes larga y estrecha, y suele estar curvada alrededor de la borrasca.\n3. Pasa al martes por la tarde con presión y lluvia ([mira aquí](#ver:47.0,-12.0,4,msl+precip,60)). Busca la franja de lluvia alargada que sale de la borrasca hacia el suroeste. Fíjate en que las isobaras hacen un pequeño codo al cruzarla: ese quiebro delata el frente.\n4. Por último, compara la temperatura a 850 hPa en el norte peninsular antes y después ([mira aquí](#ver:43.0,-5.0,5,t850,72)). Detrás de un frente frío, los colores se vuelven más fríos."
+ },
+ "conceptos": [
+  "borrasca",
+  "presion-atmosferica",
+  "viento-y-presion",
+  "geopotencial-500",
+  "carta-de-analisis",
+  "frentes",
+  "corriente-en-chorro",
+  "ciclogenesis-explosiva",
+  "anticiclon",
+  "vaguada-y-dorsal",
+  "dana",
+  "satelite",
+  "masas-de-aire",
+  "inestabilidad-y-cape"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué la borrasca atlántica se hace mucho más profunda entre el lunes y el martes?",
+   "opciones": [
+    "Porque el anticiclón la empuja contra Irlanda",
+    "Porque pasa bajo un chorro muy intenso que se lleva aire de lo alto de la borrasca",
+    "Porque recibe calor del Mediterráneo",
+    "Porque la DANA de Grecia le aporta aire frío"
+   ],
+   "correcta": 1,
+   "explicacion": "El [[corriente-en-chorro|chorro]] sopla a unos 300 km/h justo encima de la borrasca y se lleva aire de arriba, así que la presión del centro cae unos 21 hPa en un día. [mira aquí](#ver:54.0,-18.0,4,jet250+msl,24)"
+  },
+  {
+   "pregunta": "En la carta del DWD, ¿qué es la línea azul con triángulos que llega al Cantábrico?",
+   "opciones": [
+    "Un frente cálido que avanza hacia el norte",
+    "La isobara de 1020 hPa",
+    "Un frente frío que avanza hacia el sureste",
+    "Un frente ocluido que no se mueve"
+   ],
+   "correcta": 2,
+   "explicacion": "El azul con triángulos es el símbolo del [[frentes|frente frío]], y los triángulos señalan hacia dónde avanza. En el satélite se ve su banda de nubes sobre el norte. [mira aquí](#ver:46.0,-3.0,4,sat,12)"
+  },
+  {
+   "pregunta": "¿Por qué las grandes borrascas de estos días pasan lejos de la Península?",
+   "opciones": [
+    "Porque el anticiclón se extiende sobre la Península y las desvía hacia el norte",
+    "Porque la DANA de Grecia las atrae hacia el este",
+    "Porque se deshacen antes de cruzar el Atlántico",
+    "Porque el chorro sopla de norte a sur sobre España"
+   ],
+   "correcta": 0,
+   "explicacion": "Las altas presiones, de 1025 a 1030 hPa, cubren la Península y Marruecos y funcionan como un muro: las borrascas lo rodean por el norte. [mira aquí](#ver:42.0,-8.0,4,msl,48) Más en la ficha del [[anticiclon|anticiclón]]."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 76,
+  "turns": 7,
+  "reference_cost_usd": 0.41138639999999993,
+  "generated": "2026-10-25T17:35",
+  "dwd_valid": "2026-10-25T12:00"
+ }
+}

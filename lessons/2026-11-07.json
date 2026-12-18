@@ -1,0 +1,72 @@
+{
+ "titular": "Una borrasca lenta al oeste de la Península empuja aire templado y lluvia",
+ "entradilla": "Una borrasca atlántica se queda casi quieta frente a Portugal y Galicia, mientras un anticiclón escandinavo mantiene a Francia en calma. Del domingo al lunes, el viento del sur traerá calor suave a la Península y lluvia intensa al oeste.",
+ "europa": "Hoy, sábado, el gran protagonista está en el Atlántico: una [[borrasca|borrasca]] de 993 hPa al oeste de las Azores. Encima, a unos 5500 m, tiene su propia bolsa de aire frío: un mínimo de 543 dam en el [[geopotencial-500|mapa de 500 hPa]]. Cuando la baja de superficie y la de altura están apiladas, la borrasca es «madura» y avanza despacio, porque ninguna [[corriente-en-chorro|corriente en chorro]] la arrastra deprisa hacia Europa.\n\nEn el [[satelite|satélite]] de esta mañana se ve su firma: un remolino de nubes y, al este, una gran banda blanca en forma de coma frente a Portugal ([mira aquí](#ver:42.0,-20.0,4,sat,12)). La carta del DWD de las 06 UTC dibuja ahí una «T» de 995 hPa y un [[frentes|frente]] ocluido que se acerca a Galicia. Modelo y análisis coinciden.\n\nMañana, domingo, la borrasca se ahonda hasta 978 hPa y se sitúa a unos 350 km al oeste de la Península. El lunes, casi en el mismo sitio, marca 975 hPa. Fíjate en sus [[presion-atmosferica|isobaras]] apretadas y en la banda de lluvia que la rodea ([mira aquí](#ver:43.0,-15.0,4,msl+precip,48)). El martes de madrugada empieza a subir hacia el oeste de Irlanda, con 977 hPa.\n\nEl otro gran protagonista es el [[anticiclon|anticiclón]] de Escandinavia: 1031 hPa sobre el sur de Noruega hoy. Su influencia llega a Francia y al centro del continente: aire quieto, cielos bastante despejados y noches frías. Con los días se retira hacia el este (1033 hPa sobre Rumanía mañana).\n\n¿Por qué importa tanto dónde está la borrasca? Porque gira en sentido contrario a las agujas del reloj y, por su lado oriental, empuja viento del sur hacia la Península y Francia. En el mapa de altura se ve cómo, por delante de ella, se levanta una [[vaguada-y-dorsal|dorsal]] de aire templado: los colores anaranjados suben hacia el norte ([mira aquí](#ver:45.0,-5.0,4,z500+t850,48)). Ese aire suave y húmedo, obligado a subir, alimenta la lluvia de los próximos días.\n\nMientras tanto, una pequeña baja fría en altura al sur de Irlanda cruza mañana hacia Londres y el lunes hacia el mar del Norte. A su paso, el chorro se acelera sobre Suiza hasta unos 214 km/h el lunes de madrugada.\n\nUn aviso honesto: a +72 h, que la borrasca quede cien kilómetros más al norte o al sur cambia mucho dónde llueve más. Es normal que los [[modelos-numericos|modelos]] retoquen estos detalles en las próximas pasadas.",
+ "foco": "La borrasca no llega a entrar, pero su borde oriental marca el tiempo en la Península. Hoy ya se nota: entre las 00 y las 12 UTC el modelo acumula hasta 22 mm en algún punto, probablemente del oeste, al paso de la banda del [[frentes|frente]] ocluido. Sobre Lisboa hay algo de [[inestabilidad-y-cape|CAPE]], es decir, energía para chubascos. En cambio, en el interior la noche ha sido fría, con hasta −2 °C a medianoche en algún punto.\n\nMañana, domingo, el viento gira al sur y llega aire más templado. A mediodía se alcanzan hasta 26,3 °C en las zonas más cálidas, y a 850 hPa la media peninsular sube de 8 °C hoy a unos 10–12 °C entre mañana y el lunes.\n\nEl lunes es el día más activo. Entre la noche del domingo y el lunes a las 00 UTC caen hasta 36 mm en 12 horas en la zona de Lisboa y el golfo de Cádiz. Por la mañana del lunes (00–12 UTC) el máximo sube a 61 mm, con viento de hasta 64 km/h y una presión mínima de 997 hPa en la región. Por la tarde y la noche, la lluvia se desplaza hacia Galicia, con hasta 50 mm ([mira aquí](#ver:40.5,-7.0,5,msl+precip,60)). ¿Por qué ahí? La [[precipitacion|lluvia]] es frontal y además orográfica: el viento del sur y del suroeste choca con las montañas del oeste y se ve forzado a subir.\n\nEn el este, lejos de la lluvia, el viento del sur deja un ambiente casi veraniego: hasta 28,7 °C a mediodía del lunes en algún punto. Ojo a Baleares: el martes de madrugada aparece mucho CAPE (hasta 1736 J/kg) a unos 160 km al sur de las islas. Es el ingrediente de las [[tormentas|tormentas]] sobre el mar ([mira aquí](#ver:38.5,2.5,5,cape,72)).",
+ "francia": "Francia está hoy bajo el [[anticiclon|anticiclón]]: la carta del DWD dibuja incluso una «H» de 1025 hPa sobre el centro del país. Con aire en calma y noches despejadas, el suelo pierde mucho calor. En las montañas el modelo da −10,2 °C a medianoche de hoy y −17,7 °C a medianoche de mañana. Son valores de las cumbres alpinas, no de las llanuras. En los valles, el aire frío se estanca bajo una [[inversion-termica|inversión térmica]].\n\nSolo el oeste y el suroeste, más cerca de la borrasca, recogen algo de lluvia: entre 7 y 11 mm en 12 horas como máximo de hoy a mañana.\n\nMañana a mediodía pasa por encima del norte del país un núcleo de la [[corriente-en-chorro|corriente en chorro]] de unos 63 m/s, en torno a 230 km/h, a 10 km de altura. Abajo apenas se nota ([mira aquí](#ver:47.5,2.5,5,jet250,36)).\n\nDel lunes al martes cambia el decorado: el anticiclón se va y la presión baja hasta unos 1005 hPa. El viento del sur trae aire templado: a 850 hPa se llega a 15 °C y, a mediodía del lunes, hasta 21,7 °C en el sur. La lluvia aumenta: 14 mm en 12 horas el lunes por la mañana y hasta 35 mm entre el lunes a mediodía y el martes de madrugada. El modelo la sitúa sobre todo hacia el sureste, por la zona de las Cevenas. Allí el CAPE de 744 J/kg permite chubascos tormentosos. El viento llega hasta 45–49 km/h.\n\n**París y alrededores.** Hoy: 2,8–4,8 °C a medianoche y 7,9–10,1 °C a mediodía, sin lluvia y casi sin viento (5–6 km/h). Domingo: 4,5–7,3 °C a medianoche, apenas 0,2 mm durante la noche, y 9,8–10,8 °C a mediodía, seco, con viento de unos 9 km/h. Lunes: 3,1–4,8 °C a medianoche y 7,2–8,5 °C a mediodía, todavía seco, con viento de 10–11 km/h. Entre el lunes a mediodía y la medianoche llega la lluvia, hasta 6,3 mm. Con nubes y aire más templado, a medianoche del martes habrá 8,1–9,6 °C: más que a mediodía del lunes.",
+ "leccion": {
+  "concepto": "viento-y-presion",
+  "texto": "Hoy vamos a deducir por dónde soplará el viento solo con las isobaras de la borrasca atlántica.\n\n1. Abre el mapa de presión del lunes a las 00 UTC ([mira aquí](#ver:43.0,-15.0,4,msl+wind10,48)). Localiza la «B» de 975 hPa al oeste de Galicia.\n2. Mira las [[presion-atmosferica|isobaras]] a su alrededor. Donde están más juntas, la diferencia de presión es mayor en menos distancia, y el aire se acelera. Compara el lado oriental, frente a Portugal, con el centro de Francia, donde están muy separadas.\n3. Recuerda la regla del hemisferio norte: alrededor de una [[borrasca|borrasca]], el viento gira en sentido contrario a las agujas del reloj, casi paralelo a las isobaras. ¿Hacia dónde sopla entonces sobre Portugal? Del sur y del suroeste.\n4. Comprueba tu deducción con las flechas de viento a 10 m del lunes a mediodía ([mira aquí](#ver:41.0,-9.0,5,msl+wind10,60)). Es cuando la región alcanza su máximo, unos 64 km/h.\n5. Último paso: ese viento del sur trae aire templado y húmedo hacia la costa. Así se explica a la vez el calor suave y la lluvia."
+ },
+ "conceptos": [
+  "borrasca",
+  "geopotencial-500",
+  "corriente-en-chorro",
+  "satelite",
+  "frentes",
+  "presion-atmosferica",
+  "anticiclon",
+  "vaguada-y-dorsal",
+  "modelos-numericos",
+  "inestabilidad-y-cape",
+  "precipitacion",
+  "tormentas",
+  "inversion-termica",
+  "viento-y-presion"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué sube la temperatura en la Península entre hoy y el lunes, si la borrasca no llega a entrar?",
+   "opciones": [
+    "Porque el anticiclón de Escandinavia se acerca y calienta el aire",
+    "Porque la borrasca empuja viento del sur por su lado oriental",
+    "Porque la baja fría en altura de Irlanda baja hacia el sur",
+    "Porque el cielo se despeja por completo"
+   ],
+   "correcta": 1,
+   "explicacion": "La borrasca gira en sentido contrario a las agujas del reloj y, por su lado este, trae aire del sur. En el mapa de 850 hPa los colores cálidos suben sobre la Península ([mira aquí](#ver:42.0,-6.0,4,t850+msl,48)). Más en la ficha de [[masas-de-aire|masas de aire]]."
+  },
+  {
+   "pregunta": "Mirando las isobaras del lunes, ¿dónde soplará más el viento?",
+   "opciones": [
+    "En el centro de Francia, bajo el anticiclón",
+    "En el interior de Baleares",
+    "En la costa occidental de Portugal y Galicia",
+    "Justo en el centro de la borrasca"
+   ],
+   "correcta": 2,
+   "explicacion": "Allí las isobaras están más apretadas, y eso significa más viento. En el centro de una borrasca o bajo un anticiclón están separadas y el aire está casi en calma ([mira aquí](#ver:42.0,-12.0,5,msl+wind10,60)). Lo explica la ficha [[viento-y-presion|por qué sopla el viento]]."
+  },
+  {
+   "pregunta": "¿Por qué la borrasca atlántica se mueve tan despacio estos días?",
+   "opciones": [
+    "Porque tiene encima su propia bolsa de aire frío en altura y el chorro no la arrastra",
+    "Porque el anticiclón de Marruecos la empuja hacia el norte",
+    "Porque es una baja térmica creada por el calor del mar",
+    "Porque la corriente en chorro pasa justo por su centro"
+   ],
+   "correcta": 0,
+   "explicacion": "En el mapa de 500 hPa hay un mínimo cerrado justo sobre la borrasca de superficie. Una borrasca así, apilada, avanza lenta y sin rumbo claro ([mira aquí](#ver:43.0,-21.0,4,z500+msl,48)). Más en la ficha del [[geopotencial-500|mapa de 500 hPa]]."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 102,
+  "turns": 7,
+  "reference_cost_usd": 0.49580680000000005,
+  "generated": "2026-11-07T10:45",
+  "dwd_valid": "2026-11-07T06:00"
+ }
+}

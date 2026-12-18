@@ -7,6 +7,8 @@ SITE = ROOT / "site"          # generated website (open site/index.html; publish
 CONCEPTS = ROOT / "concepts"  # hand-written concept cards (Markdown)
 PROMPTS = ROOT / "prompts"
 WEB = ROOT / "web"            # static assets copied into the site
+LESSONS = ROOT / "lessons"    # Claude's text of each day (AAAA-MM-DD.json), committed: the GitHub Actions run
+                              # starts empty and needs the past days for the archive and "recent lessons"
 
 # Europe + North Atlantic: Canarias to Cabo Norte, Iceland to Moscow.
 LAT_MIN, LAT_MAX = 25.0, 75.0

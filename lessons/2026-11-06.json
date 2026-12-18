@@ -1,0 +1,69 @@
+{
+ "titular": "Una borrasca atlántica se ahonda y empuja aire templado del sur hacia la Península",
+ "entradilla": "Hoy hay calma bajo altas presiones, con algún chubasco en el Mediterráneo. Durante el fin de semana, una borrasca muy profunda al oeste de Portugal nos mandará viento del sur, temperaturas altas para noviembre y, el domingo por la noche, lluvia en el oeste.",
+ "europa": "Esta mañana Europa tiene dos caras. Al norte manda un potente [[anticiclon|anticiclón]] sobre el sur de Noruega, con 1035 hPa. Al oeste, a medio camino entre Terranova y Azores, gira una [[borrasca|borrasca]] de 993 hPa. En la [[carta-de-analisis|carta de análisis]] del DWD de las 06 UTC aparece como una **T** de 995 hPa con su frente ocluido enroscado alrededor. En el [[satelite|satélite]] se ve su típica coma de nubes: [mira aquí](#ver:44.0,-32.0,4,msl+sat,0).\n\nLo importante pasa arriba. En el [[geopotencial-500|mapa de 500 hPa]], justo encima de esa borrasca hay una bolsa de aire frío cerrada, de 542 dam: un hoyo en el relieve de la atmósfera. Cuando el frío de altura y la borrasca de superficie van juntos, el sistema tiene combustible para crecer. Sobre la Península, en cambio, solo cruza una [[vaguada-y-dorsal|vaguada]] débil que se marcha hacia Italia, con una pequeña borrasca de 1017 hPa sobre Cerdeña.\n\nAsí evoluciona:\n\n- **Mañana, sábado:** la borrasca apenas se mueve (992 hPa), pero por su lado sur le entra una lengua de aire muy húmedo. El modelo calcula más de 100 mm en 12 horas en pleno océano, al suroeste de Azores.\n- **Pasado mañana, domingo:** a las 00 UTC la borrasca ya tiene 973 hPa y se ha acercado: está al noreste de Azores, al oeste de Portugal. Son 19 hPa menos en un día, cerca del umbral de la [[ciclogenesis-explosiva|ciclogénesis explosiva]]. Fíjate en lo juntas que están las isobaras: [mira aquí](#ver:41.0,-21.0,4,msl+precip,48).\n- **Lunes, 00 UTC:** baja hasta 967,5 hPa y sube un poco hacia el norte. En altura, la bolsa fría se ahonda hasta 534 dam y por delante asoma una vaguada a unos 330 km de Lisboa. La [[corriente-en-chorro|corriente en chorro]] la rodea por el norte: pasa sobre Bretaña y luego al norte de los Alpes, con vientos de unos 218 km/h. Puedes verlo en el [mapa de altura](#ver:44.0,-15.0,4,z500+jet250,72).\n\nMientras tanto, el anticiclón escandinavo se desplaza hacia Rumanía y el mar Negro. Ojo: a +72 h la posición exacta de la borrasca todavía puede cambiar unos cientos de kilómetros, y eso decide cuánto llueve en la Península.",
+ "foco": "**Hoy, viernes,** la Península está bajo presiones altas, entre 1019 y 1024 hPa, con un [[anticiclon|anticiclón]] sobre Marruecos. Las madrugadas son frías en el interior: el modelo llega a −3,8 °C en algún punto de las mesetas o de la montaña. A mediodía se alcanzan 24 °C en el sur. Pero la [[vaguada-y-dorsal|vaguada]] débil que cruza y la pequeña baja de Cerdeña dejan chubascos en la zona mediterránea. El modelo da hasta 24 mm en 12 horas entre las 12 y las 00 UTC, probablemente en el este o en Baleares, y alguna tormenta aislada no se descarta.\n\n**Mañana, sábado,** quedarán algunas lluvias hasta mediodía, que irán a menos durante la tarde.\n\n**Pasado mañana, domingo,** manda la borrasca atlántica. Entre ella y el anticiclón de Marruecos se forma un pasillo de viento del sur que trae aire africano. A unos 1500 m de altura la media pasa de 6,6 °C hoy a más de 11 °C. En superficie, el domingo a mediodía se pueden alcanzar unos 26 °C, mucho para noviembre. Lo ves aquí: [mira aquí](#ver:40.0,-5.0,5,t850+msl,60).\n\n**En la noche del domingo al lunes** llega la banda de [[precipitacion|lluvia]] de la borrasca al oeste peninsular, sobre todo a Portugal y Galicia. El modelo da hasta 28 mm en 12 horas y rachas de unos 54 km/h, y el aire es bastante inestable (CAPE de hasta 1320 J/kg), así que puede haber [[tormentas|tormentas]]. La presión baja hasta unos 1003 hPa en el oeste. [Mira aquí](#ver:40.5,-8.0,5,precip+wind10,72) dónde se juntan la lluvia y el viento. El este seguirá más seco y templado.",
+ "leccion": {
+  "concepto": "masas-de-aire",
+  "texto": "Vamos a seguir la llegada de una [[masas-de-aire|masa de aire]] templada usando la temperatura a 850 hPa, a unos 1500 m de altura. Allí no influyen ni el sol del día ni el frío de la noche junto al suelo.\n\n1. Abre la capa de 850 hPa para hoy: [mira aquí](#ver:40.0,-5.0,5,t850,0). Sobre la Península predominan tonos amarillos claros, con una media de 6,6 °C.\n2. Pasa al domingo a mediodía (paso 60). Los tonos naranjas suben desde el suroeste y la media pasa de 11 °C.\n3. Añade las isobaras: [mira aquí](#ver:38.0,-12.0,4,t850+msl,60). Entre la borrasca del Atlántico y el anticiclón de Marruecos van de sur a norte. El [[viento-y-presion|viento]] sopla casi paralelo a ellas, es decir, del sur, y arrastra aire de África hacia el norte. Eso es una advección cálida.\n4. A +72 h la media llega a 12,1 °C, casi 6 °C más que hoy. Para pensar: cuando pase el frente de la borrasca, ¿qué colores esperas ver detrás de él?"
+ },
+ "conceptos": [
+  "anticiclon",
+  "borrasca",
+  "carta-de-analisis",
+  "satelite",
+  "geopotencial-500",
+  "vaguada-y-dorsal",
+  "ciclogenesis-explosiva",
+  "corriente-en-chorro",
+  "precipitacion",
+  "tormentas",
+  "masas-de-aire",
+  "viento-y-presion"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué la temperatura a 850 hPa sube varios grados sobre la Península entre hoy y el domingo?",
+   "opciones": [
+    "Porque el anticiclón de Noruega se acerca a España",
+    "Porque el viento del sur, entre la borrasca atlántica y el anticiclón de Marruecos, trae aire africano",
+    "Porque el sol calienta más en noviembre",
+    "Porque la bolsa de aire frío en altura pasa justo por encima"
+   ],
+   "correcta": 1,
+   "explicacion": "Las isobaras van de sur a norte por el oeste peninsular, así que el viento del sur arrastra aire cálido: es una advección cálida. [Mira aquí](#ver:38.0,-12.0,4,t850+msl,60) y repasa la ficha de [[masas-de-aire|masas de aire]]."
+  },
+  {
+   "pregunta": "En la noche del domingo al lunes, ¿dónde soplará más fuerte el viento en la Península?",
+   "opciones": [
+    "En Baleares",
+    "En el interior de Aragón",
+    "En la costa oeste, en Galicia y Portugal",
+    "En Murcia y Almería"
+   ],
+   "correcta": 2,
+   "explicacion": "Las isobaras se juntan en el lado de la Península que da a la borrasca, que es el oeste. Cuanto más juntas están, más fuerte sopla el [[viento-y-presion|viento]]. [Mira aquí](#ver:41.0,-10.0,5,msl+wind10,72)."
+  },
+  {
+   "pregunta": "¿Qué hay a unos 5500 m justo encima de la borrasca atlántica el domingo?",
+   "opciones": [
+    "Una bolsa de aire frío cerrada, un hoyo en el mapa de 500 hPa",
+    "Una dorsal de aire cálido",
+    "El núcleo más fuerte de la corriente en chorro",
+    "Nada destacable: la circulación es recta del oeste"
+   ],
+   "correcta": 0,
+   "explicacion": "En el [[geopotencial-500|mapa de 500 hPa]] hay líneas cerradas alrededor de 542 dam justo encima de la borrasca. Ese frío de altura ayuda a que se ahonde. [Mira aquí](#ver:41.0,-22.0,4,z500+msl,48)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 75,
+  "turns": 7,
+  "reference_cost_usd": 0.4000218,
+  "generated": "2026-11-06T09:00",
+  "dwd_valid": "2026-11-06T06:00"
+ }
+}

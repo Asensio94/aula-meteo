@@ -1,0 +1,71 @@
+{
+ "titular": "Una borrasca explosiva en el Atlántico y un anticiclón que protege la Península",
+ "entradilla": "Mientras una borrasca se hunde casi 40 hPa en un día entre Terranova e Islandia, un anticiclón sobre Europa occidental la obliga a pasar de largo. En la Península, el resultado son días templados, noches frías y muy poca lluvia.",
+ "europa": "El día lo protagoniza una [[borrasca|borrasca]] que crece muy deprisa en el Atlántico. Hoy a las 00 UTC estaba al este de Terranova, con 983 hPa. El modelo la lleva hacia el norte y, mañana a las 00 UTC, la coloca sobre el mar de Irminger, entre Groenlandia e Islandia, con unos 944 hPa. Eso es una caída de casi 40 hPa en un día, un caso de libro de [[ciclogenesis-explosiva|ciclogénesis explosiva]]. Detrás deja un [[frentes|frente frío]] larguísimo, con una banda de lluvia que mañana baja desde el sur de Groenlandia hasta la latitud de Canarias ([mira aquí](#ver:50,-32,3,msl+precip,24)). En la imagen de [[satelite|satélite]] de esta mañana ya se ve esa banda de nubes en forma de coma sobre el océano ([fíjate en el satélite](#ver:50,-25,3,sat,0)).\n\nMientras tanto, sobre Europa occidental hay un [[anticiclon|anticiclón]]. Hoy su centro, de 1028 hPa, está junto al golfo de Vizcaya. La [[carta-de-analisis|carta de análisis]] del DWD de las 06 UTC lo dibuja como una H al oeste de Francia y pone otra sobre la Meseta. Mañana se desplaza a Alemania (1030 hPa) y el viernes a los Países Bajos, donde se refuerza hasta unos 1034 hPa. En el [[geopotencial-500|mapa de 500 hPa]] se ve la causa: una [[vaguada-y-dorsal|dorsal]], es decir, una cresta de aire cálido en altura, se levanta sobre Francia y las islas británicas. Funciona como un muro: las borrascas atlánticas no pueden cruzarlo y lo rodean por el norte.\n\n¿Qué pasa con la parte sur del frente? Se queda atascada frente a ese muro. Entre el jueves y el viernes, la vaguada atlántica se estira hacia el sur, al oeste de Portugal, y entre Azores y Canarias se forman pequeñas borrascas con tormentas. En la noche del viernes al sábado, el modelo calcula hasta 106 mm en 12 h sobre el océano, entre Azores y la Península ([mira el mapa de altura](#ver:40,-20,4,z500+precip,72)). Si esa vaguada se separa de la circulación general, se convertiría en una [[dana|DANA]]. A +72 h todavía es pronto para asegurarlo.\n\nEn el otro extremo del continente, una bolsa de aire frío en altura cerca de Grecia se va hacia el sureste del Egeo. Mañana deja chubascos fuertes en Grecia y al noroeste de Chipre, con hasta 70 mm en 12 h. Al norte, la vieja borrasca de 966 hPa que estaba entre Islandia y Noruega pierde fuerza y le deja el sitio a la recién llegada.",
+ "foco": "En la Península y Baleares manda el [[anticiclon|anticiclón]]. La presión se mueve entre 1016 y 1028 hPa durante los tres días y en el satélite de esta mañana la Península aparece casi sin nubes. La [[masas-de-aire|masa de aire]] es templada para finales de octubre: a 850 hPa (unos 1500 m) la temperatura media está en torno a 11 °C de hoy al sábado.\n\nLo más llamativo será la diferencia entre el día y la noche. Con el cielo despejado y poco viento, el suelo pierde mucho calor por la noche. Por eso, mañana a las 00 UTC el modelo marca −0,6 °C en algún punto del interior, mientras que a mediodía se llega a 25–26 °C en las zonas más cálidas. Son situaciones típicas de [[inversion-termica|inversión térmica]]: el aire frío se queda abajo, en los valles, y por la mañana puede aparecer [[niebla|niebla]].\n\nLloverá muy poco. En ningún paso los acumulados máximos en 12 h pasan de unos 7 mm, y serán lluvias muy localizadas. Entre el jueves y el viernes el modelo pone algo de [[inestabilidad-y-cape|inestabilidad]] al sur, sobre Alborán y el norte de Marruecos, así que no se descarta algún chubasco aislado en el sureste o en la costa andaluza ([mira aquí](#ver:37.5,-3.0,5,precip+cape,48)). El viento no pasará de rachas de 40–48 km/h. Como el anticiclón se va hacia el centro de Europa, lo más probable es que sople del este, con [[vientos-regionales|levante]] en el Estrecho.\n\nHacia el sábado conviene mirar al oeste. El viento en altura sobre la región sube a 41 m/s porque se acerca la vaguada atlántica. El fin de semana dependerá de cómo se mueva, y eso todavía es incierto.",
+ "leccion": {
+  "concepto": "ciclogenesis-explosiva",
+  "texto": "Hoy puedes comprobar por ti mismo si una borrasca se está «disparando».\n\n1. Abre el mapa de presión de hoy a las 00 UTC ([mira aquí](#ver:45,-39,4,msl,0)). Al este de Terranova verás una B. Según el modelo, su centro está a unos 983 hPa.\n2. Pasa al paso +24 h ([mira aquí](#ver:59.5,-37,4,msl,24)). La B ha subido hasta el mar de Irminger y su centro está a unos 944 hPa.\n3. Haz la resta: unos 39 hPa en 24 horas. A esa latitud, para hablar de ciclogénesis explosiva hace falta que la presión caiga unos 24 hPa en un día, y aquí se supera de largo.\n4. Fíjate en las isobaras de alrededor. En +24 h están mucho más juntas que en +0 h, lo que quiere decir que el viento en el mar es muy fuerte.\n5. Por último, avanza a +48 h. La presión sube a unos 968 hPa: la borrasca ya está madura y empieza a rellenarse."
+ },
+ "conceptos": [
+  "borrasca",
+  "ciclogenesis-explosiva",
+  "frentes",
+  "satelite",
+  "anticiclon",
+  "carta-de-analisis",
+  "geopotencial-500",
+  "vaguada-y-dorsal",
+  "dana",
+  "masas-de-aire",
+  "inversion-termica",
+  "niebla",
+  "inestabilidad-y-cape",
+  "vientos-regionales"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "La borrasca atlántica pasa de unos 983 hPa hoy a las 00 UTC a unos 944 hPa mañana a la misma hora. ¿Qué nos dice esto?",
+   "opciones": [
+    "Que se está rellenando y perderá fuerza",
+    "Que es una baja térmica creada por el calor del suelo",
+    "Que es una ciclogénesis explosiva",
+    "Que se ha convertido en un anticiclón"
+   ],
+   "correcta": 2,
+   "explicacion": "Su presión cae casi 40 hPa en 24 horas, mucho más que los unos 24 hPa que marcan el umbral de la [[ciclogenesis-explosiva|ciclogénesis explosiva]]. Compara las dos B y lo verás: [mira aquí](#ver:55,-37,4,msl,24)."
+  },
+  {
+   "pregunta": "¿Por qué las borrascas del Atlántico no llegan a la Península en los próximos días?",
+   "opciones": [
+    "Porque una dorsal y un anticiclón sobre Europa occidental las obligan a ir por el norte",
+    "Porque la corriente en chorro pasa sobre el norte de África",
+    "Porque una baja térmica sobre la Meseta las repele",
+    "Porque los Pirineos las frenan"
+   ],
+   "correcta": 0,
+   "explicacion": "En 500 hPa hay una [[vaguada-y-dorsal|dorsal]] sobre Francia y las islas británicas, y en superficie un anticiclón que se mueve hacia Alemania y los Países Bajos. Juntos hacen de muro: [mira aquí](#ver:50,-5,4,z500+msl,48)."
+  },
+  {
+   "pregunta": "Con cielos despejados y presión alta sobre la Península, ¿qué pasará con las temperaturas?",
+   "opciones": [
+    "Serán parecidas de día y de noche por las nubes",
+    "Las noches serán frías y las tardes templadas, con mucha diferencia entre ambas",
+    "Bajarán mucho por la llegada de una masa de aire polar",
+    "Subirán sin parar por una advección de aire sahariano"
+   ],
+   "correcta": 1,
+   "explicacion": "Sin nubes, el suelo pierde calor rápido por la noche y se calienta con el sol de día. Por eso el modelo marca valores bajo cero de madrugada en el interior y 25–26 °C a mediodía, aunque la masa de aire apenas cambia: [mira aquí](#ver:40,-4,5,msl+t850,24)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 88,
+  "turns": 7,
+  "reference_cost_usd": 0.42604639999999994,
+  "generated": "2026-10-28T09:02",
+  "dwd_valid": "2026-10-28T06:00"
+ }
+}

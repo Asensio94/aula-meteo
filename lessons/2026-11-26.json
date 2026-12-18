@@ -1,0 +1,74 @@
+{
+ "titular": "Borrasca profunda junto a Islandia, bloqueo en el norte y frío seco en París",
+ "entradilla": "Una borrasca atlántica se hunde hasta unos 950 hPa camino de Islandia, mientras un anticiclón de bloqueo se instala en el norte de Europa. Entre medias, una pequeña borrasca en el golfo de Génova trae viento del norte y chubascos al Mediterráneo occidental antes de irse hacia Grecia.",
+ "europa": "Hoy en el mapa de Europa hay tres protagonistas.\n\n**1. Una borrasca atlántica que se hace más profunda.** Esta madrugada, una [[borrasca|borrasca]] de 970 hPa giraba en pleno Atlántico norte. Por encima pasa una [[corriente-en-chorro|corriente en chorro]] de hasta 320 km/h, al este de Terranova. El chorro le da energía: mañana a medianoche estará al suroeste de Islandia con unos 950 hPa. Son 20 hPa menos en un solo día. En el satélite se ve su espiral de nubes, y la [[carta-de-analisis|carta del DWD]] de las 06 UTC ya la dibuja con 965 hPa y un [[frentes|frente]] ocluido enroscado a su alrededor. [Mira aquí cómo se aprietan las isobaras](#ver:60.0,-25.0,4,msl+jet250,24).\n\n**2. Un anticiclón que hace de tapón.** Sobre el sur de Noruega hay un [[anticiclon|anticiclón]] de 1035 hPa. Por encima tiene una dorsal en altura que forma un [[bloqueo|bloqueo]], es decir, frena la circulación normal del oeste. Y no se va: el sábado estará sobre el Báltico con 1039 hPa y la noche del sábado al domingo sobre Bielorrusia con 1045 hPa. Las borrascas del Atlántico tropiezan con él y se desvían hacia Islandia. Mientras tanto, por su lado sur llega aire frío hacia Alemania y el este de Francia.\n\n**3. Una borrasca mediterránea con frío en altura.** En el golfo de Génova hay una borrasca pequeña, de 1002 hPa. Encima tiene una bolsa de aire frío a unos 5500 m, sobre Córcega, que se ve como un hundimiento de 544 dam en el [[geopotencial-500|mapa de 500 hPa]]. En el satélite es la «coma» de nubes blancas sobre Italia. Mañana se va hacia el este y descarga lluvias fuertes entre el sur de Italia y Grecia, de hasta 88 mm en 12 horas frente a Albania. Al sur de Sicilia el aire acumula mucha [[inestabilidad-y-cape|energía para tormentas]]: un CAPE de casi 2800 J/kg ([mira aquí](#ver:38.0,16.0,5,cape+precip,24)). El domingo, el frío en altura se queda aislado al noreste de Sicilia, como una pequeña [[dana|DANA]], y deja una borrasca al sur de Grecia.\n\nEl fin de semana se forma una nueva borrasca de unos 997 hPa al oeste de Irlanda, que acerca frentes atlánticos a la fachada oeste del continente. Ojo: a +72 h el modelo todavía puede mover estas piezas.",
+ "foco": "La Península empieza el día con altas presiones: la carta del DWD dibuja una **H** en el centro. Pero hay dos excepciones.\n\n**El nordeste y Baleares.** Aquí influye la borrasca de Génova. Entre el anticiclón, al oeste, y la borrasca, al este, las isobaras se juntan y el aire baja desde el norte. Es la situación típica de la tramontana en el Ampurdán y Menorca, uno de los [[vientos-regionales|vientos regionales]] más conocidos. El modelo da rachas de hasta unos 50 km/h hoy. Además, mañana pasa sobre Baleares una [[vaguada-y-dorsal|vaguada]] en altura que ayuda a que el aire suba y forme chubascos. El modelo da hasta 25 mm entre las 00 y las 12 UTC de hoy en algún punto del extremo nordeste, y entre 8 y 15 mm en 12 horas el viernes ([mira aquí](#ver:41.0,3.0,5,msl+precip+wind10,12)).\n\n**El frío nocturno.** Con cielos despejados y poco viento, el suelo pierde calor por la noche. Mañana a medianoche la temperatura más baja de la región será de unos −12 °C, seguramente en zonas altas del Pirineo. A mediodía, en cambio, el litoral sur y mediterráneo rondará los 18–19 °C.\n\n**El sábado cambia la [[masas-de-aire|masa de aire]].** La temperatura media a 850 hPa sube de unos 3 °C hoy a 7 °C el sábado, porque entra aire atlántico más suave por el oeste. Con él llegan los frentes de la borrasca de Irlanda: el sábado entre las 00 y las 12 UTC podrían caer hasta 20 mm en 12 horas, y unos 12 mm la noche del sábado al domingo. Lo más probable es que llueva en Galicia y el Cantábrico. El viento será más flojo: no pasará de unos 30 km/h el domingo.",
+ "francia": "En Francia coinciden los tres protagonistas, cada uno por un lado del país.\n\n**Sureste: Córcega y el mistral.** La borrasca de Génova pasa hoy por Córcega. Es la zona con más lluvia, hasta unos 25 mm en 12 horas esta mañana, y con algo de inestabilidad. La misma pareja de anticiclón y borrasca que da tramontana en Cataluña empuja el mistral valle del Ródano abajo, con viento de hasta 55 km/h a mediodía.\n\n**Noreste: llega el frío del bloqueo.** Mañana pasa sobre Alemania la bolsa de aire frío en altura. Por eso la temperatura a 850 hPa baja a unos −8 °C en el este de Francia el viernes. En las cumbres de los Alpes el modelo marca −20 °C la noche del viernes al sábado.\n\n**Oeste: el sábado, aire más templado y lluvia.** La temperatura media a 850 hPa pasa de 1 °C a casi 6 °C, y los frentes atlánticos entran por la costa oeste. El sábado entre las 00 y las 12 UTC podrían caer hasta 21 mm en 12 horas, y unos 16 mm la noche siguiente. Lo más probable es que llueva en Bretaña y la fachada atlántica ([mira aquí](#ver:47.0,-1.0,5,msl+precip,60)).\n\n**París y alrededores.** La [[presion-atmosferica|presión]] sube de 1013 a 1026 hPa: París queda bajo el anticiclón, con aire seco y en calma. Hoy, unos 4–6 °C a medianoche y 4–5 °C a mediodía. El viernes, helada débil a medianoche (de −2,5 a −1 °C) y 2,5–4 °C a mediodía. El sábado, de −2 a 1 °C a medianoche y 3–4,5 °C a mediodía. El domingo a medianoche, 1–4 °C. Prácticamente no lloverá: como mucho 0,2 mm. El viento será flojo, por debajo de 15 km/h. Con calma, frío y altas presiones pueden aparecer [[niebla|nieblas]] o cielos grises bajo una [[inversion-termica|inversión térmica]].",
+ "leccion": {
+  "concepto": "viento-y-presion",
+  "texto": "Hoy es un buen día para aprender a deducir el viento a partir de las isobaras.\n\n1. Abre el mapa de presión de mañana a medianoche ([mira aquí](#ver:57.0,-12.0,4,msl+wind10,24)). Busca la borrasca de unos 950 hPa al suroeste de Islandia.\n2. Cuenta cuántas isobaras (van cada 4 hPa) hay entre su centro y Escocia. Están muy juntas: la presión cambia mucho en poca distancia.\n3. Ahora baja hasta París. Allí apenas cruza alguna isobara y la presión casi no cambia de un sitio a otro.\n4. Mira las flechas del viento. Junto a Islandia son largas y numerosas. Sobre París casi no se ven: el modelo da menos de 15 km/h.\n5. Fíjate en el sentido del giro. Alrededor de la borrasca, el viento gira al revés que las agujas del reloj. Alrededor del anticiclón de Escandinavia, en el mismo sentido que ellas.\n\nConclusión: cuanto más juntas están las isobaras, más fuerte sopla el [[viento-y-presion|viento]], y este corre casi paralelo a ellas."
+ },
+ "conceptos": [
+  "borrasca",
+  "corriente-en-chorro",
+  "carta-de-analisis",
+  "frentes",
+  "anticiclon",
+  "bloqueo",
+  "geopotencial-500",
+  "inestabilidad-y-cape",
+  "dana",
+  "vientos-regionales",
+  "vaguada-y-dorsal",
+  "masas-de-aire",
+  "presion-atmosferica",
+  "niebla",
+  "inversion-termica",
+  "viento-y-presion"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "Mañana a medianoche, ¿dónde soplará más el viento en superficie?",
+   "opciones": [
+    "Sobre París",
+    "Alrededor de la borrasca al suroeste de Islandia",
+    "En el centro del anticiclón de Escandinavia",
+    "Sobre el centro de la Península"
+   ],
+   "correcta": 1,
+   "explicacion": "Junto a la borrasca de unos 950 hPa las isobaras están muy apretadas, y eso significa viento fuerte. En París y en el centro de los anticiclones están muy separadas ([mira aquí](#ver:57.0,-12.0,4,msl+wind10,24)). Lo explica la ficha [[viento-y-presion|por qué sopla el viento]]."
+  },
+  {
+   "pregunta": "¿Por qué en París casi no lloverá estos días y las noches serán frías?",
+   "opciones": [
+    "Porque la borrasca de Génova le manda aire del norte",
+    "Porque el chorro pasa justo encima y arrastra las nubes",
+    "Porque queda bajo altas presiones, con aire que desciende y apenas viento",
+    "Porque los frentes atlánticos se paran en Bretaña por el relieve"
+   ],
+   "correcta": 2,
+   "explicacion": "La presión en París sube de 1013 a 1026 hPa. En un [[anticiclon|anticiclón]] el aire baja y despeja el cielo, y sin viento el suelo se enfría mucho por la noche ([mira aquí](#ver:48.8,2.3,5,msl,48))."
+  },
+  {
+   "pregunta": "¿Qué pasará con la temperatura a 850 hPa en la Península el sábado, y por qué?",
+   "opciones": [
+    "Subirá, porque entra aire atlántico más suave por el oeste",
+    "Bajará, porque llega el frío del anticiclón de Escandinavia",
+    "Subirá, porque la DANA de Sicilia trae aire cálido",
+    "No cambiará, porque la Península sigue bajo el mismo anticiclón"
+   ],
+   "correcta": 0,
+   "explicacion": "La media a 850 hPa pasa de unos 3 °C hoy a 7 °C el sábado, porque con la borrasca de Irlanda entra por el oeste una [[masas-de-aire|masa de aire]] atlántica más templada ([mira aquí](#ver:42.0,-6.0,4,t850+msl,60))."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 97,
+  "turns": 7,
+  "reference_cost_usd": 0.497124,
+  "generated": "2026-11-26T09:00",
+  "dwd_valid": "2026-11-26T06:00"
+ }
+}

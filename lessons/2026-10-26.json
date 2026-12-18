@@ -1,0 +1,71 @@
+{
+ "titular": "Una borrasca se ahonda junto a Islandia y a la Península solo le llega su cola fría",
+ "entradilla": "Una borrasca atlántica se ahonda muy deprisa camino de Islandia empujada por un chorro potente. A la península ibérica solo le llega el final de su frente frío: algo de lluvia en el noroeste, un ligero descenso de las temperaturas y, después, otra vez altas presiones.",
+ "europa": "Esta madrugada el protagonista está en el Atlántico. Al oeste de Irlanda hay una [[borrasca|borrasca]] de 977 hPa con su sistema de [[frentes|frentes]]. En la [[carta-de-analisis|carta de análisis]] del servicio alemán aparece como una **T** de 980 hPa. De ella sale un frente cálido que baja hacia el Cantábrico y un frente frío larguísimo que se arrastra hacia el oeste por el océano. En el [[satelite|satélite]] tiene la forma típica de una gran coma blanca: [mira aquí](#ver:52.0,-20.0,4,sat,0).\n\n¿Qué la mueve? Encima corre la [[corriente-en-chorro|corriente en chorro]], con un núcleo de unos 308 km/h al norte de Irlanda. Durante el día la borrasca sube hacia el norte y se ahonda muchísimo. Mañana a las 00 UTC estará al sur de Islandia con 954 hPa: unos 23 hPa menos en 24 horas, casi una [[ciclogenesis-explosiva|ciclogénesis explosiva]]. El [[geopotencial-500|mapa de 500 hPa]] explica por qué. Al oeste de Irlanda se forma una [[vaguada-y-dorsal|vaguada]] profunda, con un núcleo frío de 507 dam, que «tira» del aire hacia arriba bajo la borrasca: [fíjate en el mapa de altura](#ver:52.0,-12.0,4,z500+jet250,24). Esta noche las isobaras se aprietan mucho alrededor de ella y en Escocia caen hasta 38 mm en 12 horas.\n\nMás al sur manda el [[anticiclon|anticiclón]]: hoy hay un núcleo de 1025 hPa sobre Castilla y León y otro de 1026 hPa sobre Marruecos. Cuando los frentes llegan a esa zona de aire que desciende, se deshilachan.\n\nPasado mañana la vaguada ya ha pasado y la borrasca se va hacia el mar de Noruega. Detrás de ella crecen las altas presiones: el miércoles hay casi 1028 hPa al oeste del golfo de Vizcaya y el jueves un anticiclón de 1030 hPa cerca de Alemania. Mientras tanto, en mitad del Atlántico nace otra borrasca. El jueves tendrá 964 hPa, con un frente frío largo hacia el suroeste, pero el anticiclón la mantiene lejos: [mira aquí](#ver:47.0,-18.0,4,msl+precip,72).\n\nEn el otro extremo, sobre Grecia y el Egeo se cierra una bolsa de aire frío en altura, parecida a una [[dana|DANA]]. Allí sí habrá lluvias fuertes: hasta 66 mm en 12 horas al sureste del Egeo el miércoles y 71 mm sobre Grecia el jueves.\n\nOjo: lo del jueves es una previsión a 72 horas y todavía puede cambiar.",
+ "foco": "**Hoy, lunes**, la Península sigue bajo el [[anticiclon|anticiclón]]. Habrá cielos bastante despejados y casi nada de lluvia: como mucho 2 mm en 12 horas, en algún punto del noroeste. La amplitud térmica es grande. A las 00 UTC la mínima de la región era de 2,7 °C, y a mediodía se pueden alcanzar 27,5 °C en las zonas más cálidas. La explicación: el aire es seco y las noches despejadas dejan escapar el calor. Aun así, a 850 hPa la [[masas-de-aire|masa de aire]] es templada, con unos 14 °C de media.\n\n**Mañana, martes**, llega el frente frío de la [[borrasca|borrasca]] atlántica, aunque llega débil porque ella se aleja hacia Islandia. Entre las 00 y las 12 UTC el modelo da hasta 13,5 mm en 12 horas, el máximo de estos días. Lo más probable es que caiga en el noroeste: [mira aquí](#ver:42.5,-6.0,5,msl+precip,36). Detrás del frente entra aire más fresco. A 850 hPa, la temperatura más baja de la región pasa de unos 9 °C a poco más de 1 °C, y la media baja de 14,6 °C a unos 11,5 °C el miércoles: [compara los colores](#ver:41.0,-3.0,5,t850,48). El viento será moderado, con máximos de unos 50 km/h.\n\n**Pasado mañana, miércoles**, aire más frío en altura y un mar todavía templado. Esa combinación sube la [[inestabilidad-y-cape|energía para tormentas]] hasta unos 1000 J/kg. Con lluvias de unos 8 mm en 12 horas, puede haber chubascos dispersos y quizá alguna [[tormentas|tormenta]] aislada. Busca dónde en el [mapa de CAPE](#ver:40.0,-1.0,5,cape,48).\n\n**El jueves** vuelven a dominar las altas presiones. La noche será fría en el interior, con mínimas cercanas a 1 °C en algún punto. Es un detalle a tres días que todavía puede cambiar.",
+ "leccion": {
+  "concepto": "viento-y-presion",
+  "texto": "Hoy vamos a comprobar que el viento depende de lo **juntas** que estén las isobaras, no del valor de la presión.\n\n1. Abre el mapa de presión de mañana a las 00 UTC con las flechas de viento: [mira aquí](#ver:52.0,-10.0,4,msl+wind10,24). Busca la borrasca de 954 hPa al sur de Islandia.\n2. Recorre el camino entre su centro e Irlanda. Las isobaras van de 4 en 4 hPa y casi se tocan: la presión cambia mucho en poca distancia.\n3. Baja ahora a la Península. Allí las isobaras están muy separadas, entre unos 1012 y 1022 hPa en toda la región.\n4. Fíjate en las flechas. Junto a la borrasca son largas y giran en sentido contrario a las agujas del reloj, casi paralelas a las isobaras. Sobre la Península son cortas.\n5. Conclusión: a más isobaras por cada 100 km, más fuerza empuja el aire y más fuerte sopla el viento. Por eso hay temporal en Irlanda y Escocia mientras en la Península sopla poco."
+ },
+ "conceptos": [
+  "borrasca",
+  "frentes",
+  "carta-de-analisis",
+  "satelite",
+  "corriente-en-chorro",
+  "ciclogenesis-explosiva",
+  "geopotencial-500",
+  "vaguada-y-dorsal",
+  "anticiclon",
+  "dana",
+  "masas-de-aire",
+  "inestabilidad-y-cape",
+  "tormentas",
+  "viento-y-presion"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "Mañana a las 00 UTC, ¿dónde soplará con más fuerza el viento en superficie?",
+   "opciones": [
+    "Sobre la meseta castellana",
+    "Entre Irlanda, Escocia y el sur de Islandia",
+    "Sobre Baleares",
+    "Sobre Marruecos"
+   ],
+   "correcta": 1,
+   "explicacion": "Alrededor de la borrasca de 954 hPa las isobaras están muy apretadas, y cuanto más juntas están, más fuerte es el viento ([[viento-y-presion|por qué sopla el viento]]). [Mira aquí](#ver:55.0,-12.0,4,msl+wind10,24)."
+  },
+  {
+   "pregunta": "¿Por qué el frente que llega mañana deja poca lluvia en la mayor parte de la Península?",
+   "opciones": [
+    "Porque es un frente cálido y los cálidos nunca dan lluvia",
+    "Porque la corriente en chorro pasa justo encima de Andalucía",
+    "Porque su borrasca se aleja hacia Islandia y el frente entra debilitado en una zona de altas presiones",
+    "Porque el mar está demasiado frío para dar humedad"
+   ],
+   "correcta": 2,
+   "explicacion": "La borrasca sube hacia el norte, lejos de nosotros, y el frente se deshilacha al llegar al aire que desciende del [[anticiclon|anticiclón]]. Por eso la lluvia se queda sobre todo en el noroeste. [Mira aquí](#ver:44.0,-8.0,5,msl+precip,36)."
+  },
+  {
+   "pregunta": "Entre mañana y pasado mañana, ¿qué le pasa al aire a unos 1500 m de altura (850 hPa) sobre la Península?",
+   "opciones": [
+    "Se enfría, sobre todo en el norte, al entrar aire detrás del frente frío",
+    "Se calienta por el viento del sur",
+    "Apenas cambia",
+    "Se enfría solo en Canarias"
+   ],
+   "correcta": 0,
+   "explicacion": "Detrás del frente frío entra una [[masas-de-aire|masa de aire]] más fresca: la media a 850 hPa baja de unos 14,6 °C a unos 11,5 °C y en el norte llega a rozar 1 °C. [Mira aquí](#ver:41.0,-3.0,5,t850,48)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 84,
+  "turns": 7,
+  "reference_cost_usd": 0.4160463999999999,
+  "generated": "2026-10-26T09:00",
+  "dwd_valid": "2026-10-26T00:00"
+ }
+}

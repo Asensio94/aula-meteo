@@ -1,0 +1,65 @@
+{
+ "titular": "El chorro lanza borrascas al norte; la península, protegida por el anticiclón",
+ "entradilla": "Una corriente en chorro muy rápida empuja una borrasca hacia Bretaña y prepara otra muy profunda junto a Escocia. La península queda en el borde sur: el anticiclón domina y solo el norte nota el paso de un frente.",
+ "europa": "La pieza clave de hoy está en medio del Atlántico. A las 00 UTC hay una [[borrasca|borrasca]] modesta, de unos 1000 hPa, a unos 870 km al oeste de Irlanda. No parece gran cosa, pero está justo debajo de la [[corriente-en-chorro|corriente en chorro]], que allí sopla a unos 286 km/h. En el satélite de esta mañana ya se ve su nube en forma de coma, y la [[carta-de-analisis|carta del DWD]] de las 06 UTC la dibuja como una «T» con sus [[frentes|frentes]] frío y cálido. [Mira aquí](#ver:48.0,-22.0,4,msl+jet250,0).\n\nEl chorro la arrastra deprisa hacia el este y, por el camino, la borrasca se hace más profunda. Mañana a las 00 UTC estará a unos 280 km al noroeste de Bretaña, con unos 975 hPa: casi 25 hPa menos en un día. Por encima, en el [[geopotencial-500|mapa de 500 hPa]], se forma un remolino cerrado de aire frío. Las isobaras se juntan mucho a su alrededor y el modelo le pone lluvia fuerte al suroeste de Irlanda, de hasta 43 mm en 12 horas. [Mira aquí](#ver:49.5,-6.0,5,msl+precip,24).\n\nPasado mañana la borrasca se debilita mientras cruza hacia los Países Bajos (unos 988 hPa), pero ya viene otra detrás. El chorro se acelera hasta unos 355 km/h al sur de Groenlandia y alimenta una nueva borrasca. En la madrugada del domingo 25 estaría al norte de Escocia con unos 948 hPa, una presión muy baja. Eso supone un temporal de viento para las islas Británicas y el mar del Norte. [Mira aquí](#ver:57.0,-5.0,4,msl+wind10,72).\n\nMientras tanto, el sur del continente queda en el lado tranquilo:\n\n- Un [[anticiclon|anticiclón]] cubre hoy la península (1028 hPa sobre Galicia) y el sábado se refuerza, con unos 1033 hPa en el Atlántico, frente a la costa portuguesa.\n- Más al este, una [[vaguada-y-dorsal|vaguada]] baja hacia el sur de Italia al final del periodo. Junto al Adriático forma una pequeña borrasca, con lluvia abundante en los Balcanes.\n\nUna advertencia: a +72 h la posición exacta de la borrasca escocesa y su profundidad todavía pueden cambiar bastante. Lo que sí es sólido es el dibujo general: chorro fuerte y borrascas al norte, altas presiones al sur.",
+ "foco": "**Hoy jueves** manda el [[anticiclon|anticiclón]]. Al estar centrado sobre Galicia y Aragón, el aire baja despacio, el cielo se despeja y por la noche el suelo pierde mucho calor. A las 00 UTC el modelo marcaba mínimas de hasta −3,7 °C en las zonas más frías del interior. A mediodía, en cambio, se llega a unos 25 °C en las zonas más cálidas.\n\n**Esta noche y mañana viernes** pasa por el norte la cola de la [[borrasca|borrasca]] de Bretaña. Su [[frentes|frente frío]] roza la mitad norte. Entre las 12 UTC de hoy y las 00 UTC de mañana el modelo deja hasta unos 15 mm en 12 horas. Lo más probable es que caigan en Galicia y el Cantábrico, los primeros en recibir el frente. Las isobaras se aprietan y el viento puede dar rachas de hasta unos 77 km/h, sobre todo en el litoral norte. [Mira aquí](#ver:43.0,-5.0,5,msl+precip+wind10,24).\n\n**Del viernes al sábado** vuelven a subir las presiones, pero entre el anticiclón del Atlántico y la borrasca de los Países Bajos se forma una corriente del norte y del noroeste. Al chocar con la cordillera Cantábrica ese aire se ve obligado a subir y deja chubascos: es [[precipitacion|lluvia orográfica]], de hasta unos 10 mm en 12 horas. El aire es algo más fresco y el sábado al amanecer vuelve la helada en el interior (mínimas de hasta −1,3 °C).\n\n**El domingo** la lluvia casi desaparece (2 mm como mucho) y en altura entra aire algo más templado. Baleares y el Mediterráneo se quedan al margen durante todo el episodio. Tormentas, ninguna destacable: la energía disponible (CAPE) es muy baja.",
+ "leccion": {
+  "concepto": "corriente-en-chorro",
+  "texto": "Hoy vamos a comprobar que la [[corriente-en-chorro|corriente en chorro]] es el «carril» por el que viajan las borrascas.\n\n1. Abre la capa del chorro con las isobaras en +0 h: [mira aquí](#ver:48.0,-25.0,4,jet250+msl,0). Busca la franja de viento más intenso. Va desde Terranova hacia Irlanda, a unos 286 km/h.\n2. Localiza la borrasca de unos 1000 hPa al oeste de Irlanda. Fíjate en que está justo bajo ese río de viento.\n3. Avanza a +24 h. La borrasca se ha desplazado hacia el este, siguiendo al chorro, y ha bajado a unos 975 hPa cerca de Bretaña. Un chorro tan fuerte no solo la empuja: también la ayuda a hacerse más profunda.\n4. Ahora mira la península en los mismos mapas. El chorro pasa al norte, y por eso aquí dominan las altas presiones y el tiempo seco.\n5. Para terminar, salta a +72 h: [mira aquí](#ver:55.0,-10.0,4,jet250+msl,72). El chorro cruza Irlanda y, a su lado, hay una borrasca de unos 948 hPa al norte de Escocia. Ya sabes dónde buscar las borrascas: en el carril del chorro."
+ },
+ "conceptos": [
+  "borrasca",
+  "corriente-en-chorro",
+  "carta-de-analisis",
+  "frentes",
+  "geopotencial-500",
+  "anticiclon",
+  "vaguada-y-dorsal",
+  "precipitacion"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué la mayor parte de la península apenas recibirá lluvia en estos tres días?",
+   "opciones": [
+    "Porque el CAPE es muy alto y el aire no puede subir",
+    "Porque el chorro y las borrascas pasan al norte y aquí manda un anticiclón",
+    "Porque una baja térmica seca el aire",
+    "Porque una DANA bloquea el paso de los frentes"
+   ],
+   "correcta": 1,
+   "explicacion": "El chorro se mantiene sobre las islas Británicas y la península queda bajo altas presiones, de entre 1028 y 1032 hPa. En un [[anticiclon|anticiclón]] el aire baja y no forma nubes de lluvia. [Mira aquí](#ver:45.0,-5.0,4,jet250+msl,48)."
+  },
+  {
+   "pregunta": "¿Hacia dónde se desplaza en las próximas 24 horas la borrasca que hoy está al oeste de Irlanda?",
+   "opciones": [
+    "Hacia el suroeste, hacia las Azores",
+    "Se queda quieta en el mismo sitio",
+    "Hacia el este, hasta cerca de Bretaña",
+    "Hacia el norte, hacia Groenlandia"
+   ],
+   "correcta": 2,
+   "explicacion": "La empuja la [[corriente-en-chorro|corriente en chorro]], que sopla del oeste, y mañana a las 00 UTC está al noroeste de Bretaña con unos 975 hPa. [Mira aquí](#ver:49.0,-12.0,4,msl+jet250,24)."
+  },
+  {
+   "pregunta": "En la madrugada del domingo 25, ¿dónde se espera el viento más fuerte?",
+   "opciones": [
+    "En las islas Británicas y el mar del Norte",
+    "En Baleares",
+    "En el centro de la península",
+    "En los Alpes"
+   ],
+   "correcta": 0,
+   "explicacion": "Allí está la borrasca de unos 948 hPa, junto al chorro, con las isobaras muy apretadas a su alrededor. Cuanto más juntas están las isobaras, más fuerte sopla el viento. [Mira aquí](#ver:57.0,-4.0,4,msl+wind10,72)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 69,
+  "turns": 7,
+  "reference_cost_usd": 0.39251839999999993,
+  "generated": "2026-10-22T09:00",
+  "dwd_valid": "2026-10-22T06:00"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "titular": "Un frente atlántico muy húmedo cruza la Península y Francia el fin de semana",
+ "entradilla": "Una vaguada en altura hace crecer una borrasca al oeste de Irlanda. Su frente frío trae el sábado aire templado y mucha lluvia al oeste peninsular, y el domingo a Francia. Detrás, el lunes, sube la presión y llega el aire frío.",
+ "europa": "Esta madrugada el mapa de Europa está partido en dos. Al norte, un gran remolino de aire frío gira sobre Escandinavia y el Báltico. En el [[geopotencial-500|mapa de 500 hPa]] es un pozo de unos 512 decámetros. Al sur, el [[anticiclon|anticiclón]] subtropical, con 1025 hPa al sur del mar de Alborán, mantiene el aire templado sobre el norte de África. Entre los dos corre una [[corriente-en-chorro|corriente en chorro]] muy potente: casi 270 km/h al noreste de Azores, apuntando a la Península y a Francia.\n\nLas [[borrasca|borrascas]] viajan pegadas a ese chorro. Hoy hay una de 991 hPa al sureste de Irlanda y otra más pequeña, de 994 hPa, cerca del canal de la Mancha. La carta del DWD de las 06 UTC le dibuja un [[frentes|frente]] que cruza el norte de Francia y Alemania. En el [[satelite|satélite]] se ve además una larga banda de nubes blancas que va del Atlántico al golfo de Vizcaya: es la humedad que arrastra el chorro.\n\nLa protagonista llega mañana. Una [[vaguada-y-dorsal|vaguada]], que es un valle de aire frío en altura, se hunde al oeste de Irlanda. Delante de ella el aire sube y se forma una nueva borrasca, con 987 hPa mañana a las 00 UTC. Su viento del suroeste empuja aire templado y muy húmedo hacia la Península. [Mira aquí la borrasca y su cola de lluvia](#ver:47.0,-15.0,4,msl+precip,24).\n\n- **Domingo 22, 00 UTC:** la borrasca está al suroeste de Irlanda (990 hPa) y su frente frío forma una cinta de lluvia de miles de kilómetros, desde el sur de Islandia hasta Portugal. La vaguada en altura ya está sobre Galicia. [Fíjate en el mapa de altura](#ver:46.0,-10.0,4,z500+t850,48).\n- **Lunes 23:** el panorama cambia. Detrás del frente sube la presión y un anticiclón de 1029 hPa se instala sobre Castilla y León. La energía se va al Mediterráneo central: se forma una borrasca de 997 hPa sobre los Balcanes, con lluvias fuertes (hasta 77 mm en 12 horas al este del Adriático) y aire inestable en el sur de los Balcanes.\n\nA +72 h los detalles pueden cambiar en las próximas pasadas. Pero el patrón general es claro: un frente atlántico el fin de semana y, después, aire más frío y seco.",
+ "foco": "**Hoy, viernes**, el chorro pasa casi por encima del norte peninsular y ya deja lluvia en el noroeste: hasta 17,6 mm en las primeras 12 horas y hasta 31 mm entre las 12 y las 00 UTC. En el resto manda el anticiclón del sur. Hay ambiente suave, con zonas que pasan de 23 °C a mediodía, aunque a medianoche algún punto de montaña estaba a −2,4 °C.\n\n**El sábado** es el día fuerte. El viento del suroeste trae por delante del frente una [[masas-de-aire|masa de aire]] muy templada: a 850 hPa, unos 1500 m de altura, se llega a 19,7 °C, un valor altísimo para finales de noviembre. A mediodía algún punto alcanza 26,4 °C, seguramente en zonas resguardadas del este o del sur. Ese aire húmedo choca con las sierras del oeste y se ve obligado a subir. Así se suma la lluvia orográfica a la frontal ([[precipitacion|de dónde sale la lluvia]]). Entre las 00 y las 12 UTC del sábado el modelo da hasta 72 mm en 12 horas, con viento de hasta 76 km/h. [Mira aquí dónde se concentra](#ver:41.5,-7.5,5,precip+wind10,36).\n\n**El domingo** el frente cruza la Península de oeste a este. Por la noche descarga con fuerza sobre Portugal, con hasta 41 mm, y durante el día deja aún hasta 18,8 mm, con viento de hasta 69 km/h. El aire es algo inestable (CAPE de hasta 560 J/kg), así que puede caer algún chubasco más intenso, pero nada excepcional.\n\n**El lunes** se instala el anticiclón sobre Castilla y León. El cielo despeja y entra aire más frío, con 850 hPa cerca de 0 °C en el norte y −2,2 °C a medianoche en algún punto del interior. Los restos del frente aún dejan hasta 16,6 mm en algún lugar, probablemente en el este, por donde se retira.",
+ "francia": "**Hoy** la pequeña borrasca del canal de la Mancha y su frente cruzan el norte del país, con hasta 29,9 mm en las primeras 12 horas y viento de hasta 61 km/h. Francia vive grandes contrastes: a medianoche algún punto de los Alpes estaba a −11,4 °C mientras el sur rondaba los 17 °C.\n\n**El sábado** el chorro pasa justo encima de Provenza, a unos 280 km/h. En el noreste el aire está frío (hasta −4,5 °C a 850 hPa) y aún cae algo de lluvia: hasta 28,6 mm en la noche del viernes y hasta 12,6 mm el sábado de día.\n\n**El domingo** llega desde el oeste el frente que el sábado empapa la Península. Es el día más lluvioso: hasta 24,7 mm en la noche del sábado y hasta 42,2 mm durante el domingo, con viento de hasta 69 km/h.\n\n**El lunes** se juntan un anticiclón sobre España y una borrasca sobre los Balcanes. Entre ambos se aprietan las isobaras y el aire baja del norte por el valle del Ródano y el Languedoc. Es la configuración típica del mistral y la tramontana ([[vientos-regionales|vientos regionales]]). El modelo da hasta 74 km/h. [Mira aquí las flechas de viento](#ver:44.0,4.0,5,msl+wind10,72).\n\n**París y alrededores.** *Viernes 20:* 9 °C a medianoche y unos 12 °C a mediodía. Cae lluvia débil (2,2 mm por la mañana y 1,2 mm por la tarde-noche) y el viento llega a 36 km/h a mediodía al pasar la borrasca cerca. *Sábado 21:* entre 6 y 7,5 °C a medianoche y unos 10 °C a mediodía. Será un día seco y con viento flojo (8–10 km/h). *Domingo 22:* día gris y fresco, con unos 6–7 °C tanto a medianoche como a mediodía. Llueve todo el día: 6,8 mm por la mañana y 12,5 mm entre las 12 y las 24 UTC, con viento flojo (12–15 km/h). *Lunes 23:* a medianoche entre 4,5 y 5,5 °C, con una pequeña borrasca encima.",
+ "leccion": {
+  "concepto": "vaguada-y-dorsal",
+  "texto": "Hoy aprenderás a usar una **vaguada** para saber dónde lloverá.\n\n1. Abre el mapa de 500 hPa de mañana a las 00 UTC: [mira aquí](#ver:50.0,-18.0,4,z500,24). Busca al oeste de Irlanda las líneas que se doblan hacia el sur en forma de U. Eso es una [[vaguada-y-dorsal|vaguada]]: un valle de aire frío en altura.\n2. Añade la lluvia en ese mismo paso. Verás que la banda de lluvia queda **delante** de la vaguada, en su lado este. Ahí el aire asciende, se enfría y forma nubes.\n3. Avanza al domingo 22 a las 00 UTC: [mira aquí](#ver:45.0,-9.0,4,z500+precip,48). El fondo de la U ya está sobre Galicia y la lluvia fuerte cae justo delante, sobre Portugal.\n4. Pasa al lunes 23 (+72 h) con la capa de presión. Detrás de la vaguada el aire desciende, la presión sube y aparece el anticiclón sobre Castilla.\n\nRegla práctica: delante de la vaguada, nubes y lluvia; detrás, cielo despejado y aire más frío."
+ },
+ "conceptos": [
+  "geopotencial-500",
+  "anticiclon",
+  "corriente-en-chorro",
+  "borrasca",
+  "frentes",
+  "satelite",
+  "vaguada-y-dorsal",
+  "masas-de-aire",
+  "precipitacion",
+  "vientos-regionales"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué el sábado llueve tanto en el oeste de la Península?",
+   "opciones": [
+    "Porque el anticiclón del sur empuja nubes hacia el norte",
+    "Porque el viento del suroeste trae aire templado y húmedo que choca con las sierras y sube",
+    "Porque una DANA se queda girando sobre Portugal",
+    "Porque el calor del suelo dispara tormentas de tarde"
+   ],
+   "correcta": 1,
+   "explicacion": "Delante del frente, el viento del suroeste lleva aire muy húmedo contra el relieve. Al subir se enfría y descarga ([[precipitacion|lluvia orográfica y frontal]]). [Mira aquí](#ver:41.5,-7.5,5,precip+wind10,36)."
+  },
+  {
+   "pregunta": "¿Qué tiempo cabe esperar en el interior peninsular el lunes 23, cuando la vaguada ya ha pasado?",
+   "opciones": [
+    "Más lluvia, porque la borrasca se queda encima",
+    "Calor de 26 °C con viento del sur",
+    "Presión alta, cielos más despejados y aire más frío",
+    "Tormentas fuertes por la tarde"
+   ],
+   "correcta": 2,
+   "explicacion": "Detrás de la vaguada el aire desciende y se forma un [[anticiclon|anticiclón]] de 1029 hPa sobre Castilla y León. [Mira aquí](#ver:41.0,-4.0,5,msl+t850,72)."
+  },
+  {
+   "pregunta": "Si en el mapa de 500 hPa del domingo 22 a las 00 UTC la vaguada tiene su fondo sobre Galicia, ¿dónde esperarías la lluvia más fuerte?",
+   "opciones": [
+    "Justo detrás, sobre el Atlántico al oeste de la vaguada",
+    "En el norte de África, bajo el anticiclón",
+    "Sobre Escandinavia, junto al aire frío",
+    "Delante de ella, en su lado este, sobre Portugal"
+   ],
+   "correcta": 3,
+   "explicacion": "Por delante de una [[vaguada-y-dorsal|vaguada]] el aire asciende, y ahí se forman las nubes y la lluvia. Por eso el modelo pone hasta 41 mm sobre Portugal. [Mira aquí](#ver:45.0,-9.0,4,z500+precip,48)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 102,
+  "turns": 7,
+  "reference_cost_usd": 0.47442000000000006,
+  "generated": "2026-11-20T09:00",
+  "dwd_valid": "2026-11-20T06:00"
+ }
+}

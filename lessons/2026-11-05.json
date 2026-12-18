@@ -1,0 +1,66 @@
+{
+ "titular": "Un anticiclón atasca Europa y una DANA gira atrapada sobre Vizcaya",
+ "entradilla": "Un gran anticiclón sobre el mar del Norte frena la circulación del oeste. Al sur, una bolsa de aire frío en altura queda girando sobre Vizcaya, el Mediterráneo occidental se moja y en el Atlántico se prepara una borrasca que el sábado ya estará cerca de la Península.",
+ "europa": "Hoy, jueves, el protagonista es un [[anticiclon|anticiclón]] enorme, de unos 1038 hPa, entre Escocia y el sur de Noruega. En altura lo acompaña una [[vaguada-y-dorsal|dorsal]] muy alta sobre el mar del Norte. Justo debajo, sobre el golfo de Vizcaya, hay una [[dana|DANA]]: una bolsa de aire frío en altura que se ha separado de la corriente general y gira por su cuenta. Un anticiclón al norte y una baja cerrada al sur forman la figura típica de un [[bloqueo|bloqueo]]: el aire del oeste no puede pasar y se desvía. [Fíjate en el mapa de altura](#ver:50.0,-2.0,4,msl+z500,0) y verás el círculo cerrado sobre Vizcaya, con la cuña de alta presión encima.\n\nLa carta del servicio alemán de las 06 UTC lo confirma en superficie: una **H** grande sobre el mar del Norte, otra pequeña sobre el centro de la Península y una **T** en el Mediterráneo occidental, bajo la masa nubosa que muestra el satélite entre Baleares y Cerdeña.\n\n¿Qué pasa en los próximos días?\n\n- **La DANA no avanza hacia el este, como sería lo normal.** El bloqueo la empuja hacia el norte: mañana estará sobre Bretaña, el sábado al sureste de Irlanda y el domingo cerca de Londres.\n- **El Mediterráneo occidental recoge la lluvia.** Por el lado este de la DANA sube aire húmedo del sur. En el golfo de León y al norte de Cerdeña el modelo da entre 87 y 98 mm en 12 horas esta tarde y esta noche.\n- **El Atlántico se activa.** Al oeste de Azores se forma otra baja fría en altura. Bajo ella, una [[borrasca|borrasca]] se ahonda hasta unos 993 hPa mañana. [Mira cómo se cierra en altura el sábado](#ver:42.0,-30.0,4,z500+jet250,48). La [[corriente-en-chorro|corriente en chorro]] pasa por su flanco sur con vientos de unos 224 km/h.\n- **El sábado de madrugada,** esa borrasca baja a unos 979 hPa, a unos 500 km al oeste de la Península. Por delante lleva una banda de lluvia ancha, de hasta 83 mm en 12 horas sobre el océano. [Mírala aquí](#ver:41.0,-20.0,4,msl+precip,72).\n\nMientras tanto, el anticiclón se desplaza despacio hacia Polonia y Rumanía. Ojo: a +72 h la posición exacta de la borrasca atlántica todavía puede cambiar unos cientos de kilómetros.",
+ "foco": "En la Península el tiempo de hoy depende de dónde estés. En el interior manda la pequeña alta que dibuja la carta alemana. Con cielos despejados y poco viento, el suelo se enfría mucho de noche, y esta madrugada ha habido mínimas de hasta −4 °C en zonas altas. A mediodía, en el sur, se alcanzan unos 23 °C.\n\nLa lluvia se concentra en el **nordeste y el Mediterráneo**. Esta tarde y esta noche, el aire húmedo que sube por delante de la DANA choca con la costa y el relieve. El modelo da hasta 86 mm en 12 horas en el extremo nordeste de la región, junto al golfo de León. [Mira aquí la mancha de lluvia](#ver:41.5,3.0,5,msl+precip,24). Mañana, viernes, sigue lloviendo, aunque menos: hasta unos 60 mm por la mañana y unos 33 mm por la tarde. El sábado ya solo quedan restos. El viento es moderado, con rachas de hasta 57 km/h hoy en zonas expuestas. Hay algo de [[inestabilidad-y-cape|inestabilidad]] (CAPE de hasta 1150 J/kg), así que alguna tormenta en el mar o cerca de Baleares no se puede descartar.\n\nLa otra novedad es el **calentamiento**. A medida que la borrasca atlántica se acerca, empuja aire del sur hacia la Península. La temperatura media a 850 hPa sube de unos 6 °C hoy a casi 10 °C el domingo de madrugada. [Compara las [[masas-de-aire|masas de aire]] del sábado](#ver:40.0,-4.0,5,t850+msl,72). Las heladas, por tanto, irán a menos. El sábado por la noche el chorro pasa cerca de Murcia y el viento aumenta en el oeste, con rachas de hasta 47 km/h. Si la banda de lluvia atlántica llega a Galicia y Portugal después del sábado, lo dirán las próximas pasadas del modelo.",
+ "leccion": {
+  "concepto": "geopotencial-500",
+  "texto": "Hoy vamos a aprender a encontrar una baja cerrada en el [[geopotencial-500|mapa de 500 hPa]]. Cada línea negra une puntos donde la superficie de 500 hPa está a la misma altura, en decámetros (dam). Las líneas con valores bajos indican aire frío en la columna, y las de valores altos, aire cálido.\n\n1. [Abre el mapa de altura de hoy](#ver:46.0,-5.0,5,z500+t850,0) y busca el golfo de Vizcaya.\n2. Verás una línea que se cierra sobre sí misma, como un anillo. En el centro hay unos 555 dam, menos que en todo lo que la rodea: es la DANA.\n3. Ahora mira más al norte, sobre el mar del Norte. Allí las líneas llegan a unos 578 dam y se curvan hacia arriba: es la dorsal que bloquea el paso.\n4. Cambia al paso de 72 h. [Aquí lo tienes](#ver:48.0,-10.0,4,z500,72). ¿Dónde está ahora el anillo de Vizcaya? ¿Y cuántos anillos ves en el Atlántico?\n\nTruco: si las líneas forman un anillo cerrado, la baja ya se ha separado de la corriente general. Si solo forman una «U», es una vaguada."
+ },
+ "conceptos": [
+  "anticiclon",
+  "vaguada-y-dorsal",
+  "dana",
+  "bloqueo",
+  "borrasca",
+  "corriente-en-chorro",
+  "inestabilidad-y-cape",
+  "masas-de-aire",
+  "geopotencial-500"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "¿Por qué la DANA de Vizcaya no se va hacia el este con la circulación general y acaba subiendo hacia Bretaña e Inglaterra?",
+   "opciones": [
+    "Porque el chorro sopla del este sobre la Península",
+    "Porque la borrasca atlántica la absorbe",
+    "Porque la dorsal y el anticiclón del mar del Norte bloquean el paso hacia el este",
+    "Porque el aire frío pesa más y se hunde hacia el norte"
+   ],
+   "correcta": 2,
+   "explicacion": "La dorsal alta sobre el mar del Norte hace de tapón: es un [[bloqueo|bloqueo]] y la baja tiene que rodearlo. [Mira aquí el tapón y la baja](#ver:52.0,0.0,4,z500+msl,24)."
+  },
+  {
+   "pregunta": "En el mapa de 500 hPa de hoy, ¿qué te indica que sobre Vizcaya hay una baja cerrada y no una simple vaguada?",
+   "opciones": [
+    "Que hay mucha lluvia debajo",
+    "Que una isolínea forma un anillo cerrado con valores más bajos en el centro",
+    "Que la temperatura a 850 hPa es muy alta",
+    "Que las isobaras de superficie están muy juntas"
+   ],
+   "correcta": 1,
+   "explicacion": "Una vaguada es una «U» abierta. Cuando la línea se cierra en un anillo, la baja se ha separado de la corriente. [Compruébalo aquí](#ver:46.0,-5.0,5,z500,0) en el [[geopotencial-500|mapa de 500 hPa]]."
+  },
+  {
+   "pregunta": "¿Qué le pasará a la temperatura a 850 hPa sobre la Península entre hoy y el domingo de madrugada?",
+   "opciones": [
+    "Bajará, porque entra aire del norte tras la DANA",
+    "Se mantendrá igual por el anticiclón",
+    "Bajará solo en Baleares",
+    "Subirá, porque la borrasca atlántica empuja aire del sur"
+   ],
+   "correcta": 3,
+   "explicacion": "Por delante de la borrasca atlántica el viento sopla del sur. La media a 850 hPa pasa de unos 6 °C a casi 10 °C. [Mira aquí la llegada de aire templado](#ver:40.0,-8.0,4,t850+msl,72)."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 61,
+  "turns": 7,
+  "reference_cost_usd": 0.37280179999999996,
+  "generated": "2026-11-05T09:00",
+  "dwd_valid": "2026-11-05T06:00"
+ }
+}

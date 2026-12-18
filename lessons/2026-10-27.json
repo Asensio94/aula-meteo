@@ -1,0 +1,71 @@
+{
+ "titular": "Un frente frío refresca la Península y una DANA riega Grecia",
+ "entradilla": "Hoy un frente frío cruza el norte peninsular y detrás llega un anticiclón con aire más fresco y noches frías. Mientras, una bolsa de aire frío en altura se queda atascada sobre Grecia y por el Atlántico se acerca una nueva borrasca.",
+ "europa": "El protagonista del Atlántico norte es una [[borrasca|borrasca]] muy profunda, de unos 955 hPa, situada hoy a las 00 UTC al sur de Islandia. Sus [[presion-atmosferica|isobaras]] están muy apretadas, y eso significa viento fuerte en el mar entre Islandia, Irlanda y Escocia. Por encima, la [[corriente-en-chorro|corriente en chorro]] cruza Irlanda a unos 247 km/h. [Mira aquí](#ver:57.0,-12.0,4,msl+jet250,0).\n\nDe esa borrasca cuelga un [[frentes|frente frío]] larguísimo. En la [[carta-de-analisis|carta del DWD]] de las 06 UTC aparece en azul. Baja desde el mar del Norte, pasa por el canal de la Mancha y llega hasta el oeste de Galicia. En el [[satelite|satélite]] es esa banda de nubes estrecha y curvada que desciende por el Atlántico ([fíjate en la banda nubosa](#ver:46.0,-10.0,4,sat,0)). Hoy el frente barre el norte peninsular y deja detrás aire más fresco.\n\nMañana la borrasca se retira al este de Islandia y el escenario cambia. Un [[anticiclon|anticiclón]] de unos 1028 hPa se instala sobre el golfo de Vizcaya. El jueves se traslada a Alemania, con unos 1030 hPa. Es una muralla de altas presiones que aparta a las borrascas de Europa central.\n\nEn el otro extremo del Mediterráneo pasa algo muy distinto. Una bolsa de aire frío en altura se descuelga sobre los Balcanes y mañana queda cerrada al oeste de Grecia: es una [[dana|DANA]]. Bajo ella se forma una borrasca pequeña en el sur del Egeo, y el modelo calcula lluvias fuertes: hasta 68 mm en 12 h sobre Grecia y más de 80 mm cerca de Chipre el jueves ([mira aquí](#ver:38.0,26.0,5,z500+precip,48)). Como va suelta, la DANA avanza despacio hacia Chipre y Turquía.\n\nLa tercera pieza llega por el oeste. Mañana nace una nueva borrasca en mitad del Atlántico, de unos 984 hPa, y el jueves se acerca a las Azores ya más débil. Para el viernes 30, el modelo la deshace en varias bajas poco profundas al oeste de la Península y al norte de Canarias, con una banda de lluvia intensa en alta mar. Al mismo tiempo, el chorro se refuerza al oeste de Irlanda hasta unos 279 km/h y una [[vaguada-y-dorsal|vaguada]] profunda se mete en el Atlántico ([mira aquí](#ver:45.0,-20.0,4,msl+precip+jet250,72)). A 72 horas, la posición exacta de esas bajas todavía puede cambiar bastante.",
+ "foco": "**Hoy** el [[frentes|frente frío]] cruza el norte. Entre las 00 y las 12 UTC el modelo deja hasta 13 mm en 12 h. Lo más probable es que caigan en Galicia y el Cantábrico, que son las primeras zonas a las que llega el frente. Más al sur el día sigue siendo templado, con máximas cercanas a 27–28 °C en los puntos más cálidos.\n\nDetrás del frente entra una [[masas-de-aire|masa de aire]] más fresca. A 850 hPa (unos 1500 m), la temperatura media de la región baja de 14,5 °C esta medianoche a unos 11 °C mañana. En el norte se queda en solo 1–2 °C ([mira aquí](#ver:41.0,-3.0,5,t850+wind10,24)).\n\n**Mañana y el jueves** manda el [[anticiclon|anticiclón]] de Vizcaya. Bajo él el aire desciende, así que habrá cielos más despejados, poco viento y noches frías. El jueves de madrugada el modelo marca unos 1 °C a 2 m en algún punto del interior. Con noches así de largas y aire en calma, no sería raro que se formen [[niebla|nieblas]] en los valles.\n\nAun así, no todo será seco. El modelo prevé chubascos aislados, de hasta 7–9 mm en 12 h, entre mañana y el jueves. También indica [[inestabilidad-y-cape|CAPE]] de hasta unos 1000 J/kg, y casi 1200 J/kg el viernes de madrugada. Eso es energía suficiente para alguna tormenta suelta. Para saber dónde, [comprueba la capa de CAPE](#ver:39.5,0.0,5,cape,72). Lo habitual en otoño es que esté sobre el Mediterráneo, que todavía conserva calor.\n\nEl viento no será protagonista. Lo más fuerte es hoy, con unos 52 km/h ligados al frente. El **viernes**, las bajas atlánticas podrían traer más nubes y alguna lluvia al oeste, pero a ese plazo es una tendencia y no una certeza.",
+ "leccion": {
+  "concepto": "dana",
+  "texto": "Vamos a ver cómo nace una [[dana|DANA]] con el caso de Grecia.\n\n1. Abre el [[geopotencial-500|mapa de 500 hPa]] de hoy a las 00 UTC ([mira aquí](#ver:44.0,20.0,4,z500,0)). Sobre los Balcanes, las líneas forman una U que apunta al sur. Es una [[vaguada-y-dorsal|vaguada]] que todavía está unida a la circulación general.\n2. Avanza a +24 h ([mira aquí](#ver:39.5,20.0,5,z500+t850,24)). Ahora las líneas se cierran en círculos al oeste de Grecia, con un mínimo de unos 549 dam. La bolsa fría se ha «descolgado» del flujo del oeste: eso ya es una DANA.\n3. Añade la precipitación a +48 h ([mira aquí](#ver:37.0,27.0,5,z500+precip,48)). Las lluvias fuertes se reparten alrededor de la DANA, sobre Grecia y cerca de Chipre, donde el aire húmedo del mar se ve obligado a subir.\n4. Avanza a +72 h. La DANA sigue ahí, ahora cerca de Chipre. Como no la arrastra el chorro, se mueve despacio, y por eso puede dejar lluvia varios días en la misma zona."
+ },
+ "conceptos": [
+  "borrasca",
+  "presion-atmosferica",
+  "corriente-en-chorro",
+  "frentes",
+  "carta-de-analisis",
+  "satelite",
+  "anticiclon",
+  "dana",
+  "vaguada-y-dorsal",
+  "masas-de-aire",
+  "niebla",
+  "inestabilidad-y-cape",
+  "geopotencial-500",
+  "viento-y-presion"
+ ],
+ "preguntas": [
+  {
+   "pregunta": "Mañana, sobre Grecia, ¿qué convierte esa bolsa de aire frío en una DANA?",
+   "opciones": [
+    "Que su presión en superficie es muy baja",
+    "Que sus líneas de 500 hPa se cierran y se separa del flujo general",
+    "Que tiene un anticiclón justo encima",
+    "Que el chorro la cruza a más de 250 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "Una DANA se define en altura: es una bolsa fría rodeada de líneas cerradas en 500 hPa y separada de la circulación del oeste. En superficie solo hay una borrasca débil, de unos 1010 hPa. [Mira aquí](#ver:39.5,20.0,5,z500,24) y repasa la ficha de la [[dana|DANA]]."
+  },
+  {
+   "pregunta": "¿Por qué mañana y el jueves llueve tan poco en la península ibérica?",
+   "opciones": [
+    "Porque la DANA de Grecia se lleva toda la humedad",
+    "Porque el chorro pasa justo encima de la Península",
+    "Porque se instala un anticiclón sobre el golfo de Vizcaya",
+    "Porque la borrasca de Islandia se acerca a Galicia"
+   ],
+   "correcta": 2,
+   "explicacion": "Tras el frente, un anticiclón de unos 1028 hPa se sitúa sobre Vizcaya. Bajo él el aire desciende y eso frena la formación de nubes. [Mira aquí](#ver:44.0,-5.0,5,msl+precip,24) y repasa la ficha del [[anticiclon|anticiclón]]."
+  },
+  {
+   "pregunta": "Hoy a las 00 UTC, ¿dónde soplará más fuerte el viento en superficie?",
+   "opciones": [
+    "Entre Islandia, Irlanda y Escocia",
+    "Sobre el centro de la Península",
+    "Sobre Marruecos",
+    "En el mar Adriático"
+   ],
+   "correcta": 0,
+   "explicacion": "Cuanto más juntas están las isobaras, más fuerte sopla el viento, y alrededor de la borrasca de 955 hPa están muy apretadas. [Mira aquí](#ver:58.0,-12.0,4,msl+wind10,0) y repasa la ficha [[viento-y-presion|por qué sopla el viento]]."
+  }
+ ],
+ "_meta": {
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "duration_s": 81,
+  "turns": 7,
+  "reference_cost_usd": 0.41629439999999995,
+  "generated": "2026-10-27T09:00",
+  "dwd_valid": "2026-10-27T06:00"
+ }
+}
