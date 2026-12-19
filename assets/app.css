@@ -1,0 +1,293 @@
+/* Aula Meteo — own rules, after common.css. */
+body{background:var(--ground)}
+.site-header h1 a.home{text-decoration:none}
+.topnav{display:flex;gap:18px;font-size:15px}
+.topnav a{text-decoration-color:var(--line)}
+
+/* Day page: text on the left, sticky map on the right */
+.daygrid{max-width:1440px;margin:0 auto;padding:8px 16px 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:start}
+.story{max-width:68ch}
+.stale{max-width:1408px;margin:10px auto 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--paper);font-size:15.5px}
+.story p,.story li{hyphens:auto}
+.story h3.label{margin:26px 0 6px;font-size:17px;color:var(--muted)}
+.headline{margin:6px 0 8px;font:700 clamp(28px,3.4vw,40px)/1.05 var(--font-title);letter-spacing:.01em}
+.standfirst{margin:0 0 6px;font-size:19px;color:var(--muted)}
+.daynav{display:flex;justify-content:space-between;font-size:14px}
+.daynav a{text-decoration-color:var(--line)}
+a.concept{text-decoration-style:dotted;text-decoration-thickness:1.5px;cursor:help}
+a.view{font-family:var(--font-title);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.82em;color:var(--accent);text-decoration:none;white-space:nowrap}
+a.view::before{content:"◎ "}
+a.view:hover{text-decoration:underline}
+.lesson{margin-top:24px}
+.lesson h3.label{margin:0 0 6px;color:var(--accent)}
+.lesson ol{padding-left:1.3em}
+.chart{margin-top:24px}
+.chart h2{margin:0 0 6px;font-size:20px}
+.chart img{display:block;width:100%;height:auto;border:1px solid var(--line);margin-top:8px}
+
+/* The column always fits the screen: the map takes what the controls leave, the controls scroll inside */
+.mapcol{position:sticky;top:10px;height:calc(100vh - 20px);display:flex;flex-direction:column;gap:8px}
+.mapbox{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);flex:1 1 0;min-height:300px;display:flex;flex-direction:column}
+#map{flex:1;min-height:0}
+.timebar{display:flex;align-items:center;gap:10px;padding:8px 10px;border-top:1px solid var(--line)}
+.timebar input{flex:1;accent-color:var(--accent)}
+.timebar output{font-size:13.5px;min-width:19ch;text-align:right}
+.timebar button{border:1.5px solid var(--accent);background:none;color:var(--accent);width:34px;height:30px;cursor:pointer;font-size:13px}
+.controls{flex:none;max-height:45%;overflow:auto;display:grid;gap:8px;font-size:14.5px;padding-right:4px}
+.controls fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 14px}
+.controls legend{font-size:14px;color:var(--muted);margin-bottom:4px}
+.layer{display:flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}
+.layer span{overflow:hidden;text-overflow:ellipsis}
+.layer input{accent-color:var(--accent)}
+a.info{display:inline-grid;place-items:center;width:17px;height:17px;border:1px solid var(--line);border-radius:50%;font:600 11px/1 var(--font-data);text-decoration:none;color:var(--muted)}
+#legends{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px 18px;align-content:start}
+#legends:empty{display:none}
+.legend{font-size:13.5px}
+.legend .label{font-size:13px;color:var(--muted);margin-bottom:2px}
+.legend .ramp{display:flex;height:12px;border:1px solid var(--line)}
+.legend .ramp span{flex:1}
+.legend .ticks{display:flex;font:11px/1.4 var(--font-data);color:var(--muted)}
+.legend .ticks span{flex:1}
+.legend .swatch{display:inline-block;width:20px;border-top:2px solid;vertical-align:middle}
+.controls .note{grid-column:1/-1;margin:0}
+.maplibregl-popup-content{font:14px/1.45 var(--font-text);color:#221d1a}
+
+/* Guided tour (over the map) and quiz */
+.mapbox{position:relative}
+.tour{position:absolute;left:10px;bottom:56px;width:min(340px,calc(100% - 20px));max-height:calc(100% - 80px);overflow:auto;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);padding:10px 14px;font-size:14.5px;z-index:2}
+.tour p{margin:0 0 8px}
+.tour .label{color:var(--accent);font-size:13px}
+.tour-nav{display:flex;gap:8px;justify-content:flex-end}
+.tour-nav button,.tourline button{border:1.5px solid var(--accent);background:none;color:var(--accent);padding:4px 10px;cursor:pointer;font-size:13.5px}
+.tour-nav button:disabled{opacity:.35;cursor:default}
+.tourline{grid-column:1/-1;margin:0}
+.tourline button{background:var(--accent);color:#fff;font-size:14.5px;padding:6px 12px}
+.quiz{margin-top:24px}
+.quiz h3.label{margin:0 0 4px;color:var(--accent)}
+.quiz ol{padding-left:1.3em;margin:8px 0 0}
+.quiz li.q{margin:0 0 16px}
+.quiz li.q > p{margin:0 0 6px;font-weight:600}
+.quiz .opts{display:grid;gap:5px}
+.quiz .opts button{text-align:left;border:1px solid var(--line);background:var(--paper);color:inherit;padding:6px 10px;cursor:pointer;font:inherit;font-size:15.5px}
+.quiz .opts button:not(:disabled):hover{border-color:var(--accent)}
+.quiz .opts button.right{border-color:#15803d;background:#dcfce7;color:#14532d}
+.quiz .opts button.wrong{border-color:#b91c1c;background:#fee2e2;color:#7f1d1d}
+.quiz .opts button:disabled{cursor:default}
+.quiz .why{margin-top:6px;font-size:15.5px}
+.quiz .why p{margin:0}
+.quiz li.ok .why p:first-child::before{content:"✓ Correcto. ";font-weight:700;color:#15803d}
+.quiz li.ko .why p:first-child::before{content:"✗ No era esa. ";font-weight:700;color:#b91c1c}
+.quiz .score{font-weight:600;margin:0}
+
+/* Concept drawer */
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(500px,100vw);background:var(--paper);border-left:1px solid var(--line);box-shadow:-10px 0 30px -18px rgba(0,0,0,.5);transform:translateX(105%);transition:transform .22s ease;z-index:20;display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.drawer .close{position:absolute;top:8px;right:10px;border:0;background:none;font-size:30px;line-height:1;color:var(--muted);cursor:pointer}
+.drawer-body{overflow:auto;padding:20px 22px 40px}
+.drawer-body h2,.concept-card h2{margin:8px 0 4px;font:700 28px/1.05 var(--font-title);text-transform:uppercase;letter-spacing:.02em}
+.drawer-body h2 + .short,.concept-card .short{margin-top:0;font-size:18px;color:var(--muted)}
+.drawer-body h3,.concept-card h3{margin:20px 0 4px;font:600 19px/1.2 var(--font-title);text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
+.drawer-body .showlayers{border:1.5px solid var(--accent);background:none;color:var(--accent);padding:6px 10px;cursor:pointer;font-size:14px}
+
+/* Concepts and archive pages */
+.prose{max-width:860px;margin:0 auto;padding:8px 16px 32px}
+.prose h2,.prose h3{font-family:var(--font-title)}
+.intro h2{font:700 26px/1.1 var(--font-title);text-transform:uppercase;letter-spacing:.03em;margin:24px 0 6px}
+.intro h3{font:600 19px/1.2 var(--font-title);text-transform:uppercase;letter-spacing:.05em}
+.toc{padding-left:1.4em}
+.toc li{margin:3px 0}
+.concept-card{margin:22px 0;scroll-margin-top:12px}
+.concept-card > h2{font-size:30px}
+.archive-list{list-style:none;padding:0;display:grid;gap:10px}
+.archive-list .data{color:var(--accent);margin-right:8px}
+
+@media (max-width:900px){
+  .daygrid{grid-template-columns:minmax(0,1fr)}
+  .mapcol{position:static;height:auto}
+  .mapbox{flex:none}
+  .story{max-width:none}
+  #map{flex:none;height:62vh}
+  .controls{max-height:none;overflow:visible}
+}
+
+/* The day's issue and quick access to the map while reading. */
+[hidden]{display:none!important}
+html{scroll-padding-top:62px}
+.site-header{position:relative;isolation:isolate;overflow:hidden;padding:22px 24px 12px;gap:12px;
+ color:#f7fbff;background:linear-gradient(107deg,#102a42 22%,#194c6d 75%,#1e6482)}
+.site-header::before{content:"";position:absolute;inset:0;z-index:-1;
+ background:repeating-radial-gradient(ellipse 29% 92% at 91% 5%,transparent 0 17px,#afe2fc38 18px 19px,transparent 20px 29px);
+ mask-image:linear-gradient(90deg,transparent 34%,black)}
+.site-header h1{font-size:clamp(36px,4.2vw,54px)}
+.site-header h1 span,.site-header .figures b{color:#a6e2ff}
+.site-header .logo .logo-breast{fill:#8fd7fc}
+.site-header .logo{color:#fff}
+.site-header .lede{font-size:16px;max-width:none}
+.site-header .figures{border-color:#ffffff42;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.site-header .figures span{color:#e1edf5;font-size:13px;letter-spacing:.04em}
+.site-header .figures b{font-size:clamp(17px,2vw,26px);font-weight:500}
+.topnav,.study{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.topnav a,.study a{text-decoration:none}
+.topnav a:hover,.study a:hover{text-decoration:underline}
+.study{position:sticky;top:0;z-index:10;background:var(--paper);padding:4px 20px;max-width:1440px;margin:auto;
+ font:600 17px/1.1 var(--font-title);border-bottom:1px solid var(--line);box-shadow:0 3px 8px #122e4510}
+.study a{padding:12px 0}
+.study a[aria-current]{color:var(--accent);box-shadow:inset 0 -3px var(--accent)}
+.study button,.topnav button,dialog button{cursor:pointer;background:none;color:inherit;border:1px solid currentColor;
+ padding:8px 12px;font:600 16px/1 var(--font-title);margin-left:auto;border-radius:4px}
+.study button{color:var(--accent)}
+.mapcol{top:60px;height:calc(100dvh - 74px)}
+.story{min-width:0}
+.timebar input{min-width:0}
+.timebar button{height:40px;width:40px}
+.daygrid{padding-top:18px}
+.lesson,.quiz{border-top:3px solid var(--accent)}
+#saved-status,#connection{margin:0 auto;padding:10px 18px;max-width:1440px;background:var(--paper);font-size:15px}
+#connection{background:#ffedc8;color:#403114}
+dialog{max-width:min(420px,90vw);border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:#102a4299}
+#search{display:block;width:100%;margin-top:8px;padding:12px;color:inherit;background:var(--paper);border:1px solid var(--muted);font:inherit}
+@media(max-width:900px){
+ .mapcol{position:static;height:auto}
+ .study{gap:14px}
+ .site-header .figures{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .site-header .figures div{grid-column:span 2}
+ .site-header .figures div:nth-child(n+4){grid-column:span 3}
+ .site-header .figures div{min-width:0;align-content:start}
+ .topnav{gap:14px}
+ .site-header{padding:18px 14px 12px}
+ .site-header .lede{font-size:15px;line-height:1.35}
+ .site-header::before{mask-image:linear-gradient(180deg,black,transparent 56%)}
+ .timebar output{min-width:0;font-size:12px}
+ .study{justify-content:space-between;font-size:16px;padding:4px 12px;gap:6px;flex-wrap:wrap}
+ .study button,.topnav button{padding:9px 7px;margin-left:0;font-size:15px}
+ .topnav{justify-content:space-between;font-size:14px;letter-spacing:.03em;gap:5px}
+ .mapbox{min-height:0}
+ #map{height:55dvh;min-height:210px}
+}
+@media(max-width:480px){
+ .site-header .figures b{font-size:16px}
+ .site-header .figures span{font-size:11.5px;line-height:1.2}
+ .site-header .figures{gap:10px 6px}
+ .daygrid{padding:10px 12px 20px}
+ .study{font-size:15px;padding-inline:8px}
+}
+@media(display-mode:standalone){#install{display:none}}
+#tutor{margin:12px 0 16px;padding:12px 16px;border-top:0;border-left:4px solid var(--accent)}
+#tutor summary{cursor:pointer;font:600 19px/1.35 var(--font-title);color:var(--accent)}
+#tutor .progress{display:inline-block;margin-left:12px;font:15px/1.4 var(--font-text);color:var(--ink)}
+.training{padding-top:10px}
+.training a{display:inline-block;margin:4px 12px 4px 0}
+.training>button{display:block;color:var(--accent);border:1px solid currentColor;background:none;padding:10px 12px;font:600 17px var(--font-title);cursor:pointer}
+.training p,.training h3{margin:10px 0}
+.training small{display:block;color:var(--muted)}
+.training .opts button{min-height:44px}
+@media(min-width:901px){
+ .study a[href="#mapa"]{display:none}
+ .daygrid{scroll-margin-top:0}
+}
+@media(max-width:360px){.study{font-size:14px;gap:3px}.study button{font-size:14px;padding-inline:5px}}
+
+#tutor .training h3{font:600 19px/1.3 var(--font-title);color:var(--accent)}
+#lab summary{cursor:pointer;color:var(--accent);font:600 19px/1.4 var(--font-title)}
+#lab summary span,#lab small{font:14px/1.4 var(--font-data);color:var(--muted)}
+#lab :is(form,details details,.lab-body){margin-block:14px}
+#lab :is(form,details details){padding-top:12px;border-top:1px solid var(--line)}
+#lab :is(label,button,input,textarea,select){display:block;width:100%;box-sizing:border-box;font:inherit;margin-block:8px}
+#lab :is(button,input,textarea,select){padding:9px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);min-height:44px}
+#lab button{cursor:pointer;color:var(--paper);background:var(--accent)}
+#lab a{display:inline-block;margin:6px 12px 6px 0}
+#lab table{width:100%;font-size:14px;text-align:center;margin:10px 0}
+#lab p{overflow-wrap:anywhere}
+#lab p:empty{display:none}
+
+/* Daily edition. Keep archived pages with their original two-column layout. */
+.day:has(.brief){
+ --ui:system-ui,sans-serif;--ground:#f5f7f8;--paper:#fff;--line:#d5e0e5;
+ --ink:#142e40;--accent:#086489;--muted:#496171;
+}
+@media(prefers-color-scheme:dark){
+ .day:has(.brief){--ground:#101e29;--paper:#192e3c;--line:#354d5e;--ink:#eef6fa;--muted:#b1c6d3;--accent:#87d9f6}
+}
+.day:has(.brief) .site-header{
+ grid-template-columns:auto 1fr auto;align-items:center;padding:15px 28px;gap:24px;
+ background:linear-gradient(115deg,#102c43,#165773);max-width:none;
+}
+.day:has(.brief) .site-header h1{font:700 29px/1.1 var(--font-text);letter-spacing:-.04em;text-transform:none}
+.day:has(.brief) .site-header h1 span{font-style:italic}
+.day:has(.brief) .site-header .lede{font:14px var(--ui);color:#e2f5ff}
+.day:has(.brief) :is(.topnav,.study,.topnav button,.study button,.maphead button,.layer-picker summary,.highlights summary){
+ font:600 14px/1.3 var(--ui);letter-spacing:normal;text-transform:none}
+.day:has(.brief) .study{gap:26px;box-shadow:none;padding:0 28px;min-height:50px}
+.day:has(.brief) .study button{border:1px solid var(--line);border-radius:20px;padding:7px 15px}
+.daygrid:has(.brief){padding:24px 28px;gap:0 36px;grid-template-columns:minmax(0,43fr) minmax(0,57fr)}
+.brief{min-width:0}
+.edition,.maphead,.daynav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.edition,.edition .daynav{font:600 12px/1.5 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.edition .daynav a{text-decoration:none}
+.brief .headline{font:700 clamp(32px,3.1vw,48px)/1.08 var(--font-text);letter-spacing:-.035em;margin:16px 0;text-wrap:balance}
+.brief .standfirst{font:19px/1.5 var(--font-text);color:var(--muted);margin:0;text-wrap:pretty}
+.highlights{margin:8px 0 18px}
+.highlights summary,.layer-picker summary{cursor:pointer;color:var(--accent);padding:10px 0}
+.highlights .figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:16px}
+.highlights .figures b{font-size:20px}
+.brief ~ .story{grid-column:1;line-height:1.65;font-size:18px}
+#practica{background:var(--paper);border-radius:14px;overflow:hidden}
+#practica #tutor,#practica #lab>details{margin:0;padding:0;border:0;border-radius:0;box-shadow:none}
+#practica #course,#practica #tutor{border-top:1px solid var(--line)}
+#practica :is(#lab>details,#tutor)>summary{display:flex;align-items:center;padding:15px 18px;gap:10px;color:var(--ink);font:600 15px/1.4 var(--ui);list-style:none}
+#practica :is(#lab>details,#tutor)>summary::-webkit-details-marker{display:none}
+#practica :is(#lab>details,#tutor)>summary::after{content:"＋";color:var(--accent);font:20px/1 var(--ui)}
+#practica :is(#lab>details,#tutor)[open]>summary::after{content:"−"}
+#practica :is(#lab>details,#tutor)>summary span{font:13px/1.3 var(--ui);color:var(--accent);margin-left:auto;text-align:right}
+#practica :is(.lab-body,.training){padding:0 18px 16px;margin:0}
+#practica #lab button{font:600 15px var(--ui)}
+.brief ~ .mapcol{grid-column:2;grid-row:1/3;min-width:0;gap:0;top:64px;height:calc(100dvh - 82px);
+ background:var(--paper);border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 5px 22px #122e450a}
+.maphead{padding:10px 16px;font:13px/1.4 var(--ui);color:var(--muted)}
+.maphead button{flex:none;color:var(--accent);background:none;border:0;cursor:pointer;padding:5px 0}
+.maphead button:hover,.edition a:hover{text-decoration:underline}
+.maphead + .mapbox{border:none;box-shadow:none;min-height:0}
+.maphead ~ .controls{display:block;padding:0 16px 10px;font:13px/1.4 var(--ui);max-height:36%}
+.maphead ~ .controls fieldset{min-width:0;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:4px 10px}
+.maphead ~ .controls .layer{min-height:30px}
+.maphead ~ .controls .layer span{white-space:normal;line-height:1.25}
+.maphead ~ .controls .layer a.info{flex:none}
+.maphead ~ .controls #legends{margin-top:8px;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}
+.maphead ~ .controls .note{font:12px/1.45 var(--ui);margin-top:5px}
+.maphead + .mapbox .timebar{border-bottom:1px solid var(--line);padding:9px 14px}
+.maphead + .mapbox #play{border-radius:50%;background:#116083;color:white;border:0;flex:none}
+.maphead + .mapbox input{min-width:0}
+@media(max-width:1050px){
+ .day:has(.brief) .site-header{gap:12px;padding:14px 18px}
+ .day:has(.brief) .topnav{gap:12px}
+}
+@media(max-width:900px){
+ .day:has(.brief) .site-header{grid-template-columns:1fr auto;gap:10px}
+ .day:has(.brief) .site-header .lede{text-align:right;font-size:12px;max-width:18ch}
+ .day:has(.brief) .site-header h1{font-size:24px}
+ .day:has(.brief) .topnav{grid-column:1/-1;justify-content:space-between;gap:6px}
+ .day:has(.brief) :is(.topnav,.study,.study button,.topnav button){font-size:13px}
+ .day:has(.brief) :is(.study button,.topnav button){margin:0;padding:6px 8px}
+ .day:has(.brief) .study{gap:14px;flex-wrap:nowrap;overflow-x:auto;padding:0 14px;min-height:44px}
+ .daygrid:has(.brief){grid-template-columns:minmax(0,1fr);padding:18px 16px}
+ .brief .headline{font-size:clamp(28px,6.6vw,36px);margin:10px 0}
+ .brief .standfirst{font-size:17px;line-height:1.42}
+ .highlights{margin:4px 0 6px}
+ .brief ~ .mapcol{grid-column:1;grid-row:2;height:auto;position:static;margin:0 -6px 18px}
+ .maphead{padding:7px 10px;font-size:11px}
+ .day:has(.brief) .maphead button{font-size:12px}
+ .maphead + .mapbox #map{height:clamp(260px,43dvh,430px)}
+ .maphead ~ .controls{max-height:none;padding:0 12px 10px}
+ .maphead ~ .controls .layer{min-height:40px}
+ .maphead + .mapbox .timebar{gap:6px;padding:6px}
+ .maphead + .mapbox output{font-size:11px}
+ #practica :is(#lab>details,#tutor)>summary{padding:14px 12px;font-size:14px}
+}
+@media(max-width:400px){
+ .day:has(.brief) .study{gap:clamp(5px,calc(10vw - 27px),10px);padding:0 6px}
+ .day:has(.brief) :is(.topnav,.topnav button,.study,.study button){font-size:12px}
+}
+@media(max-width:350px){
+ .day:has(.brief) .study button{padding:5px 3px}
+}

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula Meteo · 13/12/2026</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cstyle%3E.b%7Bfill%3A%23221d1a%7D.p%7Bfill%3A%232a7ab8%7D.l%7Bstroke%3A%23221d1a%7D%40media%20%28prefers-color-scheme%3Adark%29%7B.b%7Bfill%3A%23ede6e0%7D.p%7Bfill%3A%237bbcf0%7D.l%7Bstroke%3A%23ede6e0%7D%7D%3C/style%3E%3Cg%20class%3D%22b%22%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2231%22%20r%3D%2219%22/%3E%3Cpath%20d%3D%22M19%2040%207%2050.5l3.5%204L25%2046z%22/%3E%3Cpath%20d%3D%22M52%2022l8%202.5-8%202.5z%22/%3E%3C/g%3E%3Cpath%20class%3D%22p%22%20d%3D%22M34%2012a19%2019%200%200%201%2015%2030.8C42%2041%2037%2034%2037%2026c0-6%201.5-10.5%204-12.6A19%2019%200%200%200%2034%2012z%22/%3E%3Cg%20fill%3D%22%23221d1a%22%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%2221.5%22%20r%3D%222.1%22/%3E%3C/g%3E%3Cpath%20class%3D%22l%22%20d%3D%22M31%2049.5V60m7-11v11m-10.5.2h6m1.5%200h6%22%20fill%3D%22none%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* common.css v1.1 — shared look of the nine open-data projects (vigia-incendios is the reference).
+   Copy this file verbatim into each repo; change it in all repos at once, never in one.
+   Each repo sets only --accent and --accent-dark below it and adds its own rules after it.
+
+   Type:  Barlow Condensed for titles and labels, Source Serif 4 for reading, IBM Plex Mono for
+          figures, codes and dates. Load them with:
+   https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap */
+
+:root{
+  --ground:#f0edea; --paper:#faf8f6; --ink:#221d1a; --muted:#6b625c; --line:#dad2cb;
+  --accent:#c2410c; --accent-dark:#fb7b3e;
+  --natura:#2f7a55; --natura-dark:#62b88a;
+  --shadow:0 1px 0 rgba(34,29,26,.06), 0 6px 18px -10px rgba(34,29,26,.28);
+  --font-title:"Barlow Condensed","Arial Narrow",sans-serif;
+  --font-text:"Source Serif 4",Georgia,serif;
+  --font-data:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#15110f; --paper:#1d1815; --ink:#ede6e0; --muted:#a69a91; --line:#362d28;
+    --accent:var(--accent-dark); --natura:var(--natura-dark);
+    --shadow:0 1px 0 rgba(0,0,0,.3), 0 8px 22px -12px rgba(0,0,0,.7);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#15110f; --paper:#1d1815; --ink:#ede6e0; --muted:#a69a91; --line:#362d28;
+  --accent:var(--accent-dark); --natura:var(--natura-dark);
+  --shadow:0 1px 0 rgba(0,0,0,.3), 0 8px 22px -12px rgba(0,0,0,.7);
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.55 var(--font-text);overflow-wrap:break-word}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+img,svg{max-width:100%}
+
+/* Header: «PROJECT NAME» with the key word in the accent colour, one sentence, then the figures. */
+.site-header{max-width:1440px;margin:0 auto;padding:28px 16px 18px;display:grid;gap:14px}
+.site-header h1{margin:0;font:700 clamp(40px,6vw,64px)/.9 var(--font-title);text-transform:uppercase;letter-spacing:.02em}
+.site-header h1 span{color:var(--accent)}
+/* Logo: the robin from logo.py before the title; same shape everywhere, breast in the accent. */
+.logo{display:inline-block;width:1.05em;height:1.05em;margin-right:.16em;vertical-align:-.13em;color:var(--ink);overflow:visible}
+.logo .logo-breast{fill:var(--accent)}
+.site-header .lede{margin:0;max-width:72ch;font-size:18px}
+.figures{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0;padding:12px 0 0;border-top:1px solid var(--line)}
+.figures div{display:grid;gap:2px}
+.figures b{font:600 30px/1 var(--font-data);font-variant-numeric:tabular-nums;color:var(--accent)}
+.figures span{font:600 13px/1.2 var(--font-title);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+
+/* Text roles */
+.label{font-family:var(--font-title);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.data{font-family:var(--font-data);font-variant-numeric:tabular-nums}
+.note{color:var(--muted);font-size:14.5px}
+.badge{display:inline-block;font:600 12px/1 var(--font-title);text-transform:uppercase;letter-spacing:.09em;padding:4px 7px 3px;border:1.5px solid currentColor;color:var(--accent)}
+
+/* Cards and panels */
+.card{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px}
+
+/* Method section: how every figure is computed, step by step */
+.method{max-width:1440px;margin:0 auto;padding:24px 16px}
+.method h2{margin:0 0 6px;font:700 28px/1 var(--font-title);text-transform:uppercase;letter-spacing:.03em}
+.method h3{margin:18px 0 4px;font:600 18px/1.2 var(--font-title);text-transform:uppercase;letter-spacing:.06em}
+.method p,.method li{max-width:72ch}
+table.params{border-collapse:collapse;font-size:14.5px;width:100%;max-width:900px}
+table.params th,table.params td{text-align:left;vertical-align:top;padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+table.params th{font:600 14px/1.3 var(--font-title);text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding-right:16px}
+table.params td.num,table.params th.num{text-align:right;font-family:var(--font-data);font-variant-numeric:tabular-nums}
+
+/* Footer: sources, licence, the shared principle and the sibling projects */
+.site-footer{max-width:1440px;margin:0 auto;padding:16px 16px 40px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);display:grid;gap:10px}
+.site-footer .principle{margin:0;color:var(--ink);font-style:italic}
+.siblings{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0;padding:0;list-style:none}
+.siblings li a{text-decoration-color:var(--line)}
+.siblings li[aria-current] a{color:var(--ink);text-decoration-color:var(--accent);font-weight:600}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  .figures b{font-size:24px}
+}
+
+:root{--accent:#2a7ab8;--accent-dark:#7bbcf0}
+</style>
+<link rel="stylesheet" href="../../assets/app.css">
+<link rel="stylesheet" href="../../assets/maplibre-gl.css">
+</head>
+<body class="day">
+<header class="site-header">
+  <h1><a href="../../index.html" class="home"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="currentColor"><circle cx="34" cy="31" r="19"/><path d="M19 40 7 50.5l3.5 4L25 46z"/><path d="M52 22l8 2.5-8 2.5z"/></g><path class="logo-breast" d="M34 12a19 19 0 0 1 15 30.8C42 41 37 34 37 26c0-6 1.5-10.5 4-12.6A19 19 0 0 0 34 12z"/><g fill="#221d1a"><circle cx="45" cy="21.5" r="2.1"/></g><path d="M31 49.5V60m7-11v11m-10.5.2h6m1.5 0h6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Aula <span>Meteo</span></a></h1>
+  <p class="lede">Una clase diaria de meteorología con los mapas reales de hoy. Domingo 13 de diciembre de 2026, pasada del modelo de las 00 UTC del 13/12.</p>
+  <div class="figures"><div><b>956 hPa</b><span>borrasca más profunda (0–72 h)</span></div><div><b>315 km/h</b><span>chorro más fuerte</span></div><div><b>106 mm</b><span>lluvia máx. en 12 h</span></div><div><b>6,2 °C</b><span>T 850 hPa, Península, +24 h</span></div><div><b>3,2 °C</b><span>T 850 hPa, Francia, +24 h</span></div></div>
+  <nav class="topnav label"><a href="../../index.html">Hoy</a><a href="../../conceptos.html">Conceptos</a><a href="../../archivo.html">Archivo</a></nav>
+</header>
+
+<main class="daygrid">
+  <article class="story">
+    <nav class="daynav label"><a href="../2026-12-12/index.html">← 12/12</a><span></span></nav>
+    <h2 class="headline">Una dorsal cálida protege el suroeste de Europa; las borrascas se quedan en Islandia</h2>
+    <p class="standfirst">Hoy un último frente cruza Francia. Después, un anticiclón sobre Castilla y una dorsal en altura mandan durante tres días. La corriente en chorro desvía las grandes borrascas atlánticas hacia Groenlandia e Islandia.</p>
+    <h3 class="label">Europa y el Atlántico</h3>
+    <p>La gran protagonista del Atlántico es una <a class="concept" href="../../conceptos.html#borrasca" data-concept="borrasca">borrasca</a> muy profunda. Esta medianoche estaba al este de Terranova con 965 hPa. Mañana a las 00 UTC se habrá ahondado hasta unos 956 hPa al sur del mar de Irminger, entre Groenlandia e Islandia. Encima tiene una bolsa de aire muy frío: en el <a class="concept" href="../../conceptos.html#geopotencial-500" data-concept="geopotencial-500">mapa de 500 hPa</a> su centro baja hasta unos 499 dam (<a class="view" href="#ver:58.5,-33.0,4,msl+z500,24">mira aquí</a>). La empuja una <a class="concept" href="../../conceptos.html#corriente-en-chorro" data-concept="corriente-en-chorro">corriente en chorro</a> muy potente, con unos 282 km/h hoy al sur de Islandia. El martes por la noche, en pleno océano, llega a 308 km/h. Pasado mañana la borrasca se arrima a Islandia y luego se va rellenando: 977 hPa a +72 h.</p>
+<p>Más cerca, la <a class="concept" href="../../conceptos.html#carta-de-analisis" data-concept="carta-de-analisis">carta del servicio alemán</a> de esta medianoche muestra unos <a class="concept" href="../../conceptos.html#frentes" data-concept="frentes">frentes</a> que cruzan Francia. El frente cálido va de Normandía al golfo de Vizcaya, y el frío lo sigue desde la Mancha. Son la cola de una borrasca que estaba al norte de Escocia. Es la última perturbación que nos toca de refilón.</p>
+<p>Por detrás, el aire baja y se calma. Mañana se instala un <a class="concept" href="../../conceptos.html#anticiclon" data-concept="anticiclon">anticiclón</a> de 1034 hPa sobre Castilla y León. En altura sube desde la Península una <a class="concept" href="../../conceptos.html#vaguada-y-dorsal" data-concept="vaguada-y-dorsal">dorsal</a>, una cresta de aire templado que se adentra hacia el norte. Pasado mañana llega a Escocia, con 553 dam, y las altas presiones se extienden por el macizo Central y los Alpes, con unos 1032 hPa (<a class="view" href="#ver:50.0,0.0,4,z500+t850,48">mira aquí</a>). El chorro tiene que rodear esa cresta. Sube por el oeste de las islas británicas y baja hacia Hungría y el norte de África. Por eso las borrascas pasan muy al norte.</p>
+<p>En los extremos del mapa:</p>
+<ul>
+<li>Al este, una baja fría en altura sobre los países bálticos (515 dam) se retira hacia Moscú.</li>
+<li>En el Mediterráneo oriental, pequeñas borrascas dejan lluvias fuertes en torno a Chipre: hasta 52 mm en 12 h mañana y 65 mm el martes por la noche, según el modelo.</li>
+<li>Al norte de Canarias, mañana el modelo aísla una <a class="concept" href="../../conceptos.html#dana" data-concept="dana">DANA</a> (573 dam) que deja hasta 56 mm en 12 h sobre el océano. Hoy ya hay allí aire <a class="concept" href="../../conceptos.html#inestabilidad-y-cape" data-concept="inestabilidad-y-cape">inestable</a>, con un CAPE de unos 1500 J/kg.</li>
+</ul>
+<p>A +72 h la dorsal se aplana y se acerca una vaguada al oeste de la Península. Ese cambio todavía es incierto.</p>
+    <h3 class="label">En península ibérica y Baleares</h3>
+    <p>Hoy la cola de los <a class="concept" href="../../conceptos.html#frentes" data-concept="frentes">frentes</a> aún roza el norte. El modelo da hasta 8,5 mm entre las 00 y las 12 UTC, sobre todo en el extremo norte. A partir de esta noche manda el <a class="concept" href="../../conceptos.html#anticiclon" data-concept="anticiclon">anticiclón</a> centrado en Castilla y León, con hasta 1034 hPa. En él el aire desciende, se seca y despeja el cielo. El resto de los días solo queda algún chubasco suelto y flojo: como mucho 5–6 mm en 12 h en algún punto el lunes y casi nada después.</p>
+<p>Lo interesante es la temperatura. Con cielos despejados y noches largas, el suelo pierde mucho calor. A medianoche el punto más frío marcaba hoy −8 °C, y las próximas noches rondará los −4 °C. Mientras, a 1500 m la temperatura media sube de 5,5 °C hoy a 7,7 °C el martes, porque la dorsal trae <a class="concept" href="../../conceptos.html#masas-de-aire" data-concept="masas-de-aire">aire más templado</a> en altura. Aire frío abajo y templado arriba: es una <a class="concept" href="../../conceptos.html#inversion-termica" data-concept="inversion-termica">inversión térmica</a>. Hace de tapa y favorece las <a class="concept" href="../../conceptos.html#niebla" data-concept="niebla">nieblas</a> persistentes en valles y mesetas, como el Duero o el Ebro. A mediodía, en los puntos más templados se alcanzan unos 18–19 °C.</p>
+<p>El viento tiene un matiz esta noche y mañana. Hay altas presiones al oeste y una pequeña borrasca sobre Roma, así que el aire baja del norte por el valle del Ebro y el Ampurdán. Es el patrón de la tramontana y el cierzo, dos <a class="concept" href="../../conceptos.html#vientos-regionales" data-concept="vientos-regionales">vientos regionales</a>, con rachas máximas de unos 46 km/h, también en Baleares (<a class="view" href="#ver:41.5,3.0,5,msl+wind10,24">mira aquí</a>). El martes el anticiclón cede un poco por el oeste y la presión mínima baja a unos 1020 hPa. Lo que traiga la vaguada atlántica después aún es dudoso.</p>
+    <h3 class="label">En Francia</h3>
+    <p>Hoy es el día más movido en Francia. El frente que se ve en la carta alemana deja hasta 12,5 mm entre las 00 y las 12 UTC, y otros 11 mm entre las 12 y las 24 UTC en la zona más mojada. En la <a class="concept" href="../../conceptos.html#satelite" data-concept="satelite">imagen infrarroja</a> de las 08:20 UTC se ve su nubosidad sobre el norte del país y el canal de la Mancha (<a class="view" href="#ver:48.0,1.0,5,sat,0">mira aquí</a>). Esta noche la situación es la misma que en la Península: altas presiones al oeste y una baja sobre Italia. Eso acelera el mistral por el Ródano y la tramontana por el Rosellón, con rachas de hasta unos 52 km/h.</p>
+<p>A partir de mañana la dorsal empuja aire templado en altura: la temperatura media a 850 hPa pasa de 3 °C hoy a unos 7 °C el martes. Pero en superficie el frío se queda en los valles, sobre todo en los Alpes. A medianoche hoy había −16,7 °C en el punto más frío, y las próximas noches rondará entre −8 y −9 °C. Es otra vez la <a class="concept" href="../../conceptos.html#inversion-termica" data-concept="inversion-termica">inversión térmica</a>. Por el noroeste, frentes muy debilitados aún pueden dejar 2–4 mm en 12 h, poca cosa.</p>
+<p><strong>París y alrededores.</strong> Hoy, domingo, a medianoche había entre 7,8 y 9 °C y a mediodía unos 10,5–11,3 °C. El frente deja hasta 4,6 mm por la mañana (00–12 UTC) y la tarde queda casi seca. El viento es flojo, hasta 17 km/h. Mañana, lunes, se empieza con 6,4–6,9 °C a medianoche, y a mediodía se llega a 8,9–9,9 °C. Es un día seco, con viento de unos 10–11 km/h. El martes, curiosamente, la medianoche es más templada, con 9,1–10,3 °C, porque llega el aire de la dorsal (<a class="view" href="#ver:48.8,2.4,6,t850+msl,48">mira aquí</a>). A mediodía habrá 10,3–11,3 °C, con como mucho 0,5 mm de llovizna y viento de hasta 15 km/h. La noche del martes al miércoles se queda en 8,2–8,9 °C, prácticamente seca.</p>
+    <section class="lesson card">
+      <h3 class="label">Lección del día: Corriente en chorro</h3>
+      <p>Hoy vamos a seguir la <a class="concept" href="../../conceptos.html#corriente-en-chorro" data-concept="corriente-en-chorro">corriente en chorro</a>, el río de viento a unos 10 km de altura que guía a las borrascas.</p>
+<ol>
+<li>Abre el mapa de hoy con el chorro y los 500 hPa (<a class="view" href="#ver:55.0,-15.0,3,jet250+z500,0">mira aquí</a>). Busca la mancha más intensa: está al sur de Islandia, con unos 282 km/h.</li>
+<li>Avanza a pasado mañana (<a class="view" href="#ver:50.0,0.0,3,jet250+z500,48">mira aquí</a>). El chorro dibuja una S. Sube por el oeste de Escocia (264 km/h), rodea por arriba la <a class="concept" href="../../conceptos.html#vaguada-y-dorsal" data-concept="vaguada-y-dorsal">dorsal</a> y baja hacia Hungría y Libia (287 km/h).</li>
+<li>Ahora añade la presión en superficie. Las borrascas profundas están bajo la rama norte del chorro, junto a Islandia. La Península y Francia quedan al sur, en la parte interior de la curva, que es donde el aire desciende.</li>
+<li>Termina en +72 h. ¿Se acerca algo el chorro a la Península? Esa pista anuncia que la calma podría acabar, aunque todavía es incierta.</li>
+</ol>
+    </section>
+    <section class="quiz card" id="quiz">
+      <h3 class="label">Ponte a prueba</h3>
+      <p class="note">3 preguntas sobre el tiempo de hoy. Puedes mirar el mapa antes de contestar.</p>
+      <ol><li class="q" data-correct="1"><p>¿Por qué apenas lloverá en la Península entre mañana y el martes?</p>
+        <div class="opts"><button type="button">Porque la DANA de Canarias se queda con toda la humedad</button><button type="button">Porque un anticiclón sobre Castilla hace descender el aire y lo seca</button><button type="button">Porque el chorro pasa justo por encima de la Península</button><button type="button">Porque sopla levante húmedo desde el Mediterráneo</button></div><div class="why" hidden><p>El <a class="concept" href="../../conceptos.html#anticiclon" data-concept="anticiclon">anticiclón</a> de unos 1034 hPa sobre Castilla y León hace bajar el aire, y el aire que baja se calienta y se seca, así que no se forman nubes de lluvia. <a class="view" href="#ver:41.0,-4.0,5,msl+precip,36">Mira aquí</a>.</p></div></li><li class="q" data-correct="2"><p>Pasado mañana a las 00 UTC, ¿qué camino sigue la corriente en chorro sobre Europa?</p>
+        <div class="opts"><button type="button">Cruza la Península de oeste a este</button><button type="button">Se queda parada sobre Francia</button><button type="button">Rodea la dorsal: sube por el oeste de Escocia y baja hacia Hungría y Libia</button><button type="button">Pasa por Canarias y el norte de África sin tocar Europa</button></div><div class="why" hidden><p>El chorro bordea la <a class="concept" href="../../conceptos.html#vaguada-y-dorsal" data-concept="vaguada-y-dorsal">dorsal</a> por el norte y luego desciende hacia el Mediterráneo oriental, dibujando una S. Por eso las borrascas atlánticas no llegan hasta nosotros. <a class="view" href="#ver:50.0,0.0,3,jet250+z500,48">Mira aquí</a>.</p></div></li><li class="q" data-correct="3"><p>¿Por qué en París hará más temperatura la medianoche del martes que la del lunes?</p>
+        <div class="opts"><button type="button">Porque pasa un frente tormentoso</button><button type="button">Porque el cielo se despeja del todo y entra viento del norte</button><button type="button">Porque la borrasca de Islandia se acerca a Francia</button><button type="button">Porque la dorsal trae aire más templado en altura</button></div><div class="why" hidden><p>Entre esas dos noches, la temperatura a 850 hPa sobre París sube de unos 1,8 °C a unos 8,5 °C de media, porque llega la <a class="concept" href="../../conceptos.html#masas-de-aire" data-concept="masas-de-aire">masa de aire</a> templada de la dorsal. <a class="view" href="#ver:48.8,2.4,5,t850,48">Mira aquí</a>.</p></div></li></ol>
+      <p class="score" aria-live="polite"></p>
+    </section>
+    <section class="chart card" id="carta">
+    <h2 class="label">La carta oficial</h2>
+    <p>Análisis de superficie del servicio meteorológico alemán (DWD) válido el 13/12/2026 a las 00 UTC,
+    dibujado por meteorólogos a partir de observaciones. Aquí sí hay frentes: azul con triángulos, frío; rojo con
+    semicírculos, cálido; morado, ocluido. Las borrascas son <b>T</b> y los anticiclones <b>H</b>.
+    <a class="concept" href="../../conceptos.html#carta-de-analisis" data-concept="carta-de-analisis">Cómo leer esta carta</a>.</p>
+    <a href="dwd_analysis.jpg" target="_blank" rel="noopener"><img src="dwd_analysis.jpg" alt="Carta de análisis de superficie del DWD con isobaras y frentes sobre el Atlántico norte y Europa" loading="lazy"></a>
+  </section>
+  </article>
+  <section class="mapcol" aria-label="Mapa interactivo">
+    <div class="mapbox">
+      <div id="map" role="application" aria-label="Mapa meteorológico de Europa"></div>
+      <div id="tour" class="tour" hidden aria-live="polite"></div>
+      <div class="timebar">
+        <button type="button" id="play" class="label" aria-label="Animar">▶</button>
+        <input type="range" id="step" min="0" max="72" step="12" aria-label="Hora de validez">
+        <output id="steplabel" class="data"></output>
+      </div>
+    </div>
+    <div class="controls">
+      <p class="tourline"><button type="button" id="tourbtn" class="label">Cómo leer el mapa de hoy</button></p>
+      <fieldset id="layers"><legend class="label">Capas</legend></fieldset>
+      <div id="legends"></div>
+      <p class="note" id="mapnote"></p>
+    </div>
+  </section>
+</main>
+<section class="method" id="metodo">
+  <h2>Cómo se hace</h2>
+  <ol>
+    <li><b>Datos del modelo.</b> Cada mañana se descarga la pasada de las 00 UTC del modelo IFS del ECMWF,
+    con resolución de 0,25° (unos 28 km), para Europa y el Atlántico (25–75° N, 45° O–50° E): presión al
+    nivel del mar, temperatura a 2 m y a 850 hPa, geopotencial de 500 hPa, viento a 10 m y a 250 hPa,
+    precipitación y CAPE, en siete pasos de +0 a +72 h.</li>
+    <li><b>Detección de sistemas.</b> Un programa busca los protagonistas del mapa con reglas sencillas
+    (tabla de abajo). Cada sistema detectado queda unido a la ficha que lo explica.</li>
+    <li><b>Imágenes reales.</b> Se añaden la última carta de análisis del DWD, dibujada por meteorólogos
+    con los frentes, y una imagen infrarroja de Meteosat. En el mapa, las capas de satélite (infrarrojo,
+    vapor de agua y color) se piden en directo al servidor de EUMETSAT al abrir la página.</li>
+    <li><b>Explicación.</b> Claude lee los sistemas detectados, los mapas del modelo, la carta y la imagen de
+    satélite, y redacta el texto del día con enlaces a las fichas y al mapa. Las cifras salen del paso 2;
+    si algo del texto no cuadra con el mapa, manda el mapa.</li>
+  </ol>
+  <table class="params">
+    <tr><th>Sistema</th><th>Regla</th></tr>
+    <tr><td>Borrasca (B) / anticiclón (A)</td><td>Mínimo / máximo de presión en un entorno de unos 500 km,
+      al menos 4 / 3 hPa por debajo / encima del anillo que lo rodea; se muestran las 7 / 5 más marcadas.</td></tr>
+    <tr><td>Baja fría en altura y DANA</td><td>Mínimo de geopotencial de 500 hPa rodeado por una isohipsa
+      cerrada (4 dam por encima). Es DANA si al sur no sopla viento del oeste en 250 hPa (&lt; 5 m/s) y está al
+      sur de 55° N.</td></tr>
+    <tr><td>Bloqueo</td><td>Alta cerrada en 500 hPa al norte de 45° N con una baja cerrada a su sur.</td></tr>
+    <tr><td>Vaguada / dorsal</td><td>Zonas de máxima curvatura del geopotencial de 500 hPa suavizado
+      (el 3 % más curvado).</td></tr>
+    <tr><td>Corriente en chorro</td><td>Núcleos con viento en 250 hPa de al menos 50 m/s (180 km/h).</td></tr>
+    <tr><td>Inestabilidad</td><td>CAPE de al menos 1.000 J/kg en un área amplia.</td></tr>
+    <tr><td>Lluvia intensa</td><td>Al menos 20 mm en 12 h en un área amplia.</td></tr>
+  </table>
+  <p class="note">Límites: el modelo tiene una resolución de unos 28 km y no ve tormentas concretas ni el
+  efecto fino del relieve. Los frentes no se calculan: se ven en la carta del DWD. A +72 h la predicción puede
+  cambiar bastante de un día a otro.</p>
+</section>
+
+<footer class="site-footer">
+  <p>Fuentes: modelo IFS del <a href="https://www.ecmwf.int/en/forecasts/datasets/open-data">ECMWF</a>
+  (datos abiertos, CC BY 4.0; «Contains modified ECMWF data»), imágenes Meteosat de
+  <a href="https://view.eumetsat.int/">EUMETSAT</a> (© EUMETSAT), carta de análisis del
+  <a href="https://opendata.dwd.de/weather/charts/analysis/">Deutscher Wetterdienst</a> (CC BY 4.0),
+  cartografía <a href="https://www.naturalearthdata.com/">Natural Earth</a> (dominio público) y mapa con
+  <a href="https://maplibre.org/">MapLibre GL</a>. Texto redactado cada día por Claude (Anthropic) a partir
+  de esos datos: es una explicación didáctica, no una predicción oficial ni un aviso. Para avisos, consulta
+  <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos">AEMET</a>.</p>
+</footer>
+
+<aside id="drawer" class="drawer" aria-hidden="true" aria-labelledby="drawer-title">
+  <button type="button" class="close" aria-label="Cerrar ficha">×</button>
+  <div class="drawer-body"></div>
+</aside>
+<script src="../../assets/maplibre-gl.js"></script>
+<script src="../../assets/basemap.js"></script>
+<script src="../../assets/concepts.js"></script>
+<script src="data.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>
